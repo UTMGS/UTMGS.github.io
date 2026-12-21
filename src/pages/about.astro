@@ -3,7 +3,7 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 ---
 <SiteLayout
 	title="About | UTMGS"
-	description="UTMGSは、日常のすぐ隣にある不思議や違和感を遊べる体験へ変えるゲーム開発チームです。代表作やSNS、連絡先を紹介します。"
+	description="UTMGSのCredo、Mission、作品、SNS、そして支えてくれる皆さまを紹介します。"
 	showNav
 >
 	<main class="page page--about">
@@ -11,35 +11,42 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 		<section class="about" aria-labelledby="about-heading">
 			<h1 id="about-heading">About UTMGS</h1>
 
-			<div class="about__group about__intro">
+			<section class="about__group" aria-labelledby="credo-heading">
+				<h2 id="credo-heading">Credo</h2>
 				<p>「うるせーばか」 ― バッシングに捕らわれない</p>
 				<p>「おもしれぇから作る」 ― マネタイズに捕らわれない</p>
 				<p>「UTMGSはそんなことしない」 ― トレンドに捕らわれない</p>
-				<p>自分達のクエストに挑み、独自コンテンツを作る、クリエイターのパーティ。</p>
-			</div>
+			</section>
 
-			<div class="about__group">
-				<h2>Works</h2>
+			<section class="about__group" aria-labelledby="mission-heading">
+				<h2 id="mission-heading">Mission</h2>
+				<p>自分達のクエストに挑み 独自のコンテンツを作る クリエイターのパーティ「UTMGS」</p>
+			</section>
+
+			<section class="about__group" aria-labelledby="works-heading">
+				<h2 id="works-heading">Works</h2>
 				<ul class="about__links">
 					{/* TODO: JOHNの公式ページやストアページのURLに差し替える */}
-					<li><a href="#">JOHN（開発中）</a></li>
+					<li>JOHN（開発中）</li>
 				</ul>
 				<p>開発の進捗やお知らせは、ブログとXで発信していきます。</p>
-			</div>
+			</section>
 
-			<div class="about__group">
-				<h2>SNS / Contact</h2>
+			<section class="about__group" aria-labelledby="contact-heading">
+				<h2 id="contact-heading">SNS / Contact</h2>
 				<ul class="about__links">
 					<li>
 						<a href="https://x.com/UTMGS_SUS" target="_blank" rel="noopener noreferrer">
 							X（@UTMGS_SUS）
 						</a>
 					</li>
-					<li><a href="/blog/">Blog</a></li>
-					{/* TODO: 正式な連絡先メールアドレスに差し替える */}
-					<li><a href="mailto:contact@example.com">contact@example.com（仮）</a></li>
-				</ul>
-			</div>
+					<li><a href="/blog/">Blog</a></li></ul>
+			</section>
+
+			<section class="about__group about__acknowledgment" aria-labelledby="acknowledgment-heading">
+				<h2 id="acknowledgment-heading">Acknowledgment</h2>
+				<p><a href="/acknowledgment/">UTMGSと作品を支えてくれている皆さまへ</a></p>
+			</section>
 		</section>
 	</main>
 </SiteLayout>

@@ -3,15 +3,41 @@ import SiteLayout from '../layouts/SiteLayout.astro';
 ---
 <SiteLayout
 	title="About | UTMGS"
-	description="UTMGSの活動やお知らせを紹介するページです。"
+	description="UTMGSは、日常のすぐ隣にある不思議や違和感を遊べる体験へ変えるゲーム開発チームです。代表作やSNS、連絡先を紹介します。"
 	showNav
 >
 	<main class="page page--about">
+		<img src="/assets/brand/logo.jpg" alt="UTMGS LOGO" class="logo" />
 		<section class="about" aria-labelledby="about-heading">
 			<h1 id="about-heading">About UTMGS</h1>
+
+			<div class="about__group about__intro">
+				<p>「おもしれぇから作る」——その衝動だけで集まった、小さなゲーム開発パーティです。</p>
+				<p>「うるせーばか」の精神で、雑音も迷いも削ぎ落としてメインクエストに挑みます。</p>
+				<p>「UTMGSはそんなことしない」を矜持に、ここでしか作れないコンテンツを生み出し続けます。</p>
+			</div>
+
 			<div class="about__group">
-				<p>UTMGSのウェブサイトへようこそ。</p>
-				<p>このサイトでは、UTMGSの活動やお知らせを発信していきます。</p>
+				<h2>Works</h2>
+				<ul class="about__links">
+					{/* TODO: JOHNの公式ページやストアページのURLに差し替える */}
+					<li><a href="#">JOHN（開発中）</a></li>
+				</ul>
+				<p>開発の進捗やお知らせは、ブログとXで発信していきます。</p>
+			</div>
+
+			<div class="about__group">
+				<h2>SNS / Contact</h2>
+				<ul class="about__links">
+					<li>
+						<a href="https://x.com/UTMGS_SUS" target="_blank" rel="noopener noreferrer">
+							X（@UTMGS_SUS）
+						</a>
+					</li>
+					<li><a href="/blog/">Blog</a></li>
+					{/* TODO: 正式な連絡先メールアドレスに差し替える */}
+					<li><a href="mailto:contact@example.com">contact@example.com（仮）</a></li>
+				</ul>
 			</div>
 		</section>
 	</main>

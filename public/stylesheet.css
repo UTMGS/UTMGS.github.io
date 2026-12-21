@@ -142,6 +142,40 @@ body {
   margin-top: 0.75rem;
 }
 
+.about {
+  max-width: 42rem;
+}
+
+.about__group + .about__group {
+  margin-top: 2rem;
+}
+
+.about__group h2 {
+  margin: 0 0 0.75rem;
+  color: var(--text-color);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.about__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.5rem;
+  margin: 0 0 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.about__links a {
+  color: var(--text-color);
+  text-underline-offset: 0.2em;
+}
+
+.about__links a:hover {
+  color: var(--muted-color);
+}
+
 .acknowledgment__group + .acknowledgment__group {
   margin-top: 0.75rem;
 }

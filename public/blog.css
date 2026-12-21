@@ -110,7 +110,7 @@
   padding: 1.25rem;
   color: var(--text-color);
   border: 1px solid var(--border-color);
-  background: var(--surface-color);
+  background: transparent;
   text-decoration: none;
 }
 

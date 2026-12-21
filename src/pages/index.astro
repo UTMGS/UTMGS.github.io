@@ -6,7 +6,11 @@ const latestPost = (await getCollection('blog')).filter((post) => !post.data.dra
 	(a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime(),
 )[0];
 ---
-<SiteLayout title="UTMGS" description="UTMGSの公式サイトです。" showNav>
+<SiteLayout
+	title="UTMGS"
+	description="UTMGSの公式サイトです。活動や作品に関するお知らせと、ブログ記事を発信しています。"
+	showNav
+>
 	<main class="page page--home">
 		<img src="/assets/brand/logo.jpg" alt="UTMGS ロゴ" class="logo" />
 		{latestPost && (

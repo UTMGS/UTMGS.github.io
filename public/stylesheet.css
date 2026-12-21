@@ -10,6 +10,9 @@
   --surface-color: #fff;
   --border-color: #d7d7d7;
   --hover-color: #111;
+  --aurora-blue: rgb(82 148 255 / 0.14);
+  --aurora-violet: rgb(176 112 255 / 0.11);
+  --aurora-mint: rgb(78 201 179 / 0.10);
 }
 
 :root[data-theme="dark"] {
@@ -20,6 +23,9 @@
   --surface-color: #1d1d1d;
   --border-color: #444;
   --hover-color: #f2f2f2;
+  --aurora-blue: rgb(92 144 255 / 0.13);
+  --aurora-violet: rgb(176 112 255 / 0.12);
+  --aurora-mint: rgb(82 202 183 / 0.10);
 }
 
 body {
@@ -29,7 +35,12 @@ body {
   min-height: 100svh;
   margin: 0;
   color: var(--text-color);
-  background: var(--page-background);
+  background-color: var(--page-background);
+  background-image:
+    radial-gradient(ellipse at 12% 16%, var(--aurora-blue), transparent 58%),
+    radial-gradient(ellipse at 88% 24%, var(--aurora-violet), transparent 52%),
+    radial-gradient(ellipse at 52% 92%, var(--aurora-mint), transparent 56%);
+  background-repeat: no-repeat;
 }
 
 .theme-toggle {
@@ -88,6 +99,11 @@ body {
   aspect-ratio: 4 / 1;
   object-fit: cover;
   object-position: center;
+}
+
+.logo,
+.site-header__logo {
+  mix-blend-mode: multiply;
 }
 
 :root[data-theme="dark"] .logo,

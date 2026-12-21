@@ -1,0 +1,25 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+---
+<SiteLayout
+	title="Contact | UTMGS"
+	description="UTMGSのSNSとブログへのリンクです。"
+	showNav
+>
+	<main class="page page--contact">
+		<section class="contact" aria-labelledby="contact-heading">
+			<h1 id="contact-heading">Contact</h1>
+			<section class="about__group" aria-labelledby="sns-heading">
+				<h2 id="sns-heading">SNS / Contact</h2>
+				<ul class="about__links">
+					<li>
+						<a href="https://x.com/UTMGS_SUS" target="_blank" rel="noopener noreferrer">
+							X（@UTMGS_SUS）
+						</a>
+					</li>
+					<li><a href="/blog/">Blog</a></li>
+				</ul>
+			</section>
+		</section>
+	</main>
+</SiteLayout>

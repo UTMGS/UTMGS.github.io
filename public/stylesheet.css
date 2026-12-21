@@ -112,26 +112,54 @@ body {
 }
 
 .acknowledgment,
-.about {
+.about,
+.contact {
   text-align: center;
 }
 
 .acknowledgment > h1,
 .about > h1,
+.contact > h1,
 .acknowledgment__group h2 {
   font-weight: 600;
 }
 
 .acknowledgment > h1,
-.about > h1 {
-  margin: 0 0 0.5rem;
+.about > h1,
+.contact > h1 {
+  margin: 0 0 2.5rem;
   font-size: 1.5rem;
 }
 
 .about__group {
   color: var(--muted-color);
-  font-size: 0.9rem;
+  font-size: 1rem;
   line-height: 1.7;
+}
+
+.about > h1,
+.about .about__group {
+  animation: about-reveal 0.45s ease-out both;
+}
+
+.about .about__group {
+  opacity: 0;
+}
+
+.about .about__group:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+.about .about__group:nth-child(3) {
+  animation-delay: 0.24s;
+}
+
+.about .about__group:nth-child(4) {
+  animation-delay: 0.36s;
+}
+
+.about .about__group:nth-child(5) {
+  animation-delay: 0.48s;
 }
 
 .about__group p {
@@ -142,7 +170,8 @@ body {
   margin-top: 0.75rem;
 }
 
-.about {
+.about,
+.contact {
   max-width: 42rem;
 }
 
@@ -151,10 +180,12 @@ body {
 }
 
 .about__group h2 {
-  margin: 0 0 0.75rem;
+  margin: 0 0 1rem;
   color: var(--text-color);
-  font-size: 1rem;
+  font-size: clamp(2rem, 6vw, 3rem);
   font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1;
 }
 
 .about__links {
@@ -180,12 +211,14 @@ body {
   margin-top: 0.75rem;
 }
 
-.acknowledgment__group h2 {
+.acknowledgment__group h2,
+.acknowledgment__group h3 {
   margin: 0 0 0.35rem;
   font-size: 0.9rem;
 }
 
-.acknowledgment ul {
+.acknowledgment ul,
+.about__acknowledgment ul {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -195,4 +228,22 @@ body {
   color: var(--muted-color);
   font-size: 0.8rem;
   list-style: none;
+}
+
+@keyframes about-reveal {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about > h1,
+  .about .about__group {
+    animation: none;
+    opacity: 1;
+  }
 }

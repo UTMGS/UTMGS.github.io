@@ -76,6 +76,11 @@ body {
   padding: clamp(1rem, 4vw, 3rem);
 }
 
+.page--about,
+.page--contact {
+  justify-content: flex-start;
+}
+
 .logo {
   display: block;
   width: min(100%, 40rem);
@@ -83,11 +88,6 @@ body {
   aspect-ratio: 4 / 1;
   object-fit: cover;
   object-position: center;
-}
-
-.page--acknowledgment .logo,
-.page--about .logo {
-  width: min(100%, 18rem);
 }
 
 :root[data-theme="dark"] .logo,
@@ -111,20 +111,17 @@ body {
   text-decoration: underline;
 }
 
-.acknowledgment,
 .about,
 .contact {
   text-align: center;
 }
 
-.acknowledgment > h1,
 .about > h1,
 .contact > h1,
 .acknowledgment__group h2 {
   font-weight: 600;
 }
 
-.acknowledgment > h1,
 .about > h1,
 .contact > h1 {
   margin: 0 0 2.5rem;
@@ -138,11 +135,14 @@ body {
 }
 
 .about > h1,
-.about .about__group {
-  animation: about-reveal 0.45s ease-out both;
+.about .about__group,
+.contact > h1,
+.contact .about__group {
+  animation: reveal-fade 0.45s ease-out both;
 }
 
-.about .about__group {
+.about .about__group,
+.contact .about__group {
   opacity: 0;
 }
 
@@ -160,6 +160,10 @@ body {
 
 .about .about__group:nth-child(5) {
   animation-delay: 0.48s;
+}
+
+.contact .about__group {
+  animation-delay: 0.12s;
 }
 
 .about__group p {
@@ -180,7 +184,7 @@ body {
 }
 
 .about__group h2 {
-  margin: 0 0 1rem;
+  margin: 0 0 2.5rem;
   color: var(--text-color);
   font-size: clamp(2rem, 6vw, 3rem);
   font-weight: 600;
@@ -217,7 +221,6 @@ body {
   font-size: 0.9rem;
 }
 
-.acknowledgment ul,
 .about__acknowledgment ul {
   display: flex;
   flex-wrap: wrap;
@@ -230,7 +233,7 @@ body {
   list-style: none;
 }
 
-@keyframes about-reveal {
+@keyframes reveal-fade {
   from {
     opacity: 0;
   }
@@ -242,7 +245,9 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .about > h1,
-  .about .about__group {
+  .about .about__group,
+  .contact > h1,
+  .contact .about__group {
     animation: none;
     opacity: 1;
   }

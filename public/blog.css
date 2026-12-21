@@ -54,18 +54,45 @@
 .content-page {
   width: min(100% - 2rem, 48rem);
   margin: 0 auto;
-  padding: clamp(2rem, 8vw, 5rem) 0;
+  padding: clamp(1rem, 4vw, 3rem) 0 clamp(2rem, 8vw, 5rem);
 }
 
 .content-page > h1,
 .article-header h1 {
-  margin: 0;
+  margin: 0 0 2.5rem;
   font-size: clamp(2rem, 6vw, 3rem);
   line-height: 1.2;
 }
 
+.content-page > h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.content-page > h1,
+.content-page__intro,
+.post-list,
+.article-header h1,
+.article-header > p {
+  animation: reveal-fade 0.45s ease-out both;
+}
+
 .content-page__intro,
 .article-header > p {
+  opacity: 0;
+  animation-delay: 0.12s;
+}
+
+.post-list {
+  opacity: 0;
+  animation-delay: 0.24s;
+}
+
+.content-page__intro,
+.article-header > p {
+  margin-top: 0;
+  margin-bottom: 2.5rem;
   color: var(--muted-color);
   line-height: 1.7;
 }
@@ -118,6 +145,10 @@
   margin-top: 0.75rem;
 }
 
+.article-header h1 {
+  margin-bottom: 2.5rem;
+}
+
 .article-content {
   padding: 1.5rem 0 2rem;
   line-height: 1.8;
@@ -126,4 +157,15 @@
 .article-content h2,
 .article-content h3 {
   margin-top: 2rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .content-page > h1,
+  .content-page__intro,
+  .post-list,
+  .article-header h1,
+  .article-header > p {
+    animation: none;
+    opacity: 1;
+  }
 }

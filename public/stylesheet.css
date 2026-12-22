@@ -4,28 +4,24 @@
 
 :root {
   color-scheme: light;
-  --page-background: #fff;
-  --text-color: #111;
-  --muted-color: #777;
-  --surface-color: #fff;
-  --border-color: #d7d7d7;
-  --hover-color: #111;
-  --aurora-blue: rgb(82 148 255 / 0.14);
-  --aurora-violet: rgb(176 112 255 / 0.11);
-  --aurora-mint: rgb(78 201 179 / 0.10);
+  --page-background: #f3f8f5;
+  --text-color: #183429;
+  --muted-color: #61776b;
+  --surface-color: #fbfdfb;
+  --border-color: #cadbd0;
+  --hover-color: #246443;
+  --background-glow: rgb(82 171 118 / 0.12);
 }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --page-background: #121212;
-  --text-color: #f2f2f2;
-  --muted-color: #aaa;
-  --surface-color: #1d1d1d;
-  --border-color: #444;
-  --hover-color: #f2f2f2;
-  --aurora-blue: rgb(92 144 255 / 0.13);
-  --aurora-violet: rgb(176 112 255 / 0.12);
-  --aurora-mint: rgb(82 202 183 / 0.10);
+  --page-background: #101713;
+  --text-color: #edf5ef;
+  --muted-color: #a8bbb0;
+  --surface-color: #19251f;
+  --border-color: #384b40;
+  --hover-color: #78c99a;
+  --background-glow: rgb(92 184 126 / 0.10);
 }
 
 body {
@@ -36,10 +32,11 @@ body {
   margin: 0;
   color: var(--text-color);
   background-color: var(--page-background);
-  background-image:
-    radial-gradient(ellipse at 12% 16%, var(--aurora-blue), transparent 58%),
-    radial-gradient(ellipse at 88% 24%, var(--aurora-violet), transparent 52%),
-    radial-gradient(ellipse at 52% 92%, var(--aurora-mint), transparent 56%);
+  background-image: radial-gradient(
+    ellipse at 50% 8%,
+    var(--background-glow),
+    transparent 62%
+  );
   background-repeat: no-repeat;
 }
 

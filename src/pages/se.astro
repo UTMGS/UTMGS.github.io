@@ -53,6 +53,15 @@
  					<p class="se__status" id="se-status" role="status">読み込み中…</p>
  				</div>
  				<div class="se__cats" id="se-cats" role="group" aria-label="カテゴリ"></div>
+				<div class="se__tags-row">
+					<span class="se__bits-label">タグ</span>
+					<div class="se__tags" id="se-tags" role="group" aria-label="タグ"></div>
+					<button type="button" class="se__clear" id="se-clear" hidden>絞り込みをクリア</button>
+				</div>
+				<details class="se__alltags">
+					<summary>すべてのタグ</summary>
+					<div class="se__tags" id="se-alltags" role="group" aria-label="すべてのタグ"></div>
+				</details>
  				<div class="se__bits-row">
  					<span class="se__bits-label" id="se-bits-label">ビット深度</span>
  					<div class="se__bits" id="se-bits" role="group" aria-labelledby="se-bits-label">
@@ -277,7 +286,20 @@
  		outline-offset: 2px;
  	}
 
- 	/* ---- カードグリッド ---- */
+ 	.se__tags-row{display:flex;align-items:flex-start;gap:.6rem;margin-top:.8rem}
+	.se__tags{display:flex;flex-wrap:wrap;gap:.35rem;flex:1}
+	.se__tag{padding:.22rem .6rem;font:inherit;font-size:.8rem;color:var(--muted-color);background:var(--page-background);border:1px solid var(--border-color);border-radius:999px;cursor:pointer}
+	.se__tag:hover{border-color:var(--hover-color);color:var(--text-color)}
+	.se__tag[aria-pressed='true']{background:var(--hover-color);border-color:var(--hover-color);color:var(--page-background);font-weight:600}
+	.se__clear{flex:0 0 auto;padding:.25rem .7rem;font:inherit;font-size:.8rem;color:var(--text-color);background:transparent;border:1px solid var(--border-color);border-radius:999px;cursor:pointer}
+	.se__alltags{margin-top:.6rem;font-size:.85rem;color:var(--muted-color)}
+	.se__alltags summary{cursor:pointer}
+	.se__alltags .se__tags{margin-top:.5rem}
+	.se__cardtags{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.5rem}
+	.se__cardtag{padding:.1rem .5rem;font:inherit;font-size:.72rem;color:var(--muted-color);background:transparent;border:1px solid var(--border-color);border-radius:999px;cursor:pointer}
+	.se__cardtag:hover{border-color:var(--hover-color);color:var(--hover-color)}
+	.se__catchip{flex:0 0 auto;padding:.08rem .5rem;font-size:.72rem;font-weight:600;line-height:1.5;color:var(--muted-color);background:var(--page-background);border:1px solid var(--border-color);border-radius:999px}
+	/* ---- カードグリッド ---- */
  	.se__list {
  		display: grid;
  		grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -457,6 +479,9 @@
  		var retryBtn = document.getElementById('se-retry');
  		var searchEl = document.getElementById('se-search');
  		var catsEl = document.getElementById('se-cats');
+		var tagsEl = document.getElementById('se-tags');
+		var allTagsEl = document.getElementById('se-alltags');
+		var clearBtn = document.getElementById('se-clear');
  		var bitBtns = Array.prototype.slice.call(document.querySelectorAll('.se__bit'));
 
  		// カタログに現れる順ではなく、見せたい順。未知のカテゴリは末尾に追加する。
@@ -477,6 +502,7 @@
  		var sounds = [];
  		var activeCat = 'すべて';
  		var activeBit = 'all';
+		var activeTag = '';
  		var audio = new Audio();
  		var currentSrc = ''; // 再生中／一時停止中の音源URL
  		var currentStem = '';
@@ -610,12 +636,24 @@
  		});
  		searchEl.addEventListener('input', render);
 
- 		/* ---- 一覧描画 ---- */
+ 		function tagsOf(s){return flat(s.tags).split(/[;\s]+/).filter(Boolean);}
+		function buildTags(){
+			var counts={}; sounds.forEach(function(s){tagsOf(s).forEach(function(t){counts[t]=(counts[t]||0)+1;});});
+			var all=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]||a.localeCompare(b,'ja');});
+			function chip(t){return '<button type="button" class="se__tag" data-tag="'+esc(t)+'" aria-pressed="'+String(t===activeTag)+'">'+esc(t)+'<span class="se__count">'+counts[t]+'</span></button>';}
+			tagsEl.innerHTML=all.slice(0,18).map(chip).join('');
+			allTagsEl.innerHTML=all.map(chip).join('');
+		}
+		function setTag(t){activeTag=(activeTag===t?'':t);buildTags();render();}
+		[tagsEl,allTagsEl].forEach(function(el){el.addEventListener('click',function(e){var b=e.target.closest?e.target.closest('.se__tag'):null;if(b)setTag(b.dataset.tag);});});
+		clearBtn.addEventListener('click',function(){activeCat='すべて';activeBit='all';activeTag='';searchEl.value='';buildCats();buildTags();bitBtns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.bit==='all'));});render();});
+		/* ---- 一覧描画 ---- */
  		function matches(s, words) {
  			if (activeCat !== 'すべて' && s.category !== activeCat) return false;
  			var is8 = String(s.bit_depth) === '8';
  			if (activeBit === '8' && !is8) return false;
  			if (activeBit === 'other' && is8) return false;
+			if (activeTag && tagsOf(s).indexOf(activeTag)===-1) return false;
  			if (!words.length) return true;
  			var hay = [
  				stemOf(s.file),
@@ -685,7 +723,7 @@
  				'<div class="se__title-row"><h3 class="se__name">' +
  				esc(stem) +
  				'</h3>' +
- 				(s.category ? '<span class="se__cat">' + esc(s.category) + '</span>' : '') +
+ 				(s.category ? '<span class="se__catchip">' + esc(s.category) + '</span>' : '') +
 				(is8 ? '<span class="se__badge">8bit</span>' : '') +
  				'</div>' +
  				'<p class="se__desc" title="' +
@@ -694,7 +732,8 @@
  				esc(s.description) +
  				'</p>' +
  				(meta ? '<p class="se__meta">' + esc(meta) + '</p>' : '') +
- 				(dl ? '<div class="se__dl">' + dl + '</div>' : '') +
+ 				(tagsOf(s).length?'<div class="se__cardtags">'+tagsOf(s).map(function(t){return '<button type="button" class="se__cardtag" data-tag="'+esc(t)+'">#'+esc(t)+'</button>';}).join('')+'</div>':'') +
+				(dl ? '<div class="se__dl">' + dl + '</div>' : '') +
  				'</div></li>'
  			);
  		}
@@ -710,6 +749,7 @@
  					? sounds.length + ' 件'
  					: filtered.length + ' 件（全 ' + sounds.length + ' 件中）';
  			emptyEl.hidden = filtered.length !== 0;
+			clearBtn.hidden = !(activeCat!=='すべて'||activeBit!=='all'||activeTag||searchEl.value.trim());
  			listEl.innerHTML = filtered.map(cardHtml).join('');
  			// 絞り込みで再描画しても、再生中のカード表示を復元する
  			paintPlayState();

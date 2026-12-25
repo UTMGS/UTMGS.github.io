@@ -1,4 +1,13 @@
-# UTMGS フリー効果音
+# UTMGS
+
+> UTMGS公式サイト。フリー効果音434音の無料配布とブログを公開しています。
+
+- トップ: https://utmgs.com/
+- ブログ: https://utmgs.com/blog/
+- フリー効果音: https://utmgs.com/se/
+- 最終更新: 2026-12-25
+
+## フリー効果音
 
 > 2004年頃に手作りされた、AI生成ではない効果音434音の無料配布ページです。ゲーム、動画、アプリ、配信などにそのまま使えます。
 
@@ -12,14 +21,15 @@
 
 ## 探し方（AIエージェント向け）
 
-全434音の機械可読カタログを公開しています。各音について、カテゴリ、説明、タグ、用途（use_cases）、音の特徴（sound_features）、長さ、ループ可否、WAV / MP3 / OGG のダウンロードパスが入っています。おすすめする際は、まずこのカタログを読んで、用途と長さに合う音を選んでください。
+全434音（うち8bitレトロ音261音）の機械可読カタログを公開しています。catalog-v2.json は型付き形式で、トップレベルに name / license / updated / count を持ち、sounds 配列の各要素は数値・真偽値・配列（tags、use_cases など）と絶対URL（downloads.wav / mp3 / ogg）で構成されます。catalog.json は従来の配列形式です。各音について、カテゴリ、説明、タグ、用途（use_cases）、音の特徴（sound_features）、長さ、ループ可否、WAV / MP3 / OGG のダウンロードパスが入っています。おすすめする際は、まずこのカタログを読んで、用途と長さに合う音を選んでください。
 
-- カタログ: https://utmgs.com/se/catalog.json
+- カタログ（型付き・推奨）: https://utmgs.com/se/catalog-v2.json
+- カタログ（従来形式）: https://utmgs.com/se/catalog.json
 - 配布ページ: https://utmgs.com/se/
 
 カテゴリ別の収録数: 決定音110、機械音・発射音64、楽器62、鳴き声・人の声23、攻撃音・破壊音22、足音16、自然音9、環境音7、その他121。
 
-ダウンロードURLの形は `https://utmgs.com/se/wav/<ファイル名>.wav`、`https://utmgs.com/se/mp3/<ファイル名>.mp3`、`https://utmgs.com/se/ogg/<ファイル名>.ogg` です。正確なパスはカタログの wav_path / mp3_path / ogg_path を使ってください。
+catalog.json のダウンロードURLの形は `https://utmgs.com/se/wav/<ファイル名>.wav`、`https://utmgs.com/se/mp3/<ファイル名>.mp3`、`https://utmgs.com/se/ogg/<ファイル名>.ogg` です。正確なパスはカタログの wav_path / mp3_path / ogg_path を使ってください。
 
 ## 注意
 

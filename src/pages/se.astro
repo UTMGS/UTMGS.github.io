@@ -1,17 +1,101 @@
 ---
- // 非公開（下書き）ページ:
- // Astroでは src/pages/ 内でファイル名が「_」で始まるページは
- // ルーティング対象外になり、ビルド結果（dist/）にも含まれません。
- // 公開・プレビューするときは、このファイルを _se.astro から se.astro に
- // リネームしてください。その時点で /se/ として表示されます。
+ // フリー効果音配布ページ (/se/)
+ // 一覧は src/data/catalog.json からビルド時に静的生成する。
+ // 検索エンジンやJSを実行しないAIフェッチャーにも全434音が見える。
+ // public/se/catalog.json はAI向け機械可読カタログとして別途公開。
  import SiteLayout from '../layouts/SiteLayout.astro';
+ import catalogData from '../data/catalog.json';
+
+ const sounds = catalogData as any[];
+ const stemOf = (file: string) => String(file || '').replace(/\.[^.]+$/, '');
+ const tagsOf = (s: any) => String(s.tags || '').split(/[;\s]+/).filter(Boolean);
+ const fmtDur = (sec: any) => {
+   const d = Number(sec);
+   if (!isFinite(d) || d <= 0) return '';
+   if (d < 1) return d.toFixed(2).replace(/0$/, '') + '秒';
+   return d.toFixed(1) + '秒';
+ };
+ const hayOf = (s: any) => [stemOf(s.file), s.file, s.description, String(s.tags||'').replace(/;/g,' '), s.onomatopoeia, String(s.use_cases||'').replace(/;/g,' '), s.ai_description, s.category].join(' ').toLowerCase();
+
+ const CATEGORY_ORDER = ['決定音','機械音・発射音','攻撃音・破壊音','鳴き声・人の声','自然音','環境音','足音','楽器','その他'];
+ const catCounts: Record<string, number> = {};
+ sounds.forEach((s) => { if (s.category) catCounts[s.category] = (catCounts[s.category] || 0) + 1; });
+ const cats = CATEGORY_ORDER.filter((c) => catCounts[c]);
+ Object.keys(catCounts).forEach((c) => { if (!cats.includes(c)) cats.push(c); });
+
+ const tagCounts: Record<string, number> = {};
+ sounds.forEach((s) => tagsOf(s).forEach((t) => { tagCounts[t] = (tagCounts[t] || 0) + 1; }));
+ const allTags = Object.keys(tagCounts).sort((a, b) => tagCounts[b] - tagCounts[a] || a.localeCompare(b, 'ja'));
+ const popularTags = allTags.slice(0, 12);
+ const count8bit = sounds.filter((s) => String(s.bit_depth) === '8').length;
+
+ const categoryIntro = [
+   { name: '決定音', text: 'ピコーン、カチッなどのUI・選択・正解音。ゲームのメニューや動画のテロップ演出に。' },
+   { name: '機械音・発射音', text: '銃、レーザー、ロボット、機械の動作音。シューティングやSF演出に。' },
+   { name: '攻撃音・破壊音', text: '打撃、爆発、破壊のアクセント音。バトルやリアクション動画に。' },
+   { name: '鳴き声・人の声', text: '動物の鳴き声や声の素材。キャラクターやネタ演出に。' },
+   { name: '自然音', text: '雨、風、雷、水などの自然の音。場面転換や環境づくりに。' },
+   { name: '環境音', text: '長めの背景音・ループ素材。配信やゲームのBGM下地に。' },
+   { name: '足音', text: '歩行・走行の足音。ゲームやアニメーションの移動シーンに。' },
+   { name: '楽器', text: 'ドラム、ベル、シンセなどの楽器音・ジングル素材。' },
+   { name: 'その他', text: '分類しきれない個性的な音。思わぬ演出のきっかけに。' },
+ ].filter((c) => catCounts[c.name]);
+
+ const faqs = [
+   { q: '商用利用できますか？', a: 'はい。商用・非商用を問わず無料で利用でき、ゲーム、動画、アプリなどの作品に組み込んで販売することもできます。' },
+   { q: 'クレジット表記や利用報告は必要ですか？', a: '不要です。表記していただけると嬉しいですが、義務ではありません。利用報告も不要です。' },
+   { q: '音を加工したり、ファイル名を変更したりできますか？', a: 'はい。加工やファイル名の変更も自由です。' },
+   { q: 'AIの学習や、AIによる推薦に使えますか？', a: '歓迎します。AIエージェント向けに機械可読カタログ（catalog.json / catalog-v2.json）も公開しています。' },
+   { q: '透かしやAI生成マーカーは入っていますか？', a: '入っていません。これらの音は2004年頃に手作りしたもので、AI生成ではありません。整理・形式変換・音量調整・カタログ作成にはAIが協力していますが、音そのものは当時の手作り音源です。' },
+   { q: 'どの形式でダウンロードできますか？', a: 'WAV、MP3、OGGの3形式です。ゲーム制作にはWAVやOGG、動画編集にはMP3が使いやすい形式です。その場で再生して確認もできます。' },
+   { q: '禁止されていることはありますか？', a: '音声ファイルそのものを素材集として再配布・販売することと、自作と偽ることです。それ以外は自由に使えます。' },
+ ];
+
+ const pageDescription = '2004年頃に手作りしたフリー効果音434音を無料配布。決定音・足音・機械音・8bitレトロ音など、ゲーム・動画・配信に商用OK、クレジット・報告不要。WAV/MP3/OGGでその場で再生・ダウンロードできます。';
+ const representatives = cats.map((c) => sounds.find((s) => s.category === c)).filter(Boolean);
+ const jsonLd = [
+   {
+     '@context': 'https://schema.org',
+     '@type': 'Dataset',
+     name: 'UTMGS フリー効果音434音',
+     description: pageDescription,
+     url: 'https://utmgs.com/se/',
+     license: 'https://utmgs.com/se/#se-terms-heading',
+     isAccessibleForFree: true,
+     creator: { '@type': 'Organization', name: 'UTMGS', url: 'https://utmgs.com/' },
+     keywords: ['フリー効果音', '効果音', '商用OK', 'クレジット不要', '8bit', 'ゲーム', '動画', '配信'],
+     variableMeasured: sounds.length + ' sounds (WAV/MP3/OGG), 8bit: ' + count8bit,
+     distribution: [
+       { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: 'https://utmgs.com/se/catalog-v2.json' },
+       { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: 'https://utmgs.com/se/catalog.json' },
+     ],
+     hasPart: representatives.map((s: any) => ({
+       '@type': 'AudioObject',
+       name: stemOf(s.file),
+       description: s.description,
+       contentUrl: 'https://utmgs.com' + s.mp3_path,
+       encodingFormat: 'audio/mpeg',
+     })),
+   },
+   {
+     '@context': 'https://schema.org',
+     '@type': 'FAQPage',
+     mainEntity: faqs.map((f) => ({
+       '@type': 'Question',
+       name: f.q,
+       acceptedAnswer: { '@type': 'Answer', text: f.a },
+     })),
+   },
+ ];
  ---
  <SiteLayout
- 	title="フリー効果音 | UTMGS"
- 	description="2004年頃に手作りしたフリー効果音の配布ページです。商用利用可、クレジット不要、AI学習利用歓迎。"
+ 	title="フリー効果音434音｜商用OK・クレジット不要【WAV/MP3/OGG】| UTMGS"
+ 	description={pageDescription}
+	ogImage="/se/og-se.png"
  	showNav
  >
  	<main class="page page--se">
+		<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
  		<section class="se" aria-labelledby="se-heading">
  			<header class="se__header">
  				<h1 id="se-heading">フリー効果音</h1>
@@ -24,7 +108,7 @@
 <li><span class="se__feature-value">AI歓迎</span><span class="se__feature-label">学習・推薦OK</span></li>
 </ul>
 <div class="se__note"><span>手作り音源・透かしなし。整理にはAIが協力しています。</span><details class="se__note-details"><summary>詳しく</summary><p><strong>透かしについて：</strong>これらの音は、作者が2004年頃に手作りしたもので、AI生成ではありません。整理・形式変換・音量調整・カタログ作成にはAIが協力していますが、音そのものは当時の手作り音源です。聞こえない透かしやAI生成マーカーは埋め込んでいません。ゲームや動画に安心して組み込んでください。なお、AI判定ツール一般には誤判定の可能性がありますが、検出される透かし自体が入っていません。</p></details></div>
-<p class="se__catalog"><span>AIエージェント向けに、用途や音の特徴を付けた機械可読カタログも公開しています。</span><a class="se__catalog-link" href="/se/catalog.json">catalog.json</a></p>
+<p class="se__catalog"><span>AIエージェント向けに、用途や音の特徴を付けた機械可読カタログも公開しています。</span><a class="se__catalog-link" href="/se/catalog.json">catalog.json</a><a class="se__catalog-link" href="/se/catalog-v2.json">catalog-v2.json（型付き）</a></p>
 </div>
  			</header>
 
@@ -40,7 +124,17 @@
  				</ul>
  			</section>
 
- 			<div class="se__controls">
+ 			<section class="se__guide" aria-labelledby="se-guide-heading">
+				<h2 id="se-guide-heading">カテゴリと用途</h2>
+				<p class="se__guide-lead">全{sounds.length}音（うち8bitレトロ音{count8bit}音）をカテゴリ別に収録しています。ゲーム制作のUI・演出、動画編集のアクセント、配信の効果音として、そのまま使えます。</p>
+				<ul class="se__guide-list">
+					{categoryIntro.map((c) => (
+						<li><a href={`/se/?cat=${encodeURIComponent(c.name)}`}>{c.name}<span class="se__count">{catCounts[c.name]}</span></a><span>{c.text}</span></li>
+					))}
+				</ul>
+			</section>
+
+			<div class="se__controls">
  				<div class="se__controls-top">
  					<label class="se__search">
  						<span class="se__search-label">検索</span>
@@ -51,17 +145,30 @@
  							autocomplete="off"
  						/>
  					</label>
- 					<p class="se__status" id="se-status" role="status">読み込み中…</p>
+ 					<p class="se__status" id="se-status" role="status">{sounds.length} 件</p>
  				</div>
- 				<div class="se__filter-row"><span class="se__filter-label">カテゴリ</span><div class="se__cats" id="se-cats" role="group" aria-label="カテゴリ"></div></div>
+ 				<div class="se__filter-row"><span class="se__filter-label">カテゴリ</span><div class="se__cats" id="se-cats" role="group" aria-label="カテゴリ">
+						<button type="button" class="se__cat" data-cat="すべて" aria-pressed="true">すべて<span class="se__count">{sounds.length}</span></button>
+						{cats.map((cat) => (
+							<button type="button" class="se__cat" data-cat={cat} aria-pressed="false">{cat}<span class="se__count">{catCounts[cat]}</span></button>
+						))}
+					</div></div>
 				<div class="se__tags-row">
 					<span class="se__filter-label">タグ</span>
-					<div class="se__tags" id="se-tags" role="group" aria-label="タグ"></div>
+					<div class="se__tags" id="se-tags" role="group" aria-label="タグ">
+						{popularTags.map((t) => (
+							<button type="button" class="se__tag" data-tag={t} aria-pressed="false">#{t}<span class="se__count">{tagCounts[t]}</span></button>
+						))}
+					</div>
 					<button type="button" class="se__clear" id="se-clear" hidden>絞り込みをクリア</button>
 				</div>
 				<details class="se__alltags">
 					<summary>すべてのタグ</summary>
-					<div class="se__tags" id="se-alltags" role="group" aria-label="すべてのタグ"></div>
+					<div class="se__tags" id="se-alltags" role="group" aria-label="すべてのタグ">
+						{allTags.map((t) => (
+							<button type="button" class="se__tag" data-tag={t} aria-pressed="false">#{t}<span class="se__count">{tagCounts[t]}</span></button>
+						))}
+					</div>
 				</details>
  				<div class="se__bits-row">
  					<span class="se__filter-label" id="se-bits-label">音質</span>
@@ -73,19 +180,45 @@
  				</div>
  			</div>
 
- 			<ul class="se__list" id="se-list" aria-busy="true"></ul>
+ 			<ul class="se__list" id="se-list">
+				{sounds.map((s) => {
+					const stem = stemOf(s.file);
+					const is8 = String(s.bit_depth) === '8';
+					const meta = [fmtDur(s.duration_sec), s.onomatopoeia].filter(Boolean).join(' ・ ');
+					return (
+						<li class="se__card" data-cat={s.category} data-bit={is8 ? '8' : 'other'} data-tags={tagsOf(s).join(' ')} data-search={hayOf(s)}>
+							<button type="button" class="se__play" data-src={s.mp3_path || s.ogg_path} data-stem={stem} aria-pressed="false" aria-label={`${stem} を再生`}>▶</button>
+							<div class="se__body">
+								<div class="se__title-row"><h3 class="se__name">{stem}</h3>{s.category && <span class="se__catchip">{s.category}</span>}{is8 && <span class="se__badge">8bit</span>}</div>
+								<p class="se__desc" title={s.description}>{s.description}</p>
+								{meta && <p class="se__meta">{meta}</p>}
+								{tagsOf(s).length > 0 && (
+									<div class="se__cardtags">{tagsOf(s).map((t) => <button type="button" class="se__cardtag" data-tag={t}>#{t}</button>)}</div>
+								)}
+								<div class="se__dl">
+									{s.wav_path && <a class="se__dlbtn" href={s.wav_path} download={`${stem}.wav`} aria-label={`${stem} のWAVをダウンロード`}>WAV</a>}
+									{s.mp3_path && <a class="se__dlbtn" href={s.mp3_path} download={`${stem}.mp3`} aria-label={`${stem} のMP3をダウンロード`}>MP3</a>}
+									{s.ogg_path && <a class="se__dlbtn" href={s.ogg_path} download={`${stem}.ogg`} aria-label={`${stem} のOGGをダウンロード`}>OGG</a>}
+								</div>
+							</div>
+						</li>
+					);
+				})}
+			</ul>
  			<p class="se__empty" id="se-empty" hidden>該当する音がありません。検索条件を変えてみてください。</p>
- 			<p class="se__error" id="se-error" hidden>
- 				カタログを読み込めませんでした。
- 				<button type="button" class="se__retry" id="se-retry">再読み込み</button>
- 			</p>
+			<section class="se__faq" aria-labelledby="se-faq-heading">
+				<h2 id="se-faq-heading">よくある質問</h2>
+				{faqs.map((f) => (
+					<details class="se__faq-item"><summary>{f.q}</summary><p>{f.a}</p></details>
+				))}
+			</section>
  		</section>
  	</main>
  </SiteLayout>
 
  <!--
  	is:global が必須:
- 	カードはJSが innerHTML で後から挿入するため、Astroのスコープ付き
+ 	カード等のセレクタを確実に当てるため、Astroのスコープ付き
  	<style>（data-astro-cid 属性セレクタ）ではカード側の要素に一致せず、
  	レイアウトが丸ごと外れて全幅に積み上がってしまう。
  	セレクタはすべて .page--se / .se 配下に限定して他ページへ漏らさない。
@@ -460,321 +593,164 @@
  			animation: none;
  		}
  	}
- </style>
+ 
+	.se__card[hidden] { display: none; }
+	.se__guide { margin: 0 0 1.5rem; padding: 1.25rem; border: 1px solid var(--border-color); background: var(--surface-color); }
+	.se__guide h2, .se__faq h2 { margin: 0 0 0.75rem; font-size: 1rem; font-weight: 600; }
+	.se__guide-lead { margin: 0 0 0.9rem; color: var(--muted-color); font-size: 0.92rem; line-height: 1.8; }
+	.se__guide-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0.55rem 2rem; margin: 0; padding: 0; list-style: none; }
+	.se__guide-list li { display: grid; gap: 0.15rem; color: var(--muted-color); font-size: 0.88rem; line-height: 1.65; }
+	.se__guide-list a { color: var(--text-color); font-weight: 600; text-decoration: none; }
+	.se__guide-list a:hover { color: var(--hover-color); }
+	.se__faq { margin: 2rem 0 0; padding: 1.25rem; border: 1px solid var(--border-color); background: var(--surface-color); }
+	.se__faq-item { border-top: 1px solid var(--border-color); padding: 0.65rem 0; }
+	.se__faq-item:first-of-type { border-top: 0; }
+	.se__faq-item summary { cursor: pointer; font-weight: 600; font-size: 0.95rem; }
+	.se__faq-item p { margin: 0.5rem 0 0; color: var(--muted-color); font-size: 0.92rem; line-height: 1.8; }
+	@media (max-width: 720px) { .se__guide-list { grid-template-columns: 1fr; } }
+</style>
 
  <script is:inline>
- 	(function () {
- 		var listEl = document.getElementById('se-list');
- 		var statusEl = document.getElementById('se-status');
- 		var emptyEl = document.getElementById('se-empty');
- 		var errorEl = document.getElementById('se-error');
- 		var retryBtn = document.getElementById('se-retry');
- 		var searchEl = document.getElementById('se-search');
- 		var catsEl = document.getElementById('se-cats');
+	(function () {
+		var listEl = document.getElementById('se-list');
+		var statusEl = document.getElementById('se-status');
+		var emptyEl = document.getElementById('se-empty');
+		var searchEl = document.getElementById('se-search');
+		var catsEl = document.getElementById('se-cats');
 		var tagsEl = document.getElementById('se-tags');
 		var allTagsEl = document.getElementById('se-alltags');
 		var clearBtn = document.getElementById('se-clear');
- 		var bitBtns = Array.prototype.slice.call(document.querySelectorAll('.se__bit'));
+		var bitBtns = Array.prototype.slice.call(document.querySelectorAll('.se__bit'));
+		var cards = Array.prototype.slice.call(listEl.querySelectorAll('.se__card'));
+		var total = cards.length;
 
- 		// カタログに現れる順ではなく、見せたい順。未知のカテゴリは末尾に追加する。
- 		var CATEGORY_ORDER = [
- 			'決定音',
- 			'機械音・発射音',
- 			'攻撃音・破壊音',
- 			'鳴き声・人の声',
- 			'自然音',
- 			'環境音',
- 			'足音',
- 			'楽器',
- 			'その他',
- 			'フリーサウンドの墓',
- 			'MIDI',
- 		];
-
- 		var sounds = [];
- 		var activeCat = 'すべて';
- 		var activeBit = 'all';
+		var activeCat = 'すべて';
+		var activeBit = 'all';
 		var activeTag = '';
- 		var audio = new Audio();
- 		var currentSrc = ''; // 再生中／一時停止中の音源URL
- 		var currentStem = '';
+		var audio = new Audio();
+		var currentSrc = '';
 
- 		function esc(s) {
- 			return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
- 				return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
- 			});
- 		}
- 		function flat(v) {
- 			if (Array.isArray(v)) return v.join(' ');
- 			return v == null ? '' : String(v);
- 		}
- 		function stemOf(file) {
- 			return String(file || '').replace(/\.[^.]+$/, '');
- 		}
- 		function encPath(p) {
- 			return String(p || '')
- 				.split('/')
- 				.map(encodeURIComponent)
- 				.join('/');
- 		}
- 		function formatDuration(sec) {
- 			var d = Number(sec);
- 			if (!isFinite(d) || d <= 0) return '';
- 			if (d < 1) return d.toFixed(2).replace(/0$/, '') + '秒';
- 			return d.toFixed(1) + '秒';
- 		}
-
- 		/* ---- 再生（単一プレイヤー、再生／一時停止トグル） ---- */
- 		function paintPlayState() {
- 			var btns = listEl.querySelectorAll('.se__play');
- 			Array.prototype.forEach.call(btns, function (btn) {
- 				var isCurrent = currentSrc !== '' && btn.dataset.src === currentSrc;
- 				var isPlaying = isCurrent && !audio.paused && !audio.ended;
- 				btn.classList.toggle('is-playing', isPlaying);
- 				btn.textContent = isPlaying ? '❚❚' : '▶';
- 				btn.setAttribute('aria-pressed', String(isPlaying));
- 				btn.setAttribute(
- 					'aria-label',
- 					isPlaying
- 						? btn.dataset.stem + ' を一時停止'
- 						: btn.dataset.stem + ' を再生'
- 				);
- 				var card = btn.closest('.se__card');
- 				if (card) card.classList.toggle('is-playing', isPlaying);
- 			});
- 		}
- 		function clearCurrent() {
- 			currentSrc = '';
- 			currentStem = '';
- 			paintPlayState();
- 		}
- 		audio.addEventListener('play', paintPlayState);
- 		audio.addEventListener('pause', paintPlayState);
- 		audio.addEventListener('ended', clearCurrent);
- 		audio.addEventListener('error', function () {
- 			if (!currentSrc) return;
- 			clearCurrent();
- 			statusEl.textContent = 'この音を再生できませんでした。';
- 		});
-
- 		listEl.addEventListener('click', function (e) {
- 			var btn = e.target.closest ? e.target.closest('.se__play') : null;
- 			if (!btn || !btn.dataset.src) return;
- 			if (currentSrc === btn.dataset.src) {
- 				if (audio.paused || audio.ended) {
- 					audio.play().catch(function () {});
- 				} else {
- 					audio.pause();
- 				}
- 				return;
- 			}
- 			currentSrc = btn.dataset.src;
- 			currentStem = btn.dataset.stem || '';
- 			audio.src = currentSrc;
- 			audio.play().catch(function () {
- 				clearCurrent();
- 				statusEl.textContent = 'この音を再生できませんでした。';
- 			});
- 			paintPlayState();
- 		});
-
- 		/* ---- カテゴリチップ（カタログから生成） ---- */
- 		function buildCats() {
- 			var counts = {};
- 			sounds.forEach(function (s) {
- 				if (s.category) counts[s.category] = (counts[s.category] || 0) + 1;
- 			});
- 			var cats = CATEGORY_ORDER.filter(function (c) {
- 				return counts[c];
- 			});
- 			Object.keys(counts).forEach(function (c) {
- 				if (cats.indexOf(c) === -1) cats.push(c);
- 			});
- 			var all = ['すべて'].concat(cats);
- 			catsEl.innerHTML = all
- 				.map(function (cat) {
- 					var n = cat === 'すべて' ? sounds.length : counts[cat] || 0;
- 					return (
- 						'<button type="button" class="se__cat" data-cat="' +
- 						esc(cat) +
- 						'" aria-pressed="' +
- 						String(cat === activeCat) +
- 						'">' +
- 						esc(cat) +
- 						'<span class="se__count">' +
- 						n +
- 						'</span></button>'
- 					);
- 				})
- 				.join('');
- 		}
- 		catsEl.addEventListener('click', function (e) {
- 			var btn = e.target.closest ? e.target.closest('.se__cat') : null;
- 			if (!btn) return;
- 			activeCat = btn.dataset.cat;
- 			Array.prototype.forEach.call(catsEl.querySelectorAll('.se__cat'), function (b) {
- 				b.setAttribute('aria-pressed', String(b === btn));
- 			});
- 			render();
- 		});
- 		bitBtns.forEach(function (btn) {
- 			btn.addEventListener('click', function () {
- 				activeBit = btn.dataset.bit;
- 				bitBtns.forEach(function (b) {
- 					b.setAttribute('aria-pressed', String(b === btn));
- 				});
- 				render();
- 			});
- 		});
- 		searchEl.addEventListener('input', render);
-
- 		function tagsOf(s){return flat(s.tags).split(/[;\s]+/).filter(Boolean);}
-		function buildTags(){
-			var counts={}; sounds.forEach(function(s){tagsOf(s).forEach(function(t){counts[t]=(counts[t]||0)+1;});});
-			var all=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]||a.localeCompare(b,'ja');});
-			function chip(t){return '<button type="button" class="se__tag" data-tag="'+esc(t)+'" aria-pressed="'+String(t===activeTag)+'">#'+esc(t)+'<span class="se__count">'+counts[t]+'</span></button>';}
-			tagsEl.innerHTML=all.slice(0,12).map(chip).join('');
-			allTagsEl.innerHTML=all.map(chip).join('');
+		/* ---- URLクエリ（?cat=&tag=&q=&bit=）---- */
+		function readQuery() {
+			var p = new URLSearchParams(location.search);
+			if (p.get('cat')) activeCat = p.get('cat');
+			if (p.get('tag')) activeTag = p.get('tag');
+			if (p.get('q')) searchEl.value = p.get('q');
+			var b = p.get('bit') || p.get('8bit');
+			if (b === '8' || b === '1' || b === 'true') activeBit = '8';
+			else if (b === 'other') activeBit = 'other';
 		}
-		function setTag(t){activeTag=(activeTag===t?'':t);buildTags();render();}
-		[tagsEl,allTagsEl].forEach(function(el){el.addEventListener('click',function(e){var b=e.target.closest?e.target.closest('.se__tag'):null;if(b)setTag(b.dataset.tag);});});
-		clearBtn.addEventListener('click',function(){activeCat='すべて';activeBit='all';activeTag='';searchEl.value='';buildCats();buildTags();bitBtns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.bit==='all'));});render();});
-		/* ---- 一覧描画 ---- */
- 		function matches(s, words) {
- 			if (activeCat !== 'すべて' && s.category !== activeCat) return false;
- 			var is8 = String(s.bit_depth) === '8';
- 			if (activeBit === '8' && !is8) return false;
- 			if (activeBit === 'other' && is8) return false;
-			if (activeTag && tagsOf(s).indexOf(activeTag)===-1) return false;
- 			if (!words.length) return true;
- 			var hay = [
- 				stemOf(s.file),
- 				s.file,
- 				s.description,
- 				flat(s.tags),
- 				s.onomatopoeia,
- 				flat(s.use_cases),
- 				s.ai_description,
- 				s.category,
- 			]
- 				.join(' ')
- 				.replace(/;/g, ' ')
- 				.toLowerCase();
- 			return words.every(function (w) {
- 				return hay.indexOf(w) !== -1;
- 			});
- 		}
+		function writeQuery() {
+			var p = new URLSearchParams();
+			if (activeCat !== 'すべて') p.set('cat', activeCat);
+			if (activeTag) p.set('tag', activeTag);
+			var q = searchEl.value.trim();
+			if (q) p.set('q', q);
+			if (activeBit !== 'all') p.set('bit', activeBit);
+			var qs = p.toString();
+			history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+		}
 
- 		function cardHtml(s) {
- 			var stem = stemOf(s.file);
- 			var is8 = String(s.bit_depth) === '8';
- 			var meta = [formatDuration(s.duration_sec), s.onomatopoeia]
- 				.filter(Boolean)
- 				.join(' ・ ');
- 			var dl = '';
- 			if (s.wav_path) {
- 				dl +=
- 					'<a class="se__dlbtn" href="' +
- 					esc(encPath(s.wav_path)) +
- 					'" download="' +
- 					esc(stem + '.wav') +
- 					'" aria-label="' +
- 					esc(stem) +
- 					' のWAVをダウンロード">WAV</a>';
- 			}
- 			if (s.mp3_path) {
- 				dl +=
- 					'<a class="se__dlbtn" href="' +
- 					esc(encPath(s.mp3_path)) +
- 					'" download="' +
- 					esc(stem + '.mp3') +
- 					'" aria-label="' +
- 					esc(stem) +
- 					' のMP3をダウンロード">MP3</a>';
- 			}
- 			if (s.ogg_path) {
- 				dl +=
- 					'<a class="se__dlbtn" href="' +
- 					esc(encPath(s.ogg_path)) +
- 					'" download="' +
- 					esc(stem + '.ogg') +
- 					'" aria-label="' +
- 					esc(stem) +
- 					' のOGGをダウンロード">OGG</a>';
- 			}
- 			return (
- 				'<li class="se__card">' +
- 				'<button type="button" class="se__play" data-src="' +
- 				esc(encPath(s.mp3_path || s.ogg_path || '')) +
- 				'" data-stem="' +
- 				esc(stem) +
- 				'" aria-pressed="false" aria-label="' +
- 				esc(stem) +
- 				' を再生">▶</button>' +
- 				'<div class="se__body">' +
- 				'<div class="se__title-row"><h3 class="se__name">' +
- 				esc(stem) +
- 				'</h3>' +
- 				(s.category ? '<span class="se__catchip">' + esc(s.category) + '</span>' : '') +
-				(is8 ? '<span class="se__badge">8bit</span>' : '') +
- 				'</div>' +
- 				'<p class="se__desc" title="' +
- 				esc(s.description) +
- 				'">' +
- 				esc(s.description) +
- 				'</p>' +
- 				(meta ? '<p class="se__meta">' + esc(meta) + '</p>' : '') +
- 				(tagsOf(s).length?'<div class="se__cardtags">'+tagsOf(s).map(function(t){return '<button type="button" class="se__cardtag" data-tag="'+esc(t)+'">#'+esc(t)+'</button>';}).join('')+'</div>':'') +
-				(dl ? '<div class="se__dl">' + dl + '</div>' : '') +
- 				'</div></li>'
- 			);
- 		}
+		/* ---- 再生（単一プレイヤー） ---- */
+		function paintPlayState() {
+			Array.prototype.forEach.call(listEl.querySelectorAll('.se__play'), function (btn) {
+				var isCurrent = currentSrc !== '' && btn.dataset.src === currentSrc;
+				var isPlaying = isCurrent && !audio.paused && !audio.ended;
+				btn.classList.toggle('is-playing', isPlaying);
+				btn.textContent = isPlaying ? '❚❚' : '▶';
+				btn.setAttribute('aria-pressed', String(isPlaying));
+				btn.setAttribute('aria-label', btn.dataset.stem + (isPlaying ? ' を一時停止' : ' を再生'));
+			});
+		}
+		function clearCurrent() { currentSrc = ''; paintPlayState(); }
+		audio.addEventListener('play', paintPlayState);
+		audio.addEventListener('pause', paintPlayState);
+		audio.addEventListener('ended', clearCurrent);
+		audio.addEventListener('error', function () {
+			if (!currentSrc) return;
+			clearCurrent();
+			statusEl.textContent = 'この音を再生できませんでした。';
+		});
 
- 		function render() {
- 			var q = searchEl.value.trim().toLowerCase();
- 			var words = q ? q.split(/\s+/) : [];
- 			var filtered = sounds.filter(function (s) {
- 				return matches(s, words);
- 			});
- 			statusEl.textContent =
- 				filtered.length === sounds.length
- 					? sounds.length + ' 件'
- 					: filtered.length + ' 件（全 ' + sounds.length + ' 件中）';
- 			emptyEl.hidden = filtered.length !== 0;
-			clearBtn.hidden = !(activeCat!=='すべて'||activeBit!=='all'||activeTag||searchEl.value.trim());
- 			listEl.innerHTML = filtered.map(cardHtml).join('');
- 			// 絞り込みで再描画しても、再生中のカード表示を復元する
- 			paintPlayState();
- 		}
+		listEl.addEventListener('click', function (e) {
+			var tagBtn = e.target.closest ? e.target.closest('.se__cardtag') : null;
+			if (tagBtn) { setTag(tagBtn.dataset.tag); return; }
+			var btn = e.target.closest ? e.target.closest('.se__play') : null;
+			if (!btn || !btn.dataset.src) return;
+			if (currentSrc === btn.dataset.src) {
+				if (audio.paused || audio.ended) audio.play().catch(function () {});
+				else audio.pause();
+				return;
+			}
+			currentSrc = btn.dataset.src;
+			audio.src = currentSrc;
+			audio.play().catch(function () {
+				clearCurrent();
+				statusEl.textContent = 'この音を再生できませんでした。';
+			});
+			paintPlayState();
+		});
 
- 		/* ---- カタログ読み込み ---- */
- 		function load() {
- 			statusEl.textContent = '読み込み中…';
- 			errorEl.hidden = true;
- 			listEl.setAttribute('aria-busy', 'true');
- 			fetch('/se/catalog.json')
- 				.then(function (r) {
- 					if (!r.ok) throw new Error('HTTP ' + r.status);
- 					return r.json();
- 				})
- 				.then(function (data) {
- 					sounds = Array.isArray(data) ? data : data.sounds || data.items || [];
- 					buildCats();
- 					buildTags();
- 					render();
- 				})
- 				.catch(function () {
- 					sounds = [];
- 					listEl.innerHTML = '';
- 					emptyEl.hidden = true;
- 					errorEl.hidden = false;
- 					statusEl.textContent = '読み込みエラー';
- 				})
- 				.then(function () {
- 					listEl.setAttribute('aria-busy', 'false');
- 				});
- 		}
- 		retryBtn.addEventListener('click', load);
- 		load();
- 	})();
- </script>
+		/* ---- 絞り込み（静的DOMの表示/非表示） ---- */
+		function paintChips() {
+			Array.prototype.forEach.call(catsEl.querySelectorAll('.se__cat'), function (b) {
+				b.setAttribute('aria-pressed', String(b.dataset.cat === activeCat));
+			});
+			[tagsEl, allTagsEl].forEach(function (el) {
+				Array.prototype.forEach.call(el.querySelectorAll('.se__tag'), function (b) {
+					b.setAttribute('aria-pressed', String(b.dataset.tag === activeTag));
+				});
+			});
+			bitBtns.forEach(function (b) {
+				b.setAttribute('aria-pressed', String(b.dataset.bit === activeBit));
+			});
+		}
+		function render() {
+			var q = searchEl.value.trim().toLowerCase();
+			var words = q ? q.split(/\s+/) : [];
+			var shown = 0;
+			cards.forEach(function (card) {
+				var ok = true;
+				if (activeCat !== 'すべて' && card.dataset.cat !== activeCat) ok = false;
+				if (ok && activeBit !== 'all' && card.dataset.bit !== activeBit) ok = false;
+				if (ok && activeTag && (' ' + card.dataset.tags + ' ').indexOf(' ' + activeTag + ' ') === -1) ok = false;
+				if (ok && words.length) {
+					var hay = card.dataset.search || '';
+					ok = words.every(function (w) { return hay.indexOf(w) !== -1; });
+				}
+				card.hidden = !ok;
+				if (ok) shown++;
+			});
+			statusEl.textContent = shown === total ? total + ' 件' : shown + ' 件（全 ' + total + ' 件中）';
+			emptyEl.hidden = shown !== 0;
+			clearBtn.hidden = !(activeCat !== 'すべて' || activeBit !== 'all' || activeTag || searchEl.value.trim());
+			paintChips();
+			writeQuery();
+		}
+		function setTag(t) { activeTag = activeTag === t ? '' : t; render(); }
+
+		catsEl.addEventListener('click', function (e) {
+			var btn = e.target.closest ? e.target.closest('.se__cat') : null;
+			if (!btn) return;
+			activeCat = btn.dataset.cat;
+			render();
+		});
+		[tagsEl, allTagsEl].forEach(function (el) {
+			el.addEventListener('click', function (e) {
+				var b = e.target.closest ? e.target.closest('.se__tag') : null;
+				if (b) setTag(b.dataset.tag);
+			});
+		});
+		bitBtns.forEach(function (btn) {
+			btn.addEventListener('click', function () { activeBit = btn.dataset.bit; render(); });
+		});
+		searchEl.addEventListener('input', render);
+		clearBtn.addEventListener('click', function () {
+			activeCat = 'すべて'; activeBit = 'all'; activeTag = ''; searchEl.value = '';
+			render();
+		});
+
+		readQuery();
+		render();
+	})();
+</script>

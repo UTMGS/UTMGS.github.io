@@ -28,7 +28,8 @@
     "zero_crossing_rate": "0.207",
     "attack_ms": "105",
     "stereo_width": "0.798",
-    "original_file": "19chn_ord_22.wav"
+    "original_file": "19chn_ord_22.wav",
+    "wav_path": "/se/wav/bright_noise_instrument_7s.wav"
   },
   {
     "file": "footsteps_30s.wav",
@@ -59,7 +60,8 @@
     "zero_crossing_rate": "0.012",
     "attack_ms": "479",
     "stereo_width": "0.000",
-    "original_file": "_asi6_30byo.wav"
+    "original_file": "_asi6_30byo.wav",
+    "wav_path": "/se/wav/footsteps_30s.wav"
   },
   {
     "file": "footsteps_30s_2.wav",
@@ -90,7 +92,8 @@
     "zero_crossing_rate": "0.034",
     "attack_ms": "9239",
     "stereo_width": "0.000",
-    "original_file": "_asi6_30byo2.wav"
+    "original_file": "_asi6_30byo2.wav",
+    "wav_path": "/se/wav/footsteps_30s_2.wav"
   },
   {
     "file": "ui_decide_low.wav",
@@ -121,7 +124,8 @@
     "zero_crossing_rate": "0.001",
     "attack_ms": "16",
     "stereo_width": "0.000",
-    "original_file": "_db1.wav"
+    "original_file": "_db1.wav",
+    "wav_path": "/se/wav/ui_decide_low.wav"
   },
   {
     "file": "a_voice_tone.wav",
@@ -152,7 +156,8 @@
     "zero_crossing_rate": "0.088",
     "attack_ms": "518",
     "stereo_width": "0.167",
-    "original_file": "a.wav"
+    "original_file": "a.wav",
+    "wav_path": "/se/wav/a_voice_tone.wav"
   },
   {
     "file": "a_voice_noise.wav",
@@ -183,7 +188,8 @@
     "zero_crossing_rate": "0.272",
     "attack_ms": "734",
     "stereo_width": "0.273",
-    "original_file": "a__v2.wav"
+    "original_file": "a__v2.wav",
+    "wav_path": "/se/wav/a_voice_noise.wav"
   },
   {
     "file": "ame.wav",
@@ -214,7 +220,8 @@
     "zero_crossing_rate": "0.094",
     "attack_ms": "2166",
     "stereo_width": "0.000",
-    "original_file": "ame.wav"
+    "original_file": "ame.wav",
+    "wav_path": "/se/wav/ame.wav"
   },
   {
     "file": "ame1.wav",
@@ -245,7 +252,8 @@
     "zero_crossing_rate": "0.484",
     "attack_ms": "2313",
     "stereo_width": "0.000",
-    "original_file": "ame1.wav"
+    "original_file": "ame1.wav",
+    "wav_path": "/se/wav/ame1.wav"
   },
   {
     "file": "aranami.wav",
@@ -276,7 +284,8 @@
     "zero_crossing_rate": "0.030",
     "attack_ms": "217",
     "stereo_width": "0.000",
-    "original_file": "aranami.wav"
+    "original_file": "aranami.wav",
+    "wav_path": "/se/wav/aranami.wav"
   },
   {
     "file": "footsteps_10.wav",
@@ -307,7 +316,8 @@
     "zero_crossing_rate": "0.052",
     "attack_ms": "15",
     "stereo_width": "0.000",
-    "original_file": "asi10.wav"
+    "original_file": "asi10.wav",
+    "wav_path": "/se/wav/footsteps_10.wav"
   },
   {
     "file": "footsteps_2.wav",
@@ -338,7 +348,8 @@
     "zero_crossing_rate": "0.014",
     "attack_ms": "2211",
     "stereo_width": "0.000",
-    "original_file": "asi2.wav"
+    "original_file": "asi2.wav",
+    "wav_path": "/se/wav/footsteps_2.wav"
   },
   {
     "file": "footsteps_3.wav",
@@ -369,7 +380,8 @@
     "zero_crossing_rate": "0.024",
     "attack_ms": "675",
     "stereo_width": "0.000",
-    "original_file": "asi3.wav"
+    "original_file": "asi3.wav",
+    "wav_path": "/se/wav/footsteps_3.wav"
   },
   {
     "file": "footsteps_4.wav",
@@ -400,7 +412,8 @@
     "zero_crossing_rate": "0.084",
     "attack_ms": "2356",
     "stereo_width": "0.000",
-    "original_file": "asi4.wav"
+    "original_file": "asi4.wav",
+    "wav_path": "/se/wav/footsteps_4.wav"
   },
   {
     "file": "footsteps_5.wav",
@@ -431,7 +444,8 @@
     "zero_crossing_rate": "0.011",
     "attack_ms": "233",
     "stereo_width": "0.000",
-    "original_file": "asi5.wav"
+    "original_file": "asi5.wav",
+    "wav_path": "/se/wav/footsteps_5.wav"
   },
   {
     "file": "footsteps_6.wav",
@@ -462,7 +476,8 @@
     "zero_crossing_rate": "0.013",
     "attack_ms": "0",
     "stereo_width": "0.000",
-    "original_file": "asi6.wav"
+    "original_file": "asi6.wav",
+    "wav_path": "/se/wav/footsteps_6.wav"
   },
   {
     "file": "footsteps_10s.wav",
@@ -493,7 +508,8 @@
     "zero_crossing_rate": "0.012",
     "attack_ms": "479",
     "stereo_width": "0.000",
-    "original_file": "asi6_10byo (mp3cut.net).wav"
+    "original_file": "asi6_10byo (mp3cut.net).wav",
+    "wav_path": "/se/wav/footsteps_10s.wav"
   },
   {
     "file": "footsteps_10s_2.wav",
@@ -524,7 +540,8 @@
     "zero_crossing_rate": "0.035",
     "attack_ms": "9239",
     "stereo_width": "0.000",
-    "original_file": "asi6_10byo2 (mp3cut.net).wav"
+    "original_file": "asi6_10byo2 (mp3cut.net).wav",
+    "wav_path": "/se/wav/footsteps_10s_2.wav"
   },
   {
     "file": "footsteps_7.wav",
@@ -555,7 +572,8 @@
     "zero_crossing_rate": "0.003",
     "attack_ms": "1388",
     "stereo_width": "0.000",
-    "original_file": "asi7.wav"
+    "original_file": "asi7.wav",
+    "wav_path": "/se/wav/footsteps_7.wav"
   },
   {
     "file": "footsteps_8.wav",
@@ -586,7 +604,8 @@
     "zero_crossing_rate": "0.002",
     "attack_ms": "340",
     "stereo_width": "0.000",
-    "original_file": "asi8.wav"
+    "original_file": "asi8.wav",
+    "wav_path": "/se/wav/footsteps_8.wav"
   },
   {
     "file": "footsteps_9.wav",
@@ -617,7 +636,8 @@
     "zero_crossing_rate": "0.017",
     "attack_ms": "464",
     "stereo_width": "0.000",
-    "original_file": "asi9.wav"
+    "original_file": "asi9.wav",
+    "wav_path": "/se/wav/footsteps_9.wav"
   },
   {
     "file": "asioto.wav",
@@ -648,7 +668,8 @@
     "zero_crossing_rate": "0.011",
     "attack_ms": "174",
     "stereo_width": "0.000",
-    "original_file": "asioto.wav"
+    "original_file": "asioto.wav",
+    "wav_path": "/se/wav/asioto.wav"
   },
   {
     "file": "tone_low_023.wav",
@@ -679,7 +700,8 @@
     "zero_crossing_rate": "0.017",
     "attack_ms": "532",
     "stereo_width": "0.153",
-    "original_file": "audio recording 023.wav"
+    "original_file": "audio recording 023.wav",
+    "wav_path": "/se/wav/tone_low_023.wav"
   },
   {
     "file": "tone_024.wav",
@@ -710,7 +732,8 @@
     "zero_crossing_rate": "0.032",
     "attack_ms": "528",
     "stereo_width": "0.315",
-    "original_file": "audio recording 024.wav"
+    "original_file": "audio recording 024.wav",
+    "wav_path": "/se/wav/tone_024.wav"
   },
   {
     "file": "tone_b_short.wav",
@@ -741,7 +764,8 @@
     "zero_crossing_rate": "0.344",
     "attack_ms": "87",
     "stereo_width": "0.249",
-    "original_file": "b.wav"
+    "original_file": "b.wav",
+    "wav_path": "/se/wav/tone_b_short.wav"
   },
   {
     "file": "bachi.wav",
@@ -772,7 +796,8 @@
     "zero_crossing_rate": "0.134",
     "attack_ms": "20",
     "stereo_width": "0.000",
-    "original_file": "bachi.wav"
+    "original_file": "bachi.wav",
+    "wav_path": "/se/wav/bachi.wav"
   },
   {
     "file": "bahu.wav",
@@ -803,7 +828,8 @@
     "zero_crossing_rate": "0.021",
     "attack_ms": "20",
     "stereo_width": "0.000",
-    "original_file": "bahu.wav"
+    "original_file": "bahu.wav",
+    "wav_path": "/se/wav/bahu.wav"
   },
   {
     "file": "bashi.wav",
@@ -834,7 +860,8 @@
     "zero_crossing_rate": "0.197",
     "attack_ms": "34",
     "stereo_width": "0.000",
-    "original_file": "bashi.wav"
+    "original_file": "bashi.wav",
+    "wav_path": "/se/wav/bashi.wav"
   },
   {
     "file": "bashi2.wav",
@@ -865,7 +892,8 @@
     "zero_crossing_rate": "0.210",
     "attack_ms": "12",
     "stereo_width": "0.000",
-    "original_file": "bashi2.wav"
+    "original_file": "bashi2.wav",
+    "wav_path": "/se/wav/bashi2.wav"
   },
   {
     "file": "basi.wav",
@@ -896,7 +924,8 @@
     "zero_crossing_rate": "0.455",
     "attack_ms": "92",
     "stereo_width": "0.000",
-    "original_file": "basi.wav"
+    "original_file": "basi.wav",
+    "wav_path": "/se/wav/basi.wav"
   },
   {
     "file": "basi_2.wav",
@@ -927,7 +956,8 @@
     "zero_crossing_rate": "0.360",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "basi__v2.wav"
+    "original_file": "basi__v2.wav",
+    "wav_path": "/se/wav/basi_2.wav"
   },
   {
     "file": "basi2.wav",
@@ -958,7 +988,8 @@
     "zero_crossing_rate": "0.133",
     "attack_ms": "180",
     "stereo_width": "0.000",
-    "original_file": "basi2.wav"
+    "original_file": "basi2.wav",
+    "wav_path": "/se/wav/basi2.wav"
   },
   {
     "file": "ambient_noise_loop_29s.wav",
@@ -989,7 +1020,8 @@
     "zero_crossing_rate": "0.157",
     "attack_ms": "13375",
     "stereo_width": "0.994",
-    "original_file": "bh.wav"
+    "original_file": "bh.wav",
+    "wav_path": "/se/wav/ambient_noise_loop_29s.wav"
   },
   {
     "file": "bi.wav",
@@ -1020,7 +1052,8 @@
     "zero_crossing_rate": "0.157",
     "attack_ms": "4",
     "stereo_width": "0.000",
-    "original_file": "bi.wav"
+    "original_file": "bi.wav",
+    "wav_path": "/se/wav/bi.wav"
   },
   {
     "file": "bishaguru.wav",
@@ -1051,7 +1084,8 @@
     "zero_crossing_rate": "0.106",
     "attack_ms": "168",
     "stereo_width": "0.000",
-    "original_file": "bishaguru.wav"
+    "original_file": "bishaguru.wav",
+    "wav_path": "/se/wav/bishaguru.wav"
   },
   {
     "file": "bishao.wav",
@@ -1082,7 +1116,8 @@
     "zero_crossing_rate": "0.210",
     "attack_ms": "117",
     "stereo_width": "0.000",
-    "original_file": "bishao.wav"
+    "original_file": "bishao.wav",
+    "wav_path": "/se/wav/bishao.wav"
   },
   {
     "file": "bishon.wav",
@@ -1113,7 +1148,8 @@
     "zero_crossing_rate": "0.118",
     "attack_ms": "142",
     "stereo_width": "0.000",
-    "original_file": "bishon.wav"
+    "original_file": "bishon.wav",
+    "wav_path": "/se/wav/bishon.wav"
   },
   {
     "file": "bo_hanabi.wav",
@@ -1144,7 +1180,8 @@
     "zero_crossing_rate": "0.384",
     "attack_ms": "2111",
     "stereo_width": "0.000",
-    "original_file": "bo-hanabi.wav"
+    "original_file": "bo-hanabi.wav",
+    "wav_path": "/se/wav/bo_hanabi.wav"
   },
   {
     "file": "bogo.wav",
@@ -1175,7 +1212,8 @@
     "zero_crossing_rate": "0.016",
     "attack_ms": "14",
     "stereo_width": "0.000",
-    "original_file": "bogo.wav"
+    "original_file": "bogo.wav",
+    "wav_path": "/se/wav/bogo.wav"
   },
   {
     "file": "bokaan.wav",
@@ -1206,7 +1244,8 @@
     "zero_crossing_rate": "0.008",
     "attack_ms": "40",
     "stereo_width": "0.000",
-    "original_file": "bokaan.wav"
+    "original_file": "bokaan.wav",
+    "wav_path": "/se/wav/bokaan.wav"
   },
   {
     "file": "bokaan_2.wav",
@@ -1237,7 +1276,8 @@
     "zero_crossing_rate": "0.013",
     "attack_ms": "56",
     "stereo_width": "0.000",
-    "original_file": "bokaan__v2.wav"
+    "original_file": "bokaan__v2.wav",
+    "wav_path": "/se/wav/bokaan_2.wav"
   },
   {
     "file": "bokan.wav",
@@ -1268,7 +1308,8 @@
     "zero_crossing_rate": "0.127",
     "attack_ms": "8",
     "stereo_width": "0.000",
-    "original_file": "bokan.wav"
+    "original_file": "bokan.wav",
+    "wav_path": "/se/wav/bokan.wav"
   },
   {
     "file": "bokan_2.wav",
@@ -1299,7 +1340,8 @@
     "zero_crossing_rate": "0.020",
     "attack_ms": "496",
     "stereo_width": "0.000",
-    "original_file": "bokan__v2.wav"
+    "original_file": "bokan__v2.wav",
+    "wav_path": "/se/wav/bokan_2.wav"
   },
   {
     "file": "bokan_3.wav",
@@ -1330,7 +1372,8 @@
     "zero_crossing_rate": "0.147",
     "attack_ms": "13",
     "stereo_width": "0.000",
-    "original_file": "bokan__v3.wav"
+    "original_file": "bokan__v3.wav",
+    "wav_path": "/se/wav/bokan_3.wav"
   },
   {
     "file": "bokan2.wav",
@@ -1361,7 +1404,8 @@
     "zero_crossing_rate": "0.142",
     "attack_ms": "34",
     "stereo_width": "0.000",
-    "original_file": "bokan2.wav"
+    "original_file": "bokan2.wav",
+    "wav_path": "/se/wav/bokan2.wav"
   },
   {
     "file": "bokan2_2.wav",
@@ -1392,7 +1436,8 @@
     "zero_crossing_rate": "0.075",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "bokan2__v2.wav"
+    "original_file": "bokan2__v2.wav",
+    "wav_path": "/se/wav/bokan2_2.wav"
   },
   {
     "file": "bone.wav",
@@ -1423,7 +1468,8 @@
     "zero_crossing_rate": "0.026",
     "attack_ms": "3",
     "stereo_width": "0.000",
-    "original_file": "bone.wav"
+    "original_file": "bone.wav",
+    "wav_path": "/se/wav/bone.wav"
   },
   {
     "file": "bonyobonyo.wav",
@@ -1454,7 +1500,8 @@
     "zero_crossing_rate": "0.117",
     "attack_ms": "0",
     "stereo_width": "0.000",
-    "original_file": "bonyobonyo.wav"
+    "original_file": "bonyobonyo.wav",
+    "wav_path": "/se/wav/bonyobonyo.wav"
   },
   {
     "file": "bosu.wav",
@@ -1485,7 +1532,8 @@
     "zero_crossing_rate": "0.125",
     "attack_ms": "14",
     "stereo_width": "0.000",
-    "original_file": "bosu.wav"
+    "original_file": "bosu.wav",
+    "wav_path": "/se/wav/bosu.wav"
   },
   {
     "file": "bouhatei.wav",
@@ -1516,7 +1564,8 @@
     "zero_crossing_rate": "0.318",
     "attack_ms": "4051",
     "stereo_width": "0.000",
-    "original_file": "bouhatei.wav"
+    "original_file": "bouhatei.wav",
+    "wav_path": "/se/wav/bouhatei.wav"
   },
   {
     "file": "bow.wav",
@@ -1547,7 +1596,8 @@
     "zero_crossing_rate": "0.026",
     "attack_ms": "44",
     "stereo_width": "0.000",
-    "original_file": "bow.wav"
+    "original_file": "bow.wav",
+    "wav_path": "/se/wav/bow.wav"
   },
   {
     "file": "bubu.wav",
@@ -1578,7 +1628,8 @@
     "zero_crossing_rate": "0.052",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "bubu.wav"
+    "original_file": "bubu.wav",
+    "wav_path": "/se/wav/bubu.wav"
   },
   {
     "file": "bubu_2.wav",
@@ -1609,7 +1660,8 @@
     "zero_crossing_rate": "0.018",
     "attack_ms": "604",
     "stereo_width": "0.000",
-    "original_file": "bubu__v2.wav"
+    "original_file": "bubu__v2.wav",
+    "wav_path": "/se/wav/bubu_2.wav"
   },
   {
     "file": "buhii.wav",
@@ -1640,7 +1692,8 @@
     "zero_crossing_rate": "0.130",
     "attack_ms": "67",
     "stereo_width": "0.000",
-    "original_file": "buhii.wav"
+    "original_file": "buhii.wav",
+    "wav_path": "/se/wav/buhii.wav"
   },
   {
     "file": "bui.wav",
@@ -1671,7 +1724,8 @@
     "zero_crossing_rate": "0.103",
     "attack_ms": "9",
     "stereo_width": "0.000",
-    "original_file": "bui.wav"
+    "original_file": "bui.wav",
+    "wav_path": "/se/wav/bui.wav"
   },
   {
     "file": "buire.wav",
@@ -1702,7 +1756,8 @@
     "zero_crossing_rate": "0.103",
     "attack_ms": "180",
     "stereo_width": "0.000",
-    "original_file": "buire.wav"
+    "original_file": "buire.wav",
+    "wav_path": "/se/wav/buire.wav"
   },
   {
     "file": "bupyo.wav",
@@ -1733,7 +1788,8 @@
     "zero_crossing_rate": "0.039",
     "attack_ms": "33",
     "stereo_width": "0.000",
-    "original_file": "bupyo.wav"
+    "original_file": "bupyo.wav",
+    "wav_path": "/se/wav/bupyo.wav"
   },
   {
     "file": "bupyo2.wav",
@@ -1764,7 +1820,8 @@
     "zero_crossing_rate": "0.038",
     "attack_ms": "25",
     "stereo_width": "0.000",
-    "original_file": "bupyo2.wav"
+    "original_file": "bupyo2.wav",
+    "wav_path": "/se/wav/bupyo2.wav"
   },
   {
     "file": "buuu.wav",
@@ -1795,7 +1852,8 @@
     "zero_crossing_rate": "0.024",
     "attack_ms": "23",
     "stereo_width": "0.000",
-    "original_file": "buuu.wav"
+    "original_file": "buuu.wav",
+    "wav_path": "/se/wav/buuu.wav"
   },
   {
     "file": "buuu_2.wav",
@@ -1826,7 +1884,8 @@
     "zero_crossing_rate": "0.062",
     "attack_ms": "32",
     "stereo_width": "0.000",
-    "original_file": "buuu__v2.wav"
+    "original_file": "buuu__v2.wav",
+    "wav_path": "/se/wav/buuu_2.wav"
   },
   {
     "file": "buuu_3.wav",
@@ -1857,7 +1916,8 @@
     "zero_crossing_rate": "0.064",
     "attack_ms": "110",
     "stereo_width": "0.000",
-    "original_file": "buuu__v3.wav"
+    "original_file": "buuu__v3.wav",
+    "wav_path": "/se/wav/buuu_3.wav"
   },
   {
     "file": "buyobuyo.wav",
@@ -1888,7 +1948,8 @@
     "zero_crossing_rate": "0.176",
     "attack_ms": "27",
     "stereo_width": "0.000",
-    "original_file": "buyobuyo.wav"
+    "original_file": "buyobuyo.wav",
+    "wav_path": "/se/wav/buyobuyo.wav"
   },
   {
     "file": "buzz_tone_high.wav",
@@ -1919,7 +1980,8 @@
     "zero_crossing_rate": "0.184",
     "attack_ms": "21",
     "stereo_width": "0.000",
-    "original_file": "buzz_but-wwwbeat-1894.wav"
+    "original_file": "buzz_but-wwwbeat-1894.wav",
+    "wav_path": "/se/wav/buzz_tone_high.wav"
   },
   {
     "file": "byke.wav",
@@ -1950,7 +2012,8 @@
     "zero_crossing_rate": "0.034",
     "attack_ms": "2069",
     "stereo_width": "0.000",
-    "original_file": "byke.wav"
+    "original_file": "byke.wav",
+    "wav_path": "/se/wav/byke.wav"
   },
   {
     "file": "bright_tone_ch.wav",
@@ -1981,7 +2044,8 @@
     "zero_crossing_rate": "0.516",
     "attack_ms": "1",
     "stereo_width": "0.000",
-    "original_file": "ch.wav"
+    "original_file": "ch.wav",
+    "wav_path": "/se/wav/bright_tone_ch.wav"
   },
   {
     "file": "cha.wav",
@@ -2012,7 +2076,8 @@
     "zero_crossing_rate": "0.035",
     "attack_ms": "15",
     "stereo_width": "0.000",
-    "original_file": "cha.wav"
+    "original_file": "cha.wav",
+    "wav_path": "/se/wav/cha.wav"
   },
   {
     "file": "cha2.wav",
@@ -2043,7 +2108,8 @@
     "zero_crossing_rate": "0.070",
     "attack_ms": "13",
     "stereo_width": "0.000",
-    "original_file": "cha2.wav"
+    "original_file": "cha2.wav",
+    "wav_path": "/se/wav/cha2.wav"
   },
   {
     "file": "chime_bell.wav",
@@ -2074,7 +2140,8 @@
     "zero_crossing_rate": "0.032",
     "attack_ms": "1505",
     "stereo_width": "0.000",
-    "original_file": "chaim.wav"
+    "original_file": "chaim.wav",
+    "wav_path": "/se/wav/chime_bell.wav"
   },
   {
     "file": "chime_bell_long.wav",
@@ -2105,7 +2172,8 @@
     "zero_crossing_rate": "0.119",
     "attack_ms": "7700",
     "stereo_width": "0.000",
-    "original_file": "chaim2.wav"
+    "original_file": "chaim2.wav",
+    "wav_path": "/se/wav/chime_bell_long.wav"
   },
   {
     "file": "cho.wav",
@@ -2136,7 +2204,8 @@
     "zero_crossing_rate": "0.095",
     "attack_ms": "23",
     "stereo_width": "0.000",
-    "original_file": "cho.wav"
+    "original_file": "cho.wav",
+    "wav_path": "/se/wav/cho.wav"
   },
   {
     "file": "chu.wav",
@@ -2167,7 +2236,8 @@
     "zero_crossing_rate": "0.059",
     "attack_ms": "102",
     "stereo_width": "0.000",
-    "original_file": "chu.wav"
+    "original_file": "chu.wav",
+    "wav_path": "/se/wav/chu.wav"
   },
   {
     "file": "chu1.wav",
@@ -2198,7 +2268,8 @@
     "zero_crossing_rate": "0.219",
     "attack_ms": "42",
     "stereo_width": "0.000",
-    "original_file": "chu1.wav"
+    "original_file": "chu1.wav",
+    "wav_path": "/se/wav/chu1.wav"
   },
   {
     "file": "chu2.wav",
@@ -2229,7 +2300,8 @@
     "zero_crossing_rate": "0.024",
     "attack_ms": "203",
     "stereo_width": "0.000",
-    "original_file": "chu2.wav"
+    "original_file": "chu2.wav",
+    "wav_path": "/se/wav/chu2.wav"
   },
   {
     "file": "chui.wav",
@@ -2260,7 +2332,8 @@
     "zero_crossing_rate": "0.180",
     "attack_ms": "73",
     "stereo_width": "0.000",
-    "original_file": "chui.wav"
+    "original_file": "chui.wav",
+    "wav_path": "/se/wav/chui.wav"
   },
   {
     "file": "chumimin.wav",
@@ -2291,7 +2364,8 @@
     "zero_crossing_rate": "0.377",
     "attack_ms": "157",
     "stereo_width": "0.000",
-    "original_file": "chumimin.wav"
+    "original_file": "chumimin.wav",
+    "wav_path": "/se/wav/chumimin.wav"
   },
   {
     "file": "clack.wav",
@@ -2322,7 +2396,8 @@
     "zero_crossing_rate": "0.066",
     "attack_ms": "8",
     "stereo_width": "0.000",
-    "original_file": "clack.wav"
+    "original_file": "clack.wav",
+    "wav_path": "/se/wav/clack.wav"
   },
   {
     "file": "hand_clap.wav",
@@ -2353,7 +2428,8 @@
     "zero_crossing_rate": "0.169",
     "attack_ms": "2",
     "stereo_width": "0.000",
-    "original_file": "clap_25g.wav"
+    "original_file": "clap_25g.wav",
+    "wav_path": "/se/wav/hand_clap.wav"
   },
   {
     "file": "dadada.wav",
@@ -2384,7 +2460,8 @@
     "zero_crossing_rate": "0.173",
     "attack_ms": "7",
     "stereo_width": "0.000",
-    "original_file": "dadada.wav"
+    "original_file": "dadada.wav",
+    "wav_path": "/se/wav/dadada.wav"
   },
   {
     "file": "dageki1.wav",
@@ -2415,7 +2492,8 @@
     "zero_crossing_rate": "0.108",
     "attack_ms": "33",
     "stereo_width": "0.000",
-    "original_file": "dageki1.wav"
+    "original_file": "dageki1.wav",
+    "wav_path": "/se/wav/dageki1.wav"
   },
   {
     "file": "dan.wav",
@@ -2446,7 +2524,8 @@
     "zero_crossing_rate": "0.079",
     "attack_ms": "7",
     "stereo_width": "0.000",
-    "original_file": "dan.wav"
+    "original_file": "dan.wav",
+    "wav_path": "/se/wav/dan.wav"
   },
   {
     "file": "ui_decide_low_short.wav",
@@ -2477,7 +2556,8 @@
     "zero_crossing_rate": "0.006",
     "attack_ms": "16",
     "stereo_width": "0.000",
-    "original_file": "db1.wav"
+    "original_file": "db1.wav",
+    "wav_path": "/se/wav/ui_decide_low_short.wav"
   },
   {
     "file": "denki.wav",
@@ -2508,7 +2588,8 @@
     "zero_crossing_rate": "0.621",
     "attack_ms": "1011",
     "stereo_width": "0.498",
-    "original_file": "denki.wav"
+    "original_file": "denki.wav",
+    "wav_path": "/se/wav/denki.wav"
   },
   {
     "file": "denki_2.wav",
@@ -2539,7 +2620,8 @@
     "zero_crossing_rate": "0.000",
     "attack_ms": "310",
     "stereo_width": "0.000",
-    "original_file": "denki__v2.wav"
+    "original_file": "denki__v2.wav",
+    "wav_path": "/se/wav/denki_2.wav"
   },
   {
     "file": "densha.wav",
@@ -2570,7 +2652,8 @@
     "zero_crossing_rate": "0.020",
     "attack_ms": "4804",
     "stereo_width": "0.535",
-    "original_file": "densha.wav"
+    "original_file": "densha.wav",
+    "wav_path": "/se/wav/densha.wav"
   },
   {
     "file": "densha2.wav",
@@ -2601,7 +2684,8 @@
     "zero_crossing_rate": "0.020",
     "attack_ms": "190",
     "stereo_width": "0.000",
-    "original_file": "densha2.wav"
+    "original_file": "densha2.wav",
+    "wav_path": "/se/wav/densha2.wav"
   },
   {
     "file": "denwa.wav",
@@ -2632,7 +2716,8 @@
     "zero_crossing_rate": "0.134",
     "attack_ms": "17",
     "stereo_width": "0.000",
-    "original_file": "denwa.wav"
+    "original_file": "denwa.wav",
+    "wav_path": "/se/wav/denwa.wav"
   },
   {
     "file": "ui_decide_low_repeat.wav",
@@ -2663,7 +2748,8 @@
     "zero_crossing_rate": "0.029",
     "attack_ms": "31",
     "stereo_width": "0.730",
-    "original_file": "dg.wav"
+    "original_file": "dg.wav",
+    "wav_path": "/se/wav/ui_decide_low_repeat.wav"
   },
   {
     "file": "ui_decide_low_repeat_short.wav",
@@ -2694,7 +2780,8 @@
     "zero_crossing_rate": "0.073",
     "attack_ms": "31",
     "stereo_width": "0.730",
-    "original_file": "dg__v2.wav"
+    "original_file": "dg__v2.wav",
+    "wav_path": "/se/wav/ui_decide_low_repeat_short.wav"
   },
   {
     "file": "doeu.wav",
@@ -2725,7 +2812,8 @@
     "zero_crossing_rate": "0.090",
     "attack_ms": "30",
     "stereo_width": "0.000",
-    "original_file": "doeu.wav"
+    "original_file": "doeu.wav",
+    "wav_path": "/se/wav/doeu.wav"
   },
   {
     "file": "dogu.wav",
@@ -2756,7 +2844,8 @@
     "zero_crossing_rate": "0.037",
     "attack_ms": "199",
     "stereo_width": "0.000",
-    "original_file": "dogu.wav"
+    "original_file": "dogu.wav",
+    "wav_path": "/se/wav/dogu.wav"
   },
   {
     "file": "doku.wav",
@@ -2787,7 +2876,8 @@
     "zero_crossing_rate": "0.080",
     "attack_ms": "13",
     "stereo_width": "0.000",
-    "original_file": "doku.wav"
+    "original_file": "doku.wav",
+    "wav_path": "/se/wav/doku.wav"
   },
   {
     "file": "engine.wav",
@@ -2818,7 +2908,8 @@
     "zero_crossing_rate": "0.001",
     "attack_ms": "273",
     "stereo_width": "0.000",
-    "original_file": "engin.wav"
+    "original_file": "engin.wav",
+    "wav_path": "/se/wav/engine.wav"
   },
   {
     "file": "fa.wav",
@@ -2849,7 +2940,8 @@
     "zero_crossing_rate": "0.027",
     "attack_ms": "28",
     "stereo_width": "0.000",
-    "original_file": "fa.wav"
+    "original_file": "fa.wav",
+    "wav_path": "/se/wav/fa.wav"
   },
   {
     "file": "fan1.wav",
@@ -2880,7 +2972,8 @@
     "zero_crossing_rate": "0.138",
     "attack_ms": "1002",
     "stereo_width": "0.398",
-    "original_file": "fan1.wav"
+    "original_file": "fan1.wav",
+    "wav_path": "/se/wav/fan1.wav"
   },
   {
     "file": "fau.wav",
@@ -2911,7 +3004,8 @@
     "zero_crossing_rate": "0.075",
     "attack_ms": "46",
     "stereo_width": "0.000",
-    "original_file": "fau.wav"
+    "original_file": "fau.wav",
+    "wav_path": "/se/wav/fau.wav"
   },
   {
     "file": "fau2.wav",
@@ -2942,7 +3036,8 @@
     "zero_crossing_rate": "0.005",
     "attack_ms": "742",
     "stereo_width": "0.000",
-    "original_file": "fau2.wav"
+    "original_file": "fau2.wav",
+    "wav_path": "/se/wav/fau2.wav"
   },
   {
     "file": "faufau.wav",
@@ -2973,7 +3068,8 @@
     "zero_crossing_rate": "0.018",
     "attack_ms": "29",
     "stereo_width": "0.938",
-    "original_file": "faufau.wav"
+    "original_file": "faufau.wav",
+    "wav_path": "/se/wav/faufau.wav"
   },
   {
     "file": "faufau_2.wav",
@@ -3004,7 +3100,8 @@
     "zero_crossing_rate": "0.047",
     "attack_ms": "29",
     "stereo_width": "0.938",
-    "original_file": "faufau__v2.wav"
+    "original_file": "faufau__v2.wav",
+    "wav_path": "/se/wav/faufau_2.wav"
   },
   {
     "file": "fi.wav",
@@ -3035,7 +3132,8 @@
     "zero_crossing_rate": "0.141",
     "attack_ms": "35",
     "stereo_width": "0.000",
-    "original_file": "fi.wav"
+    "original_file": "fi.wav",
+    "wav_path": "/se/wav/fi.wav"
   },
   {
     "file": "fin.wav",
@@ -3066,7 +3164,8 @@
     "zero_crossing_rate": "0.135",
     "attack_ms": "51",
     "stereo_width": "0.000",
-    "original_file": "fin.wav"
+    "original_file": "fin.wav",
+    "wav_path": "/se/wav/fin.wav"
   },
   {
     "file": "gao1.wav",
@@ -3097,7 +3196,8 @@
     "zero_crossing_rate": "0.095",
     "attack_ms": "102",
     "stereo_width": "0.000",
-    "original_file": "gao1.wav"
+    "original_file": "gao1.wav",
+    "wav_path": "/se/wav/gao1.wav"
   },
   {
     "file": "garagara.wav",
@@ -3128,7 +3228,8 @@
     "zero_crossing_rate": "0.164",
     "attack_ms": "1645",
     "stereo_width": "0.000",
-    "original_file": "garagara.wav"
+    "original_file": "garagara.wav",
+    "wav_path": "/se/wav/garagara.wav"
   },
   {
     "file": "gasa.wav",
@@ -3159,7 +3260,8 @@
     "zero_crossing_rate": "0.164",
     "attack_ms": "83",
     "stereo_width": "0.000",
-    "original_file": "gasa.wav"
+    "original_file": "gasa.wav",
+    "wav_path": "/se/wav/gasa.wav"
   },
   {
     "file": "gasha.wav",
@@ -3190,7 +3292,8 @@
     "zero_crossing_rate": "0.055",
     "attack_ms": "169",
     "stereo_width": "0.000",
-    "original_file": "gasha.wav"
+    "original_file": "gasha.wav",
+    "wav_path": "/se/wav/gasha.wav"
   },
   {
     "file": "gashaaa.wav",
@@ -3221,7 +3324,8 @@
     "zero_crossing_rate": "0.102",
     "attack_ms": "92",
     "stereo_width": "0.000",
-    "original_file": "gashaaa.wav"
+    "original_file": "gashaaa.wav",
+    "wav_path": "/se/wav/gashaaa.wav"
   },
   {
     "file": "gashu.wav",
@@ -3252,7 +3356,8 @@
     "zero_crossing_rate": "0.263",
     "attack_ms": "0",
     "stereo_width": "0.000",
-    "original_file": "gashu.wav"
+    "original_file": "gashu.wav",
+    "wav_path": "/se/wav/gashu.wav"
   },
   {
     "file": "gatu.wav",
@@ -3283,7 +3388,8 @@
     "zero_crossing_rate": "0.131",
     "attack_ms": "20",
     "stereo_width": "0.000",
-    "original_file": "gatu.wav"
+    "original_file": "gatu.wav",
+    "wav_path": "/se/wav/gatu.wav"
   },
   {
     "file": "gon.wav",
@@ -3314,7 +3420,8 @@
     "zero_crossing_rate": "0.035",
     "attack_ms": "76",
     "stereo_width": "0.000",
-    "original_file": "gon.wav"
+    "original_file": "gon.wav",
+    "wav_path": "/se/wav/gon.wav"
   },
   {
     "file": "ambient_roar_loop_29s.wav",
@@ -3345,7 +3452,8 @@
     "zero_crossing_rate": "0.152",
     "attack_ms": "24246",
     "stereo_width": "0.530",
-    "original_file": "gouu.wav"
+    "original_file": "gouu.wav",
+    "wav_path": "/se/wav/ambient_roar_loop_29s.wav"
   },
   {
     "file": "ambient_roar_loop_29s_2.wav",
@@ -3376,7 +3484,8 @@
     "zero_crossing_rate": "0.129",
     "attack_ms": "20439",
     "stereo_width": "1.174",
-    "original_file": "gouu2.wav"
+    "original_file": "gouu2.wav",
+    "wav_path": "/se/wav/ambient_roar_loop_29s_2.wav"
   },
   {
     "file": "gubo.wav",
@@ -3407,7 +3516,8 @@
     "zero_crossing_rate": "0.038",
     "attack_ms": "109",
     "stereo_width": "0.000",
-    "original_file": "gubo.wav"
+    "original_file": "gubo.wav",
+    "wav_path": "/se/wav/gubo.wav"
   },
   {
     "file": "gun.wav",
@@ -3438,7 +3548,8 @@
     "zero_crossing_rate": "0.088",
     "attack_ms": "11",
     "stereo_width": "0.000",
-    "original_file": "gun.wav"
+    "original_file": "gun.wav",
+    "wav_path": "/se/wav/gun.wav"
   },
   {
     "file": "gun_2.wav",
@@ -3469,7 +3580,8 @@
     "zero_crossing_rate": "0.046",
     "attack_ms": "0",
     "stereo_width": "0.000",
-    "original_file": "gun__v2.wav"
+    "original_file": "gun__v2.wav",
+    "wav_path": "/se/wav/gun_2.wav"
   },
   {
     "file": "gun_3.wav",
@@ -3500,7 +3612,8 @@
     "zero_crossing_rate": "0.020",
     "attack_ms": "33",
     "stereo_width": "0.000",
-    "original_file": "gun__v3.wav"
+    "original_file": "gun__v3.wav",
+    "wav_path": "/se/wav/gun_3.wav"
   },
   {
     "file": "gun2.wav",
@@ -3531,7 +3644,8 @@
     "zero_crossing_rate": "0.092",
     "attack_ms": "15",
     "stereo_width": "0.000",
-    "original_file": "gun2.wav"
+    "original_file": "gun2.wav",
+    "wav_path": "/se/wav/gun2.wav"
   },
   {
     "file": "gun2_2.wav",
@@ -3562,7 +3676,8 @@
     "zero_crossing_rate": "0.105",
     "attack_ms": "15",
     "stereo_width": "0.000",
-    "original_file": "gun2__v2.wav"
+    "original_file": "gun2__v2.wav",
+    "wav_path": "/se/wav/gun2_2.wav"
   },
   {
     "file": "gun2_3.wav",
@@ -3593,7 +3708,8 @@
     "zero_crossing_rate": "0.034",
     "attack_ms": "17",
     "stereo_width": "0.000",
-    "original_file": "gun2__v3.wav"
+    "original_file": "gun2__v3.wav",
+    "wav_path": "/se/wav/gun2_3.wav"
   },
   {
     "file": "guns2.wav",
@@ -3624,7 +3740,8 @@
     "zero_crossing_rate": "0.084",
     "attack_ms": "215",
     "stereo_width": "0.000",
-    "original_file": "guns2.wav"
+    "original_file": "guns2.wav",
+    "wav_path": "/se/wav/guns2.wav"
   },
   {
     "file": "guuu.wav",
@@ -3655,7 +3772,8 @@
     "zero_crossing_rate": "0.011",
     "attack_ms": "110",
     "stereo_width": "0.000",
-    "original_file": "guuu.wav"
+    "original_file": "guuu.wav",
+    "wav_path": "/se/wav/guuu.wav"
   },
   {
     "file": "guwa.wav",
@@ -3686,7 +3804,8 @@
     "zero_crossing_rate": "0.121",
     "attack_ms": "60",
     "stereo_width": "0.000",
-    "original_file": "guwa.wav"
+    "original_file": "guwa.wav",
+    "wav_path": "/se/wav/guwa.wav"
   },
   {
     "file": "guzuguzu.wav",
@@ -3717,7 +3836,8 @@
     "zero_crossing_rate": "0.047",
     "attack_ms": "1039",
     "stereo_width": "0.000",
-    "original_file": "guzuguzu.wav"
+    "original_file": "guzuguzu.wav",
+    "wav_path": "/se/wav/guzuguzu.wav"
   },
   {
     "file": "gya2.wav",
@@ -3748,7 +3868,8 @@
     "zero_crossing_rate": "0.122",
     "attack_ms": "23",
     "stereo_width": "0.000",
-    "original_file": "gya2.wav"
+    "original_file": "gya2.wav",
+    "wav_path": "/se/wav/gya2.wav"
   },
   {
     "file": "haetataki.wav",
@@ -3779,7 +3900,8 @@
     "zero_crossing_rate": "0.060",
     "attack_ms": "8",
     "stereo_width": "0.000",
-    "original_file": "haetataki.wav"
+    "original_file": "haetataki.wav",
+    "wav_path": "/se/wav/haetataki.wav"
   },
   {
     "file": "hagaru.wav",
@@ -3810,7 +3932,8 @@
     "zero_crossing_rate": "0.080",
     "attack_ms": "1317",
     "stereo_width": "0.000",
-    "original_file": "hagaru.wav"
+    "original_file": "hagaru.wav",
+    "wav_path": "/se/wav/hagaru.wav"
   },
   {
     "file": "hanabi_ambient_loop_29s.wav",
@@ -3841,7 +3964,8 @@
     "zero_crossing_rate": "0.021",
     "attack_ms": "13818",
     "stereo_width": "0.933",
-    "original_file": "hanabi.wav"
+    "original_file": "hanabi.wav",
+    "wav_path": "/se/wav/hanabi_ambient_loop_29s.wav"
   },
   {
     "file": "heart.wav",
@@ -3872,7 +3996,8 @@
     "zero_crossing_rate": "0.001",
     "attack_ms": "408",
     "stereo_width": "0.000",
-    "original_file": "heart.wav"
+    "original_file": "heart.wav",
+    "wav_path": "/se/wav/heart.wav"
   },
   {
     "file": "heri.wav",
@@ -3903,7 +4028,8 @@
     "zero_crossing_rate": "0.008",
     "attack_ms": "2",
     "stereo_width": "0.000",
-    "original_file": "heri.wav"
+    "original_file": "heri.wav",
+    "wav_path": "/se/wav/heri.wav"
   },
   {
     "file": "hihat_closed_03f.wav",
@@ -3934,7 +4060,8 @@
     "zero_crossing_rate": "0.485",
     "attack_ms": "8",
     "stereo_width": "0.000",
-    "original_file": "hi_c_03f.wav"
+    "original_file": "hi_c_03f.wav",
+    "wav_path": "/se/wav/hihat_closed_03f.wav"
   },
   {
     "file": "hihat_closed_15b.wav",
@@ -3965,7 +4092,8 @@
     "zero_crossing_rate": "0.402",
     "attack_ms": "1",
     "stereo_width": "0.000",
-    "original_file": "hi_c_15b.wav"
+    "original_file": "hi_c_15b.wav",
+    "wav_path": "/se/wav/hihat_closed_15b.wav"
   },
   {
     "file": "hihat_open_03j.wav",
@@ -3996,7 +4124,8 @@
     "zero_crossing_rate": "0.432",
     "attack_ms": "21",
     "stereo_width": "0.000",
-    "original_file": "hi_o_03j.wav"
+    "original_file": "hi_o_03j.wav",
+    "wav_path": "/se/wav/hihat_open_03j.wav"
   },
   {
     "file": "hihat_open_06b.wav",
@@ -4027,7 +4156,8 @@
     "zero_crossing_rate": "0.369",
     "attack_ms": "41",
     "stereo_width": "0.000",
-    "original_file": "hi_o_06b.wav"
+    "original_file": "hi_o_06b.wav",
+    "wav_path": "/se/wav/hihat_open_06b.wav"
   },
   {
     "file": "hihat_open_09g.wav",
@@ -4058,7 +4188,8 @@
     "zero_crossing_rate": "0.424",
     "attack_ms": "2",
     "stereo_width": "0.000",
-    "original_file": "hi_o_09g.wav"
+    "original_file": "hi_o_09g.wav",
+    "wav_path": "/se/wav/hihat_open_09g.wav"
   },
   {
     "file": "hihat_open_12a.wav",
@@ -4089,7 +4220,8 @@
     "zero_crossing_rate": "0.346",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "hi_o_12a.wav"
+    "original_file": "hi_o_12a.wav",
+    "wav_path": "/se/wav/hihat_open_12a.wav"
   },
   {
     "file": "hihat_open_15j.wav",
@@ -4120,7 +4252,8 @@
     "zero_crossing_rate": "0.450",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "hi_o_15j.wav"
+    "original_file": "hi_o_15j.wav",
+    "wav_path": "/se/wav/hihat_open_15j.wav"
   },
   {
     "file": "hiko.wav",
@@ -4151,7 +4284,8 @@
     "zero_crossing_rate": "0.089",
     "attack_ms": "68",
     "stereo_width": "0.000",
-    "original_file": "hiko.wav"
+    "original_file": "hiko.wav",
+    "wav_path": "/se/wav/hiko.wav"
   },
   {
     "file": "hikouki.wav",
@@ -4182,7 +4316,8 @@
     "zero_crossing_rate": "0.001",
     "attack_ms": "177",
     "stereo_width": "0.000",
-    "original_file": "hikouki.wav"
+    "original_file": "hikouki.wav",
+    "wav_path": "/se/wav/hikouki.wav"
   },
   {
     "file": "himei_f.wav",
@@ -4213,7 +4348,8 @@
     "zero_crossing_rate": "0.167",
     "attack_ms": "184",
     "stereo_width": "0.000",
-    "original_file": "himei-f.wav"
+    "original_file": "himei-f.wav",
+    "wav_path": "/se/wav/himei_f.wav"
   },
   {
     "file": "hoi.wav",
@@ -4244,7 +4380,8 @@
     "zero_crossing_rate": "0.356",
     "attack_ms": "65",
     "stereo_width": "0.000",
-    "original_file": "hoi.wav"
+    "original_file": "hoi.wav",
+    "wav_path": "/se/wav/hoi.wav"
   },
   {
     "file": "honou.wav",
@@ -4275,7 +4412,8 @@
     "zero_crossing_rate": "0.006",
     "attack_ms": "1512",
     "stereo_width": "0.000",
-    "original_file": "honou.wav"
+    "original_file": "honou.wav",
+    "wav_path": "/se/wav/honou.wav"
   },
   {
     "file": "honou2.wav",
@@ -4306,7 +4444,8 @@
     "zero_crossing_rate": "0.007",
     "attack_ms": "685",
     "stereo_width": "0.000",
-    "original_file": "honou2.wav"
+    "original_file": "honou2.wav",
+    "wav_path": "/se/wav/honou2.wav"
   },
   {
     "file": "honou3.wav",
@@ -4337,7 +4476,8 @@
     "zero_crossing_rate": "0.007",
     "attack_ms": "687",
     "stereo_width": "0.000",
-    "original_file": "honou3.wav"
+    "original_file": "honou3.wav",
+    "wav_path": "/se/wav/honou3.wav"
   },
   {
     "file": "hoyo.wav",
@@ -4368,7 +4508,8 @@
     "zero_crossing_rate": "0.039",
     "attack_ms": "336",
     "stereo_width": "0.000",
-    "original_file": "hoyo.wav"
+    "original_file": "hoyo.wav",
+    "wav_path": "/se/wav/hoyo.wav"
   },
   {
     "file": "hyupa.wav",
@@ -4399,7 +4540,8 @@
     "zero_crossing_rate": "0.060",
     "attack_ms": "158",
     "stereo_width": "0.000",
-    "original_file": "hyupa.wav"
+    "original_file": "hyupa.wav",
+    "wav_path": "/se/wav/hyupa.wav"
   },
   {
     "file": "hyupa2.wav",
@@ -4430,7 +4572,8 @@
     "zero_crossing_rate": "0.042",
     "attack_ms": "39",
     "stereo_width": "0.000",
-    "original_file": "hyupa2.wav"
+    "original_file": "hyupa2.wav",
+    "wav_path": "/se/wav/hyupa2.wav"
   },
   {
     "file": "ambient_noise_loop_29s_2.wav",
@@ -4461,7 +4604,8 @@
     "zero_crossing_rate": "0.163",
     "attack_ms": "16631",
     "stereo_width": "0.580",
-    "original_file": "igy.wav"
+    "original_file": "igy.wav",
+    "wav_path": "/se/wav/ambient_noise_loop_29s_2.wav"
   },
   {
     "file": "ambient_noise_loop_28s.wav",
@@ -4492,7 +4636,8 @@
     "zero_crossing_rate": "0.163",
     "attack_ms": "23120",
     "stereo_width": "0.584",
-    "original_file": "igy2.wav"
+    "original_file": "igy2.wav",
+    "wav_path": "/se/wav/ambient_noise_loop_28s.wav"
   },
   {
     "file": "ii.wav",
@@ -4523,7 +4668,8 @@
     "zero_crossing_rate": "0.199",
     "attack_ms": "28",
     "stereo_width": "0.000",
-    "original_file": "ii.wav"
+    "original_file": "ii.wav",
+    "wav_path": "/se/wav/ii.wav"
   },
   {
     "file": "inago.wav",
@@ -4554,7 +4700,8 @@
     "zero_crossing_rate": "0.000",
     "attack_ms": "238",
     "stereo_width": "0.000",
-    "original_file": "inago.wav"
+    "original_file": "inago.wav",
+    "wav_path": "/se/wav/inago.wav"
   },
   {
     "file": "electronic_tone_iwiw.wav",
@@ -4585,7 +4732,8 @@
     "zero_crossing_rate": "0.150",
     "attack_ms": "83",
     "stereo_width": "0.000",
-    "original_file": "iwiw.wav"
+    "original_file": "iwiw.wav",
+    "wav_path": "/se/wav/electronic_tone_iwiw.wav"
   },
   {
     "file": "ja.wav",
@@ -4616,7 +4764,8 @@
     "zero_crossing_rate": "0.167",
     "attack_ms": "69",
     "stereo_width": "0.000",
-    "original_file": "ja.wav"
+    "original_file": "ja.wav",
+    "wav_path": "/se/wav/ja.wav"
   },
   {
     "file": "jakupan.wav",
@@ -4647,7 +4796,8 @@
     "zero_crossing_rate": "0.033",
     "attack_ms": "37",
     "stereo_width": "0.000",
-    "original_file": "jakupan.wav"
+    "original_file": "jakupan.wav",
+    "wav_path": "/se/wav/jakupan.wav"
   },
   {
     "file": "ambient_low_loop_29s.wav",
@@ -4678,7 +4828,8 @@
     "zero_crossing_rate": "0.009",
     "attack_ms": "6779",
     "stereo_width": "1.001",
-    "original_file": "jnl.wav"
+    "original_file": "jnl.wav",
+    "wav_path": "/se/wav/ambient_low_loop_29s.wav"
   },
   {
     "file": "jururu.wav",
@@ -4709,7 +4860,8 @@
     "zero_crossing_rate": "0.118",
     "attack_ms": "180",
     "stereo_width": "0.000",
-    "original_file": "jururu.wav"
+    "original_file": "jururu.wav",
+    "wav_path": "/se/wav/jururu.wav"
   },
   {
     "file": "hit_noise_short.wav",
@@ -4740,7 +4892,8 @@
     "zero_crossing_rate": "0.227",
     "attack_ms": "40",
     "stereo_width": "0.000",
-    "original_file": "k_1.wav"
+    "original_file": "k_1.wav",
+    "wav_path": "/se/wav/hit_noise_short.wav"
   },
   {
     "file": "kaeru.wav",
@@ -4771,7 +4924,8 @@
     "zero_crossing_rate": "0.039",
     "attack_ms": "95",
     "stereo_width": "0.000",
-    "original_file": "kaeru.wav"
+    "original_file": "kaeru.wav",
+    "wav_path": "/se/wav/kaeru.wav"
   },
   {
     "file": "kaichou.wav",
@@ -4802,7 +4956,8 @@
     "zero_crossing_rate": "0.091",
     "attack_ms": "147",
     "stereo_width": "0.000",
-    "original_file": "kaichou.wav"
+    "original_file": "kaichou.wav",
+    "wav_path": "/se/wav/kaichou.wav"
   },
   {
     "file": "kaichou2.wav",
@@ -4833,7 +4988,8 @@
     "zero_crossing_rate": "0.082",
     "attack_ms": "166",
     "stereo_width": "0.000",
-    "original_file": "kaichou2.wav"
+    "original_file": "kaichou2.wav",
+    "wav_path": "/se/wav/kaichou2.wav"
   },
   {
     "file": "kamera.wav",
@@ -4864,7 +5020,8 @@
     "zero_crossing_rate": "0.273",
     "attack_ms": "5",
     "stereo_width": "0.000",
-    "original_file": "kamera.wav"
+    "original_file": "kamera.wav",
+    "wav_path": "/se/wav/kamera.wav"
   },
   {
     "file": "kaminari.wav",
@@ -4895,7 +5052,8 @@
     "zero_crossing_rate": "0.014",
     "attack_ms": "57",
     "stereo_width": "0.000",
-    "original_file": "kaminari.wav"
+    "original_file": "kaminari.wav",
+    "wav_path": "/se/wav/kaminari.wav"
   },
   {
     "file": "kan.wav",
@@ -4926,7 +5084,8 @@
     "zero_crossing_rate": "0.200",
     "attack_ms": "18",
     "stereo_width": "0.000",
-    "original_file": "kan.wav"
+    "original_file": "kan.wav",
+    "wav_path": "/se/wav/kan.wav"
   },
   {
     "file": "kansei.wav",
@@ -4957,7 +5116,8 @@
     "zero_crossing_rate": "0.190",
     "attack_ms": "684",
     "stereo_width": "0.000",
-    "original_file": "kansei.wav"
+    "original_file": "kansei.wav",
+    "wav_path": "/se/wav/kansei.wav"
   },
   {
     "file": "kaze.wav",
@@ -4988,7 +5148,8 @@
     "zero_crossing_rate": "0.153",
     "attack_ms": "32",
     "stereo_width": "0.000",
-    "original_file": "kaze.wav"
+    "original_file": "kaze.wav",
+    "wav_path": "/se/wav/kaze.wav"
   },
   {
     "file": "kaze2.wav",
@@ -5019,7 +5180,8 @@
     "zero_crossing_rate": "0.094",
     "attack_ms": "1309",
     "stereo_width": "0.000",
-    "original_file": "kaze2.wav"
+    "original_file": "kaze2.wav",
+    "wav_path": "/se/wav/kaze2.wav"
   },
   {
     "file": "ketai.wav",
@@ -5050,7 +5212,8 @@
     "zero_crossing_rate": "0.010",
     "attack_ms": "1667",
     "stereo_width": "0.000",
-    "original_file": "ketai.wav"
+    "original_file": "ketai.wav",
+    "wav_path": "/se/wav/ketai.wav"
   },
   {
     "file": "ki_doar.wav",
@@ -5081,7 +5244,8 @@
     "zero_crossing_rate": "0.008",
     "attack_ms": "1704",
     "stereo_width": "0.000",
-    "original_file": "ki-doar.wav"
+    "original_file": "ki-doar.wav",
+    "wav_path": "/se/wav/ki_doar.wav"
   },
   {
     "file": "kick_05f.wav",
@@ -5112,7 +5276,8 @@
     "zero_crossing_rate": "0.012",
     "attack_ms": "22",
     "stereo_width": "0.000",
-    "original_file": "kick_05f.wav"
+    "original_file": "kick_05f.wav",
+    "wav_path": "/se/wav/kick_05f.wav"
   },
   {
     "file": "kick_11c.wav",
@@ -5143,7 +5308,8 @@
     "zero_crossing_rate": "0.007",
     "attack_ms": "48",
     "stereo_width": "0.000",
-    "original_file": "kick_11c.wav"
+    "original_file": "kick_11c.wav",
+    "wav_path": "/se/wav/kick_11c.wav"
   },
   {
     "file": "kick_11d.wav",
@@ -5174,7 +5340,8 @@
     "zero_crossing_rate": "0.009",
     "attack_ms": "96",
     "stereo_width": "0.000",
-    "original_file": "kick_11d.wav"
+    "original_file": "kick_11d.wav",
+    "wav_path": "/se/wav/kick_11d.wav"
   },
   {
     "file": "kick_11g.wav",
@@ -5205,7 +5372,8 @@
     "zero_crossing_rate": "0.007",
     "attack_ms": "7",
     "stereo_width": "0.000",
-    "original_file": "kick_11g.wav"
+    "original_file": "kick_11g.wav",
+    "wav_path": "/se/wav/kick_11g.wav"
   },
   {
     "file": "kick_14g.wav",
@@ -5236,7 +5404,8 @@
     "zero_crossing_rate": "0.012",
     "attack_ms": "2",
     "stereo_width": "0.000",
-    "original_file": "kick_14g.wav"
+    "original_file": "kick_14g.wav",
+    "wav_path": "/se/wav/kick_14g.wav"
   },
   {
     "file": "kick_14j.wav",
@@ -5267,7 +5436,8 @@
     "zero_crossing_rate": "0.007",
     "attack_ms": "7",
     "stereo_width": "0.000",
-    "original_file": "kick_14j.wav"
+    "original_file": "kick_14j.wav",
+    "wav_path": "/se/wav/kick_14j.wav"
   },
   {
     "file": "kick_23k.wav",
@@ -5298,7 +5468,8 @@
     "zero_crossing_rate": "0.010",
     "attack_ms": "46",
     "stereo_width": "0.000",
-    "original_file": "kick_23k.wav"
+    "original_file": "kick_23k.wav",
+    "wav_path": "/se/wav/kick_23k.wav"
   },
   {
     "file": "kiiin.wav",
@@ -5329,7 +5500,8 @@
     "zero_crossing_rate": "0.291",
     "attack_ms": "0",
     "stereo_width": "0.000",
-    "original_file": "kiiin.wav"
+    "original_file": "kiiin.wav",
+    "wav_path": "/se/wav/kiiin.wav"
   },
   {
     "file": "kiiin2.wav",
@@ -5360,7 +5532,8 @@
     "zero_crossing_rate": "0.334",
     "attack_ms": "14",
     "stereo_width": "0.000",
-    "original_file": "kiiin2.wav"
+    "original_file": "kiiin2.wav",
+    "wav_path": "/se/wav/kiiin2.wav"
   },
   {
     "file": "kikai.wav",
@@ -5391,7 +5564,8 @@
     "zero_crossing_rate": "0.400",
     "attack_ms": "93",
     "stereo_width": "0.000",
-    "original_file": "kikai.wav"
+    "original_file": "kikai.wav",
+    "wav_path": "/se/wav/kikai.wav"
   },
   {
     "file": "kikai2.wav",
@@ -5422,7 +5596,8 @@
     "zero_crossing_rate": "0.438",
     "attack_ms": "70",
     "stereo_width": "0.000",
-    "original_file": "kikai2.wav"
+    "original_file": "kikai2.wav",
+    "wav_path": "/se/wav/kikai2.wav"
   },
   {
     "file": "kikaiashi.wav",
@@ -5453,7 +5628,8 @@
     "zero_crossing_rate": "0.310",
     "attack_ms": "1722",
     "stereo_width": "0.000",
-    "original_file": "kikaiashi.wav"
+    "original_file": "kikaiashi.wav",
+    "wav_path": "/se/wav/kikaiashi.wav"
   },
   {
     "file": "kin.wav",
@@ -5484,7 +5660,8 @@
     "zero_crossing_rate": "0.200",
     "attack_ms": "42",
     "stereo_width": "0.000",
-    "original_file": "kin.wav"
+    "original_file": "kin.wav",
+    "wav_path": "/se/wav/kin.wav"
   },
   {
     "file": "kin_2.wav",
@@ -5515,7 +5692,8 @@
     "zero_crossing_rate": "0.291",
     "attack_ms": "11",
     "stereo_width": "0.000",
-    "original_file": "kin__v2.wav"
+    "original_file": "kin__v2.wav",
+    "wav_path": "/se/wav/kin_2.wav"
   },
   {
     "file": "hit_noise_short_2.wav",
@@ -5546,7 +5724,8 @@
     "zero_crossing_rate": "0.247",
     "attack_ms": "40",
     "stereo_width": "0.000",
-    "original_file": "kk_1.wav"
+    "original_file": "kk_1.wav",
+    "wav_path": "/se/wav/hit_noise_short_2.wav"
   },
   {
     "file": "hit_noise_short_3.wav",
@@ -5577,7 +5756,8 @@
     "zero_crossing_rate": "0.168",
     "attack_ms": "40",
     "stereo_width": "0.000",
-    "original_file": "kkk_1.wav"
+    "original_file": "kkk_1.wav",
+    "wav_path": "/se/wav/hit_noise_short_3.wav"
   },
   {
     "file": "hit_noise_short_4.wav",
@@ -5608,7 +5788,8 @@
     "zero_crossing_rate": "0.168",
     "attack_ms": "46",
     "stereo_width": "0.000",
-    "original_file": "kkk_1__v2.wav"
+    "original_file": "kkk_1__v2.wav",
+    "wav_path": "/se/wav/hit_noise_short_4.wav"
   },
   {
     "file": "koke.wav",
@@ -5639,7 +5820,8 @@
     "zero_crossing_rate": "0.174",
     "attack_ms": "8",
     "stereo_width": "0.000",
-    "original_file": "koke.wav"
+    "original_file": "koke.wav",
+    "wav_path": "/se/wav/koke.wav"
   },
   {
     "file": "kon.wav",
@@ -5670,7 +5852,8 @@
     "zero_crossing_rate": "0.149",
     "attack_ms": "17",
     "stereo_width": "0.000",
-    "original_file": "kon.wav"
+    "original_file": "kon.wav",
+    "wav_path": "/se/wav/kon.wav"
   },
   {
     "file": "ui_decide_low_kon1.wav",
@@ -5701,7 +5884,8 @@
     "zero_crossing_rate": "0.004",
     "attack_ms": "7",
     "stereo_width": "0.000",
-    "original_file": "kon1.wav"
+    "original_file": "kon1.wav",
+    "wav_path": "/se/wav/ui_decide_low_kon1.wav"
   },
   {
     "file": "ui_decide_low_kon1_short.wav",
@@ -5732,7 +5916,8 @@
     "zero_crossing_rate": "0.034",
     "attack_ms": "7",
     "stereo_width": "0.000",
-    "original_file": "kon1__v2.wav"
+    "original_file": "kon1__v2.wav",
+    "wav_path": "/se/wav/ui_decide_low_kon1_short.wav"
   },
   {
     "file": "kougekipoi.wav",
@@ -5763,7 +5948,8 @@
     "zero_crossing_rate": "0.532",
     "attack_ms": "101",
     "stereo_width": "0.000",
-    "original_file": "kougekipoi.wav"
+    "original_file": "kougekipoi.wav",
+    "wav_path": "/se/wav/kougekipoi.wav"
   },
   {
     "file": "koumori.wav",
@@ -5794,7 +5980,8 @@
     "zero_crossing_rate": "0.168",
     "attack_ms": "95",
     "stereo_width": "0.000",
-    "original_file": "koumori.wav"
+    "original_file": "koumori.wav",
+    "wav_path": "/se/wav/koumori.wav"
   },
   {
     "file": "kubo.wav",
@@ -5825,7 +6012,8 @@
     "zero_crossing_rate": "0.088",
     "attack_ms": "26",
     "stereo_width": "0.000",
-    "original_file": "kubo.wav"
+    "original_file": "kubo.wav",
+    "wav_path": "/se/wav/kubo.wav"
   },
   {
     "file": "kya.wav",
@@ -5856,7 +6044,8 @@
     "zero_crossing_rate": "0.235",
     "attack_ms": "9",
     "stereo_width": "0.000",
-    "original_file": "kya.wav"
+    "original_file": "kya.wav",
+    "wav_path": "/se/wav/kya.wav"
   },
   {
     "file": "ui_decide_kyo2.wav",
@@ -5887,7 +6076,8 @@
     "zero_crossing_rate": "0.009",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "kyo2.wav"
+    "original_file": "kyo2.wav",
+    "wav_path": "/se/wav/ui_decide_kyo2.wav"
   },
   {
     "file": "ui_decide_kyo2_short.wav",
@@ -5918,7 +6108,8 @@
     "zero_crossing_rate": "0.133",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "kyo2__v2.wav"
+    "original_file": "kyo2__v2.wav",
+    "wav_path": "/se/wav/ui_decide_kyo2_short.wav"
   },
   {
     "file": "ui_decide_kyop.wav",
@@ -5949,7 +6140,8 @@
     "zero_crossing_rate": "0.033",
     "attack_ms": "5",
     "stereo_width": "0.000",
-    "original_file": "kyop.wav"
+    "original_file": "kyop.wav",
+    "wav_path": "/se/wav/ui_decide_kyop.wav"
   },
   {
     "file": "ui_decide_kyop_short.wav",
@@ -5980,7 +6172,8 @@
     "zero_crossing_rate": "0.187",
     "attack_ms": "5",
     "stereo_width": "0.000",
-    "original_file": "kyop__v2.wav"
+    "original_file": "kyop__v2.wav",
+    "wav_path": "/se/wav/ui_decide_kyop_short.wav"
   },
   {
     "file": "kyu.wav",
@@ -6011,7 +6204,8 @@
     "zero_crossing_rate": "0.060",
     "attack_ms": "39",
     "stereo_width": "0.000",
-    "original_file": "kyu.wav"
+    "original_file": "kyu.wav",
+    "wav_path": "/se/wav/kyu.wav"
   },
   {
     "file": "kyu1.wav",
@@ -6042,7 +6236,8 @@
     "zero_crossing_rate": "0.023",
     "attack_ms": "8",
     "stereo_width": "0.000",
-    "original_file": "kyu1.wav"
+    "original_file": "kyu1.wav",
+    "wav_path": "/se/wav/kyu1.wav"
   },
   {
     "file": "kyu1_2.wav",
@@ -6073,7 +6268,8 @@
     "zero_crossing_rate": "0.236",
     "attack_ms": "8",
     "stereo_width": "0.000",
-    "original_file": "kyu1__v2.wav"
+    "original_file": "kyu1__v2.wav",
+    "wav_path": "/se/wav/kyu1_2.wav"
   },
   {
     "file": "kyu2.wav",
@@ -6104,7 +6300,8 @@
     "zero_crossing_rate": "0.019",
     "attack_ms": "8",
     "stereo_width": "0.000",
-    "original_file": "kyu2.wav"
+    "original_file": "kyu2.wav",
+    "wav_path": "/se/wav/kyu2.wav"
   },
   {
     "file": "kyu2_2.wav",
@@ -6135,7 +6332,8 @@
     "zero_crossing_rate": "0.230",
     "attack_ms": "8",
     "stereo_width": "0.000",
-    "original_file": "kyu2__v2.wav"
+    "original_file": "kyu2__v2.wav",
+    "wav_path": "/se/wav/kyu2_2.wav"
   },
   {
     "file": "ui_decide_kyuko.wav",
@@ -6166,7 +6364,8 @@
     "zero_crossing_rate": "0.022",
     "attack_ms": "157",
     "stereo_width": "0.000",
-    "original_file": "kyuko.wav"
+    "original_file": "kyuko.wav",
+    "wav_path": "/se/wav/ui_decide_kyuko.wav"
   },
   {
     "file": "ui_decide_kyuko_short.wav",
@@ -6197,7 +6396,8 @@
     "zero_crossing_rate": "0.116",
     "attack_ms": "157",
     "stereo_width": "0.000",
-    "original_file": "kyuko__v2.wav"
+    "original_file": "kyuko__v2.wav",
+    "wav_path": "/se/wav/ui_decide_kyuko_short.wav"
   },
   {
     "file": "kyupa.wav",
@@ -6228,7 +6428,8 @@
     "zero_crossing_rate": "0.098",
     "attack_ms": "28",
     "stereo_width": "0.000",
-    "original_file": "kyupa.wav"
+    "original_file": "kyupa.wav",
+    "wav_path": "/se/wav/kyupa.wav"
   },
   {
     "file": "lighter.wav",
@@ -6259,7 +6460,8 @@
     "zero_crossing_rate": "0.099",
     "attack_ms": "64",
     "stereo_width": "0.000",
-    "original_file": "lighter.wav"
+    "original_file": "lighter.wav",
+    "wav_path": "/se/wav/lighter.wav"
   },
   {
     "file": "machine_gun.wav",
@@ -6290,7 +6492,8 @@
     "zero_crossing_rate": "0.141",
     "attack_ms": "1179",
     "stereo_width": "0.000",
-    "original_file": "masingun.wav"
+    "original_file": "masingun.wav",
+    "wav_path": "/se/wav/machine_gun.wav"
   },
   {
     "file": "machine_gun2.wav",
@@ -6321,7 +6524,8 @@
     "zero_crossing_rate": "0.009",
     "attack_ms": "302",
     "stereo_width": "0.000",
-    "original_file": "masingun2.wav"
+    "original_file": "masingun2.wav",
+    "wav_path": "/se/wav/machine_gun2.wav"
   },
   {
     "file": "merimeri.wav",
@@ -6352,7 +6556,8 @@
     "zero_crossing_rate": "0.027",
     "attack_ms": "66",
     "stereo_width": "0.000",
-    "original_file": "merimeri.wav"
+    "original_file": "merimeri.wav",
+    "wav_path": "/se/wav/merimeri.wav"
   },
   {
     "file": "mezamasi.wav",
@@ -6383,7 +6588,8 @@
     "zero_crossing_rate": "0.189",
     "attack_ms": "61",
     "stereo_width": "0.000",
-    "original_file": "mezamasi.wav"
+    "original_file": "mezamasi.wav",
+    "wav_path": "/se/wav/mezamasi.wav"
   },
   {
     "file": "mi.wav",
@@ -6414,7 +6620,8 @@
     "zero_crossing_rate": "0.304",
     "attack_ms": "227",
     "stereo_width": "0.000",
-    "original_file": "mi.wav"
+    "original_file": "mi.wav",
+    "wav_path": "/se/wav/mi.wav"
   },
   {
     "file": "long_mix_1m16s.mp3",
@@ -6426,7 +6633,7 @@
     "sample_rate": "",
     "channels": "",
     "bit_depth": "",
-    "formats": "mp3;ogg",
+    "formats": "wav;mp3;ogg",
     "mp3_path": "/se/mp3/long_mix_1m16s.mp3",
     "ogg_path": "/se/ogg/long_mix_1m16s.ogg",
     "all_names": "mix_1m16s (audio-joiner.com).mp3",
@@ -6445,7 +6652,8 @@
     "zero_crossing_rate": "0.073",
     "attack_ms": "33097",
     "stereo_width": "0.000",
-    "original_file": "mix_1m16s (audio-joiner.com).mp3"
+    "original_file": "mix_1m16s (audio-joiner.com).mp3",
+    "wav_path": "/se/wav/long_mix_1m16s.wav"
   },
   {
     "file": "ui_decide_low_mo1.wav",
@@ -6476,7 +6684,8 @@
     "zero_crossing_rate": "0.003",
     "attack_ms": "16",
     "stereo_width": "0.000",
-    "original_file": "mo1.wav"
+    "original_file": "mo1.wav",
+    "wav_path": "/se/wav/ui_decide_low_mo1.wav"
   },
   {
     "file": "ui_decide_low_mo1_short.wav",
@@ -6507,7 +6716,8 @@
     "zero_crossing_rate": "0.035",
     "attack_ms": "16",
     "stereo_width": "0.000",
-    "original_file": "mo1__v2.wav"
+    "original_file": "mo1__v2.wav",
+    "wav_path": "/se/wav/ui_decide_low_mo1_short.wav"
   },
   {
     "file": "instrument_tone_module6_12.wav",
@@ -6538,7 +6748,8 @@
     "zero_crossing_rate": "0.061",
     "attack_ms": "30",
     "stereo_width": "0.011",
-    "original_file": "module6.wav12.wav"
+    "original_file": "module6.wav12.wav",
+    "wav_path": "/se/wav/instrument_tone_module6_12.wav"
   },
   {
     "file": "mokin.wav",
@@ -6569,7 +6780,8 @@
     "zero_crossing_rate": "0.172",
     "attack_ms": "15",
     "stereo_width": "0.000",
-    "original_file": "mokin.wav"
+    "original_file": "mokin.wav",
+    "wav_path": "/se/wav/mokin.wav"
   },
   {
     "file": "mokkin.wav",
@@ -6600,7 +6812,8 @@
     "zero_crossing_rate": "0.253",
     "attack_ms": "7",
     "stereo_width": "0.000",
-    "original_file": "mokkin.wav"
+    "original_file": "mokkin.wav",
+    "wav_path": "/se/wav/mokkin.wav"
   },
   {
     "file": "mokkkin.wav",
@@ -6631,7 +6844,8 @@
     "zero_crossing_rate": "0.129",
     "attack_ms": "15",
     "stereo_width": "0.000",
-    "original_file": "mokkkin.wav"
+    "original_file": "mokkkin.wav",
+    "wav_path": "/se/wav/mokkkin.wav"
   },
   {
     "file": "muchi.wav",
@@ -6662,7 +6876,8 @@
     "zero_crossing_rate": "0.473",
     "attack_ms": "82",
     "stereo_width": "0.000",
-    "original_file": "muchi.wav"
+    "original_file": "muchi.wav",
+    "wav_path": "/se/wav/muchi.wav"
   },
   {
     "file": "muchi2.wav",
@@ -6693,7 +6908,8 @@
     "zero_crossing_rate": "0.064",
     "attack_ms": "131",
     "stereo_width": "0.000",
-    "original_file": "muchi2.wav"
+    "original_file": "muchi2.wav",
+    "wav_path": "/se/wav/muchi2.wav"
   },
   {
     "file": "myu.wav",
@@ -6724,7 +6940,8 @@
     "zero_crossing_rate": "0.381",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "myu.wav"
+    "original_file": "myu.wav",
+    "wav_path": "/se/wav/myu.wav"
   },
   {
     "file": "myui.wav",
@@ -6755,7 +6972,8 @@
     "zero_crossing_rate": "0.616",
     "attack_ms": "48",
     "stereo_width": "0.000",
-    "original_file": "myui.wav"
+    "original_file": "myui.wav",
+    "wav_path": "/se/wav/myui.wav"
   },
   {
     "file": "nagarebosi.wav",
@@ -6786,7 +7004,8 @@
     "zero_crossing_rate": "0.763",
     "attack_ms": "1590",
     "stereo_width": "0.000",
-    "original_file": "nagarebosi.wav"
+    "original_file": "nagarebosi.wav",
+    "wav_path": "/se/wav/nagarebosi.wav"
   },
   {
     "file": "nami.wav",
@@ -6817,7 +7036,8 @@
     "zero_crossing_rate": "0.354",
     "attack_ms": "3244",
     "stereo_width": "0.000",
-    "original_file": "nami.wav"
+    "original_file": "nami.wav",
+    "wav_path": "/se/wav/nami.wav"
   },
   {
     "file": "nami2.wav",
@@ -6848,7 +7068,8 @@
     "zero_crossing_rate": "0.345",
     "attack_ms": "1727",
     "stereo_width": "0.000",
-    "original_file": "nami2.wav"
+    "original_file": "nami2.wav",
+    "wav_path": "/se/wav/nami2.wav"
   },
   {
     "file": "nami4.wav",
@@ -6879,7 +7100,8 @@
     "zero_crossing_rate": "0.385",
     "attack_ms": "4313",
     "stereo_width": "0.000",
-    "original_file": "nami4.wav"
+    "original_file": "nami4.wav",
+    "wav_path": "/se/wav/nami4.wav"
   },
   {
     "file": "neko.wav",
@@ -6910,7 +7132,8 @@
     "zero_crossing_rate": "0.058",
     "attack_ms": "1479",
     "stereo_width": "0.000",
-    "original_file": "neko.wav"
+    "original_file": "neko.wav",
+    "wav_path": "/se/wav/neko.wav"
   },
   {
     "file": "nezumi.wav",
@@ -6941,7 +7164,8 @@
     "zero_crossing_rate": "0.049",
     "attack_ms": "347",
     "stereo_width": "0.000",
-    "original_file": "nezumi.wav"
+    "original_file": "nezumi.wav",
+    "wav_path": "/se/wav/nezumi.wav"
   },
   {
     "file": "nihonkaihuyu.wav",
@@ -6972,7 +7196,8 @@
     "zero_crossing_rate": "0.039",
     "attack_ms": "3509",
     "stereo_width": "0.000",
-    "original_file": "nihonkaihuyu.wav"
+    "original_file": "nihonkaihuyu.wav",
+    "wav_path": "/se/wav/nihonkaihuyu.wav"
   },
   {
     "file": "nya.wav",
@@ -7003,7 +7228,8 @@
     "zero_crossing_rate": "0.167",
     "attack_ms": "183",
     "stereo_width": "0.000",
-    "original_file": "nya.wav"
+    "original_file": "nya.wav",
+    "wav_path": "/se/wav/nya.wav"
   },
   {
     "file": "nyo.wav",
@@ -7034,7 +7260,8 @@
     "zero_crossing_rate": "0.052",
     "attack_ms": "549",
     "stereo_width": "0.000",
-    "original_file": "nyo.wav"
+    "original_file": "nyo.wav",
+    "wav_path": "/se/wav/nyo.wav"
   },
   {
     "file": "slashed_voice.wav",
@@ -7065,7 +7292,8 @@
     "zero_crossing_rate": "0.013",
     "attack_ms": "64",
     "stereo_width": "0.000",
-    "original_file": "oa2.wav"
+    "original_file": "oa2.wav",
+    "wav_path": "/se/wav/slashed_voice.wav"
   },
   {
     "file": "open_hihat_25.wav",
@@ -7096,7 +7324,8 @@
     "zero_crossing_rate": "0.617",
     "attack_ms": "11",
     "stereo_width": "0.000",
-    "original_file": "oh25.wav"
+    "original_file": "oh25.wav",
+    "wav_path": "/se/wav/open_hihat_25.wav"
   },
   {
     "file": "machine_tone_short.wav",
@@ -7127,7 +7356,8 @@
     "zero_crossing_rate": "0.100",
     "attack_ms": "15",
     "stereo_width": "0.208",
-    "original_file": "ojp.wav"
+    "original_file": "ojp.wav",
+    "wav_path": "/se/wav/machine_tone_short.wav"
   },
   {
     "file": "crowd_shout.wav",
@@ -7158,7 +7388,8 @@
     "zero_crossing_rate": "0.113",
     "attack_ms": "927",
     "stereo_width": "0.000",
-    "original_file": "oo.wav"
+    "original_file": "oo.wav",
+    "wav_path": "/se/wav/crowd_shout.wav"
   },
   {
     "file": "otoge.wav",
@@ -7189,7 +7420,8 @@
     "zero_crossing_rate": "0.140",
     "attack_ms": "28",
     "stereo_width": "0.000",
-    "original_file": "otoge.wav"
+    "original_file": "otoge.wav",
+    "wav_path": "/se/wav/otoge.wav"
   },
   {
     "file": "pop_noise_short.wav",
@@ -7220,7 +7452,8 @@
     "zero_crossing_rate": "0.224",
     "attack_ms": "36",
     "stereo_width": "0.000",
-    "original_file": "p_1.wav"
+    "original_file": "p_1.wav",
+    "wav_path": "/se/wav/pop_noise_short.wav"
   },
   {
     "file": "pachi.wav",
@@ -7251,7 +7484,8 @@
     "zero_crossing_rate": "0.149",
     "attack_ms": "2",
     "stereo_width": "0.000",
-    "original_file": "pachi.wav"
+    "original_file": "pachi.wav",
+    "wav_path": "/se/wav/pachi.wav"
   },
   {
     "file": "pan.wav",
@@ -7282,7 +7516,8 @@
     "zero_crossing_rate": "0.054",
     "attack_ms": "9",
     "stereo_width": "0.000",
-    "original_file": "pan.wav"
+    "original_file": "pan.wav",
+    "wav_path": "/se/wav/pan.wav"
   },
   {
     "file": "pan2.wav",
@@ -7313,7 +7548,8 @@
     "zero_crossing_rate": "0.070",
     "attack_ms": "9",
     "stereo_width": "0.000",
-    "original_file": "pan2.wav"
+    "original_file": "pan2.wav",
+    "wav_path": "/se/wav/pan2.wav"
   },
   {
     "file": "pan3.wav",
@@ -7344,7 +7580,8 @@
     "zero_crossing_rate": "0.105",
     "attack_ms": "15",
     "stereo_width": "0.000",
-    "original_file": "pan3.wav"
+    "original_file": "pan3.wav",
+    "wav_path": "/se/wav/pan3.wav"
   },
   {
     "file": "patapata.wav",
@@ -7375,7 +7612,8 @@
     "zero_crossing_rate": "0.022",
     "attack_ms": "221",
     "stereo_width": "0.000",
-    "original_file": "patapata.wav"
+    "original_file": "patapata.wav",
+    "wav_path": "/se/wav/patapata.wav"
   },
   {
     "file": "patu.wav",
@@ -7406,7 +7644,8 @@
     "zero_crossing_rate": "0.084",
     "attack_ms": "5",
     "stereo_width": "0.000",
-    "original_file": "patu.wav"
+    "original_file": "patu.wav",
+    "wav_path": "/se/wav/patu.wav"
   },
   {
     "file": "pi.wav",
@@ -7437,7 +7676,8 @@
     "zero_crossing_rate": "0.025",
     "attack_ms": "7",
     "stereo_width": "1.286",
-    "original_file": "pi.wav"
+    "original_file": "pi.wav",
+    "wav_path": "/se/wav/pi.wav"
   },
   {
     "file": "pi_2.wav",
@@ -7468,7 +7708,8 @@
     "zero_crossing_rate": "0.429",
     "attack_ms": "7",
     "stereo_width": "1.286",
-    "original_file": "pi__v2.wav"
+    "original_file": "pi__v2.wav",
+    "wav_path": "/se/wav/pi_2.wav"
   },
   {
     "file": "pi_3.wav",
@@ -7499,7 +7740,8 @@
     "zero_crossing_rate": "0.125",
     "attack_ms": "24",
     "stereo_width": "0.000",
-    "original_file": "pi__v3.wav"
+    "original_file": "pi__v3.wav",
+    "wav_path": "/se/wav/pi_3.wav"
   },
   {
     "file": "pi_4.wav",
@@ -7530,7 +7772,8 @@
     "zero_crossing_rate": "0.046",
     "attack_ms": "12",
     "stereo_width": "0.000",
-    "original_file": "pi__v4.wav"
+    "original_file": "pi__v4.wav",
+    "wav_path": "/se/wav/pi_4.wav"
   },
   {
     "file": "pikabu.wav",
@@ -7561,7 +7804,8 @@
     "zero_crossing_rate": "0.108",
     "attack_ms": "119",
     "stereo_width": "0.000",
-    "original_file": "pikabu.wav"
+    "original_file": "pikabu.wav",
+    "wav_path": "/se/wav/pikabu.wav"
   },
   {
     "file": "piko.wav",
@@ -7592,7 +7836,8 @@
     "zero_crossing_rate": "0.053",
     "attack_ms": "5",
     "stereo_width": "0.000",
-    "original_file": "piko.wav"
+    "original_file": "piko.wav",
+    "wav_path": "/se/wav/piko.wav"
   },
   {
     "file": "piko_2.wav",
@@ -7623,7 +7868,8 @@
     "zero_crossing_rate": "0.050",
     "attack_ms": "32",
     "stereo_width": "0.000",
-    "original_file": "piko__v2.wav"
+    "original_file": "piko__v2.wav",
+    "wav_path": "/se/wav/piko_2.wav"
   },
   {
     "file": "pikoon.wav",
@@ -7654,7 +7900,8 @@
     "zero_crossing_rate": "0.087",
     "attack_ms": "4",
     "stereo_width": "0.000",
-    "original_file": "pikoon.wav"
+    "original_file": "pikoon.wav",
+    "wav_path": "/se/wav/pikoon.wav"
   },
   {
     "file": "pikoon2.wav",
@@ -7685,7 +7932,8 @@
     "zero_crossing_rate": "0.145",
     "attack_ms": "26",
     "stereo_width": "0.000",
-    "original_file": "pikoon2.wav"
+    "original_file": "pikoon2.wav",
+    "wav_path": "/se/wav/pikoon2.wav"
   },
   {
     "file": "pikopiko.wav",
@@ -7716,7 +7964,8 @@
     "zero_crossing_rate": "0.093",
     "attack_ms": "9",
     "stereo_width": "0.000",
-    "original_file": "pikopiko.wav"
+    "original_file": "pikopiko.wav",
+    "wav_path": "/se/wav/pikopiko.wav"
   },
   {
     "file": "pikopiko_2.wav",
@@ -7747,7 +7996,8 @@
     "zero_crossing_rate": "0.064",
     "attack_ms": "5",
     "stereo_width": "0.000",
-    "original_file": "pikopiko__v2.wav"
+    "original_file": "pikopiko__v2.wav",
+    "wav_path": "/se/wav/pikopiko_2.wav"
   },
   {
     "file": "pingpong.wav",
@@ -7778,7 +8028,8 @@
     "zero_crossing_rate": "0.035",
     "attack_ms": "4",
     "stereo_width": "0.000",
-    "original_file": "pingpong.wav"
+    "original_file": "pingpong.wav",
+    "wav_path": "/se/wav/pingpong.wav"
   },
   {
     "file": "pishun.wav",
@@ -7809,7 +8060,8 @@
     "zero_crossing_rate": "0.088",
     "attack_ms": "13",
     "stereo_width": "0.000",
-    "original_file": "pishun.wav"
+    "original_file": "pishun.wav",
+    "wav_path": "/se/wav/pishun.wav"
   },
   {
     "file": "pisi.wav",
@@ -7840,7 +8092,8 @@
     "zero_crossing_rate": "0.268",
     "attack_ms": "19",
     "stereo_width": "0.000",
-    "original_file": "pisi.wav"
+    "original_file": "pisi.wav",
+    "wav_path": "/se/wav/pisi.wav"
   },
   {
     "file": "po.wav",
@@ -7871,7 +8124,8 @@
     "zero_crossing_rate": "0.036",
     "attack_ms": "13",
     "stereo_width": "0.000",
-    "original_file": "po.wav"
+    "original_file": "po.wav",
+    "wav_path": "/se/wav/po.wav"
   },
   {
     "file": "po1.wav",
@@ -7902,7 +8156,8 @@
     "zero_crossing_rate": "0.008",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "po1.wav"
+    "original_file": "po1.wav",
+    "wav_path": "/se/wav/po1.wav"
   },
   {
     "file": "po1_2.wav",
@@ -7933,7 +8188,8 @@
     "zero_crossing_rate": "0.106",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "po1__v2.wav"
+    "original_file": "po1__v2.wav",
+    "wav_path": "/se/wav/po1_2.wav"
   },
   {
     "file": "po2.wav",
@@ -7964,7 +8220,8 @@
     "zero_crossing_rate": "0.026",
     "attack_ms": "3",
     "stereo_width": "0.000",
-    "original_file": "po2.wav"
+    "original_file": "po2.wav",
+    "wav_path": "/se/wav/po2.wav"
   },
   {
     "file": "ui_decide_poa1.wav",
@@ -7995,7 +8252,8 @@
     "zero_crossing_rate": "0.008",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "poa1.wav"
+    "original_file": "poa1.wav",
+    "wav_path": "/se/wav/ui_decide_poa1.wav"
   },
   {
     "file": "ui_decide_poa1_short.wav",
@@ -8026,7 +8284,8 @@
     "zero_crossing_rate": "0.107",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "poa1__v2.wav"
+    "original_file": "poa1__v2.wav",
+    "wav_path": "/se/wav/ui_decide_poa1_short.wav"
   },
   {
     "file": "poi.wav",
@@ -8057,7 +8316,8 @@
     "zero_crossing_rate": "0.275",
     "attack_ms": "54",
     "stereo_width": "0.000",
-    "original_file": "poi.wav"
+    "original_file": "poi.wav",
+    "wav_path": "/se/wav/poi.wav"
   },
   {
     "file": "poi2.wav",
@@ -8088,7 +8348,8 @@
     "zero_crossing_rate": "0.144",
     "attack_ms": "97",
     "stereo_width": "0.000",
-    "original_file": "poi2.wav"
+    "original_file": "poi2.wav",
+    "wav_path": "/se/wav/poi2.wav"
   },
   {
     "file": "poi2re.wav",
@@ -8119,7 +8380,8 @@
     "zero_crossing_rate": "0.144",
     "attack_ms": "93",
     "stereo_width": "0.000",
-    "original_file": "poi2re.wav"
+    "original_file": "poi2re.wav",
+    "wav_path": "/se/wav/poi2re.wav"
   },
   {
     "file": "poire.wav",
@@ -8150,7 +8412,8 @@
     "zero_crossing_rate": "0.275",
     "attack_ms": "46",
     "stereo_width": "0.000",
-    "original_file": "poire.wav"
+    "original_file": "poire.wav",
+    "wav_path": "/se/wav/poire.wav"
   },
   {
     "file": "poka.wav",
@@ -8181,7 +8444,8 @@
     "zero_crossing_rate": "0.030",
     "attack_ms": "20",
     "stereo_width": "0.000",
-    "original_file": "poka.wav"
+    "original_file": "poka.wav",
+    "wav_path": "/se/wav/poka.wav"
   },
   {
     "file": "poka1.wav",
@@ -8212,7 +8476,8 @@
     "zero_crossing_rate": "0.061",
     "attack_ms": "41",
     "stereo_width": "0.000",
-    "original_file": "poka1.wav"
+    "original_file": "poka1.wav",
+    "wav_path": "/se/wav/poka1.wav"
   },
   {
     "file": "poka2.wav",
@@ -8243,7 +8508,8 @@
     "zero_crossing_rate": "0.123",
     "attack_ms": "62",
     "stereo_width": "0.000",
-    "original_file": "poka2.wav"
+    "original_file": "poka2.wav",
+    "wav_path": "/se/wav/poka2.wav"
   },
   {
     "file": "poka3.wav",
@@ -8274,7 +8540,8 @@
     "zero_crossing_rate": "0.243",
     "attack_ms": "31",
     "stereo_width": "0.000",
-    "original_file": "poka3.wav"
+    "original_file": "poka3.wav",
+    "wav_path": "/se/wav/poka3.wav"
   },
   {
     "file": "pokan.wav",
@@ -8305,7 +8572,8 @@
     "zero_crossing_rate": "0.062",
     "attack_ms": "24",
     "stereo_width": "0.000",
-    "original_file": "pokan.wav"
+    "original_file": "pokan.wav",
+    "wav_path": "/se/wav/pokan.wav"
   },
   {
     "file": "poko.wav",
@@ -8336,7 +8604,8 @@
     "zero_crossing_rate": "0.041",
     "attack_ms": "23",
     "stereo_width": "0.000",
-    "original_file": "poko.wav"
+    "original_file": "poko.wav",
+    "wav_path": "/se/wav/poko.wav"
   },
   {
     "file": "pon.wav",
@@ -8367,7 +8636,8 @@
     "zero_crossing_rate": "0.118",
     "attack_ms": "0",
     "stereo_width": "0.000",
-    "original_file": "pon.wav"
+    "original_file": "pon.wav",
+    "wav_path": "/se/wav/pon.wav"
   },
   {
     "file": "pon2.wav",
@@ -8398,7 +8668,8 @@
     "zero_crossing_rate": "0.064",
     "attack_ms": "60",
     "stereo_width": "0.000",
-    "original_file": "pon2.wav"
+    "original_file": "pon2.wav",
+    "wav_path": "/se/wav/pon2.wav"
   },
   {
     "file": "pow_up.wav",
@@ -8429,7 +8700,8 @@
     "zero_crossing_rate": "0.114",
     "attack_ms": "364",
     "stereo_width": "0.000",
-    "original_file": "pow-up.wav"
+    "original_file": "pow-up.wav",
+    "wav_path": "/se/wav/pow_up.wav"
   },
   {
     "file": "poyon2.wav",
@@ -8460,7 +8732,8 @@
     "zero_crossing_rate": "0.091",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "poyon2.wav"
+    "original_file": "poyon2.wav",
+    "wav_path": "/se/wav/poyon2.wav"
   },
   {
     "file": "pop_noise_short_2.wav",
@@ -8491,7 +8764,8 @@
     "zero_crossing_rate": "0.296",
     "attack_ms": "42",
     "stereo_width": "0.000",
-    "original_file": "pp_1.wav"
+    "original_file": "pp_1.wav",
+    "wav_path": "/se/wav/pop_noise_short_2.wav"
   },
   {
     "file": "pop_noise_short_3.wav",
@@ -8522,7 +8796,8 @@
     "zero_crossing_rate": "0.293",
     "attack_ms": "42",
     "stereo_width": "0.000",
-    "original_file": "pp_1__v2.wav"
+    "original_file": "pp_1__v2.wav",
+    "wav_path": "/se/wav/pop_noise_short_3.wav"
   },
   {
     "file": "pop_noise_short_4.wav",
@@ -8553,7 +8828,8 @@
     "zero_crossing_rate": "0.170",
     "attack_ms": "36",
     "stereo_width": "0.000",
-    "original_file": "ppp_1.wav"
+    "original_file": "ppp_1.wav",
+    "wav_path": "/se/wav/pop_noise_short_4.wav"
   },
   {
     "file": "pop_noise_short_5.wav",
@@ -8584,7 +8860,8 @@
     "zero_crossing_rate": "0.189",
     "attack_ms": "16",
     "stereo_width": "0.000",
-    "original_file": "ppp_1__v2.wav"
+    "original_file": "ppp_1__v2.wav",
+    "wav_path": "/se/wav/pop_noise_short_5.wav"
   },
   {
     "file": "pui.wav",
@@ -8615,7 +8892,8 @@
     "zero_crossing_rate": "0.139",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "pui.wav"
+    "original_file": "pui.wav",
+    "wav_path": "/se/wav/pui.wav"
   },
   {
     "file": "puni.wav",
@@ -8646,7 +8924,8 @@
     "zero_crossing_rate": "0.147",
     "attack_ms": "15",
     "stereo_width": "0.000",
-    "original_file": "puni.wav"
+    "original_file": "puni.wav",
+    "wav_path": "/se/wav/puni.wav"
   },
   {
     "file": "ratman.wav",
@@ -8677,7 +8956,8 @@
     "zero_crossing_rate": "0.178",
     "attack_ms": "56",
     "stereo_width": "0.000",
-    "original_file": "ratman.wav"
+    "original_file": "ratman.wav",
+    "wav_path": "/se/wav/ratman.wav"
   },
   {
     "file": "reji.wav",
@@ -8708,7 +8988,8 @@
     "zero_crossing_rate": "0.218",
     "attack_ms": "1",
     "stereo_width": "0.000",
-    "original_file": "reji.wav"
+    "original_file": "reji.wav",
+    "wav_path": "/se/wav/reji.wav"
   },
   {
     "file": "rimshot_10v.wav",
@@ -8739,7 +9020,8 @@
     "zero_crossing_rate": "0.064",
     "attack_ms": "4",
     "stereo_width": "0.000",
-    "original_file": "rim_10v.wav"
+    "original_file": "rim_10v.wav",
+    "wav_path": "/se/wav/rimshot_10v.wav"
   },
   {
     "file": "rimshot_21d.wav",
@@ -8770,7 +9052,8 @@
     "zero_crossing_rate": "0.222",
     "attack_ms": "1",
     "stereo_width": "0.000",
-    "original_file": "rim_21d.wav"
+    "original_file": "rim_21d.wav",
+    "wav_path": "/se/wav/rimshot_21d.wav"
   },
   {
     "file": "robo200.wav",
@@ -8801,7 +9084,8 @@
     "zero_crossing_rate": "0.129",
     "attack_ms": "63",
     "stereo_width": "1.011",
-    "original_file": "robo200.wav"
+    "original_file": "robo200.wav",
+    "wav_path": "/se/wav/robo200.wav"
   },
   {
     "file": "robo300.wav",
@@ -8832,7 +9116,8 @@
     "zero_crossing_rate": "0.136",
     "attack_ms": "194",
     "stereo_width": "1.009",
-    "original_file": "robo300.wav"
+    "original_file": "robo300.wav",
+    "wav_path": "/se/wav/robo300.wav"
   },
   {
     "file": "robo400.wav",
@@ -8863,7 +9148,8 @@
     "zero_crossing_rate": "0.142",
     "attack_ms": "127",
     "stereo_width": "0.998",
-    "original_file": "robo400.wav"
+    "original_file": "robo400.wav",
+    "wav_path": "/se/wav/robo400.wav"
   },
   {
     "file": "robo500.wav",
@@ -8894,7 +9180,8 @@
     "zero_crossing_rate": "0.151",
     "attack_ms": "525",
     "stereo_width": "1.010",
-    "original_file": "robo500.wav"
+    "original_file": "robo500.wav",
+    "wav_path": "/se/wav/robo500.wav"
   },
   {
     "file": "robo600.wav",
@@ -8925,7 +9212,8 @@
     "zero_crossing_rate": "0.157",
     "attack_ms": "127",
     "stereo_width": "0.971",
-    "original_file": "robo600.wav"
+    "original_file": "robo600.wav",
+    "wav_path": "/se/wav/robo600.wav"
   },
   {
     "file": "robo700.wav",
@@ -8956,7 +9244,8 @@
     "zero_crossing_rate": "0.165",
     "attack_ms": "70",
     "stereo_width": "1.018",
-    "original_file": "robo700.wav"
+    "original_file": "robo700.wav",
+    "wav_path": "/se/wav/robo700.wav"
   },
   {
     "file": "robo800.wav",
@@ -8987,7 +9276,8 @@
     "zero_crossing_rate": "0.172",
     "attack_ms": "640",
     "stereo_width": "1.003",
-    "original_file": "robo800.wav"
+    "original_file": "robo800.wav",
+    "wav_path": "/se/wav/robo800.wav"
   },
   {
     "file": "robo900.wav",
@@ -9018,7 +9308,8 @@
     "zero_crossing_rate": "0.176",
     "attack_ms": "535",
     "stereo_width": "1.006",
-    "original_file": "robo900.wav"
+    "original_file": "robo900.wav",
+    "wav_path": "/se/wav/robo900.wav"
   },
   {
     "file": "robotto.wav",
@@ -9049,7 +9340,8 @@
     "zero_crossing_rate": "0.115",
     "attack_ms": "535",
     "stereo_width": "1.006",
-    "original_file": "robotto.wav"
+    "original_file": "robotto.wav",
+    "wav_path": "/se/wav/robotto.wav"
   },
   {
     "file": "short_high_tone.wav",
@@ -9080,7 +9372,8 @@
     "zero_crossing_rate": "0.209",
     "attack_ms": "15",
     "stereo_width": "0.000",
-    "original_file": "s001.wav"
+    "original_file": "s001.wav",
+    "wav_path": "/se/wav/short_high_tone.wav"
   },
   {
     "file": "short_noise_high.wav",
@@ -9111,7 +9404,8 @@
     "zero_crossing_rate": "0.290",
     "attack_ms": "48",
     "stereo_width": "0.000",
-    "original_file": "s_1.wav"
+    "original_file": "s_1.wav",
+    "wav_path": "/se/wav/short_noise_high.wav"
   },
   {
     "file": "short_hit_high.wav",
@@ -9142,7 +9436,8 @@
     "zero_crossing_rate": "0.201",
     "attack_ms": "21",
     "stereo_width": "0.000",
-    "original_file": "sa.wav"
+    "original_file": "sa.wav",
+    "wav_path": "/se/wav/short_hit_high.wav"
   },
   {
     "file": "sairen1.wav",
@@ -9173,7 +9468,8 @@
     "zero_crossing_rate": "0.045",
     "attack_ms": "728",
     "stereo_width": "0.000",
-    "original_file": "sairen1.wav"
+    "original_file": "sairen1.wav",
+    "wav_path": "/se/wav/sairen1.wav"
   },
   {
     "file": "sairen2.wav",
@@ -9204,7 +9500,8 @@
     "zero_crossing_rate": "0.047",
     "attack_ms": "608",
     "stereo_width": "0.000",
-    "original_file": "sairen2.wav"
+    "original_file": "sairen2.wav",
+    "wav_path": "/se/wav/sairen2.wav"
   },
   {
     "file": "scratch1_5.wav",
@@ -9235,7 +9532,8 @@
     "zero_crossing_rate": "0.067",
     "attack_ms": "139",
     "stereo_width": "0.000",
-    "original_file": "scrach1.5.wav"
+    "original_file": "scrach1.5.wav",
+    "wav_path": "/se/wav/scratch1_5.wav"
   },
   {
     "file": "scratch1.wav",
@@ -9266,7 +9564,8 @@
     "zero_crossing_rate": "0.066",
     "attack_ms": "73",
     "stereo_width": "0.000",
-    "original_file": "scrach1.wav"
+    "original_file": "scrach1.wav",
+    "wav_path": "/se/wav/scratch1.wav"
   },
   {
     "file": "scratch2_5.wav",
@@ -9297,7 +9596,8 @@
     "zero_crossing_rate": "0.268",
     "attack_ms": "191",
     "stereo_width": "0.000",
-    "original_file": "scrach2.5.wav"
+    "original_file": "scrach2.5.wav",
+    "wav_path": "/se/wav/scratch2_5.wav"
   },
   {
     "file": "scratch2.wav",
@@ -9328,7 +9628,8 @@
     "zero_crossing_rate": "0.219",
     "attack_ms": "105",
     "stereo_width": "0.000",
-    "original_file": "scrach2.wav"
+    "original_file": "scrach2.wav",
+    "wav_path": "/se/wav/scratch2.wav"
   },
   {
     "file": "scratch3.wav",
@@ -9359,7 +9660,8 @@
     "zero_crossing_rate": "0.346",
     "attack_ms": "59",
     "stereo_width": "0.000",
-    "original_file": "scrach3.wav"
+    "original_file": "scrach3.wav",
+    "wav_path": "/se/wav/scratch3.wav"
   },
   {
     "file": "scratch4.wav",
@@ -9390,7 +9692,8 @@
     "zero_crossing_rate": "0.027",
     "attack_ms": "138",
     "stereo_width": "0.000",
-    "original_file": "scrach4.wav"
+    "original_file": "scrach4.wav",
+    "wav_path": "/se/wav/scratch4.wav"
   },
   {
     "file": "scratch5.wav",
@@ -9421,7 +9724,8 @@
     "zero_crossing_rate": "0.245",
     "attack_ms": "137",
     "stereo_width": "0.000",
-    "original_file": "scrach5.wav"
+    "original_file": "scrach5.wav",
+    "wav_path": "/se/wav/scratch5.wav"
   },
   {
     "file": "scratch_long.wav",
@@ -9452,7 +9756,8 @@
     "zero_crossing_rate": "0.135",
     "attack_ms": "9",
     "stereo_width": "0.000",
-    "original_file": "scrachx.wav"
+    "original_file": "scrachx.wav",
+    "wav_path": "/se/wav/scratch_long.wav"
   },
   {
     "file": "snare_drum_5010.wav",
@@ -9483,7 +9788,8 @@
     "zero_crossing_rate": "0.346",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "sd5010.wav"
+    "original_file": "sd5010.wav",
+    "wav_path": "/se/wav/snare_drum_5010.wav"
   },
   {
     "file": "shi.wav",
@@ -9514,7 +9820,8 @@
     "zero_crossing_rate": "0.174",
     "attack_ms": "42",
     "stereo_width": "0.000",
-    "original_file": "shi.wav"
+    "original_file": "shi.wav",
+    "wav_path": "/se/wav/shi.wav"
   },
   {
     "file": "shu.wav",
@@ -9545,7 +9852,8 @@
     "zero_crossing_rate": "0.054",
     "attack_ms": "31",
     "stereo_width": "0.000",
-    "original_file": "shu.wav"
+    "original_file": "shu.wav",
+    "wav_path": "/se/wav/shu.wav"
   },
   {
     "file": "shu_2.wav",
@@ -9576,7 +9884,8 @@
     "zero_crossing_rate": "0.011",
     "attack_ms": "71",
     "stereo_width": "0.000",
-    "original_file": "shu__v2.wav"
+    "original_file": "shu__v2.wav",
+    "wav_path": "/se/wav/shu_2.wav"
   },
   {
     "file": "shu2.wav",
@@ -9607,7 +9916,8 @@
     "zero_crossing_rate": "0.046",
     "attack_ms": "172",
     "stereo_width": "0.000",
-    "original_file": "shu2.wav"
+    "original_file": "shu2.wav",
+    "wav_path": "/se/wav/shu2.wav"
   },
   {
     "file": "shu3.wav",
@@ -9638,7 +9948,8 @@
     "zero_crossing_rate": "0.023",
     "attack_ms": "344",
     "stereo_width": "0.000",
-    "original_file": "shu3.wav"
+    "original_file": "shu3.wav",
+    "wav_path": "/se/wav/shu3.wav"
   },
   {
     "file": "sinpi.wav",
@@ -9669,7 +9980,8 @@
     "zero_crossing_rate": "0.389",
     "attack_ms": "1078",
     "stereo_width": "0.000",
-    "original_file": "sinpi.wav"
+    "original_file": "sinpi.wav",
+    "wav_path": "/se/wav/sinpi.wav"
   },
   {
     "file": "sinpi2.wav",
@@ -9700,7 +10012,8 @@
     "zero_crossing_rate": "0.233",
     "attack_ms": "12",
     "stereo_width": "0.000",
-    "original_file": "sinpi2.wav"
+    "original_file": "sinpi2.wav",
+    "wav_path": "/se/wav/sinpi2.wav"
   },
   {
     "file": "sinpi3.wav",
@@ -9731,7 +10044,8 @@
     "zero_crossing_rate": "0.349",
     "attack_ms": "0",
     "stereo_width": "0.000",
-    "original_file": "sinpi3.wav"
+    "original_file": "sinpi3.wav",
+    "wav_path": "/se/wav/sinpi3.wav"
   },
   {
     "file": "sinpi4.wav",
@@ -9762,7 +10076,8 @@
     "zero_crossing_rate": "0.176",
     "attack_ms": "217",
     "stereo_width": "0.000",
-    "original_file": "sinpi4.wav"
+    "original_file": "sinpi4.wav",
+    "wav_path": "/se/wav/sinpi4.wav"
   },
   {
     "file": "sinpi5.wav",
@@ -9793,7 +10108,8 @@
     "zero_crossing_rate": "0.331",
     "attack_ms": "203",
     "stereo_width": "0.000",
-    "original_file": "sinpi5.wav"
+    "original_file": "sinpi5.wav",
+    "wav_path": "/se/wav/sinpi5.wav"
   },
   {
     "file": "snare_13d.wav",
@@ -9824,7 +10140,8 @@
     "zero_crossing_rate": "0.170",
     "attack_ms": "3",
     "stereo_width": "0.000",
-    "original_file": "snar_13d.wav"
+    "original_file": "snar_13d.wav",
+    "wav_path": "/se/wav/snare_13d.wav"
   },
   {
     "file": "snare_16n.wav",
@@ -9855,7 +10172,8 @@
     "zero_crossing_rate": "0.190",
     "attack_ms": "6",
     "stereo_width": "0.000",
-    "original_file": "snar_16n.wav"
+    "original_file": "snar_16n.wav",
+    "wav_path": "/se/wav/snare_16n.wav"
   },
   {
     "file": "snare_22a.wav",
@@ -9886,7 +10204,8 @@
     "zero_crossing_rate": "0.350",
     "attack_ms": "3",
     "stereo_width": "0.000",
-    "original_file": "snar_22a.wav"
+    "original_file": "snar_22a.wav",
+    "wav_path": "/se/wav/snare_22a.wav"
   },
   {
     "file": "snare_ord_r38.wav",
@@ -9917,7 +10236,8 @@
     "zero_crossing_rate": "0.213",
     "attack_ms": "2",
     "stereo_width": "0.203",
-    "original_file": "snr_ord_r38.wav"
+    "original_file": "snr_ord_r38.wav",
+    "wav_path": "/se/wav/snare_ord_r38.wav"
   },
   {
     "file": "snare_prs_l28.wav",
@@ -9948,7 +10268,8 @@
     "zero_crossing_rate": "0.135",
     "attack_ms": "1",
     "stereo_width": "0.174",
-    "original_file": "snr_prs_l28.wav"
+    "original_file": "snr_prs_l28.wav",
+    "wav_path": "/se/wav/snare_prs_l28.wav"
   },
   {
     "file": "sprinkler.wav",
@@ -9979,7 +10300,8 @@
     "zero_crossing_rate": "0.592",
     "attack_ms": "53",
     "stereo_width": "0.000",
-    "original_file": "sprincler.wav"
+    "original_file": "sprincler.wav",
+    "wav_path": "/se/wav/sprinkler.wav"
   },
   {
     "file": "short_noise_high_2.wav",
@@ -10010,7 +10332,8 @@
     "zero_crossing_rate": "0.170",
     "attack_ms": "85",
     "stereo_width": "0.000",
-    "original_file": "ss_1.wav"
+    "original_file": "ss_1.wav",
+    "wav_path": "/se/wav/short_noise_high_2.wav"
   },
   {
     "file": "suiteki.wav",
@@ -10041,7 +10364,8 @@
     "zero_crossing_rate": "0.295",
     "attack_ms": "15",
     "stereo_width": "0.000",
-    "original_file": "suiteki.wav"
+    "original_file": "suiteki.wav",
+    "wav_path": "/se/wav/suiteki.wav"
   },
   {
     "file": "suiteki2.wav",
@@ -10072,7 +10396,8 @@
     "zero_crossing_rate": "0.263",
     "attack_ms": "69",
     "stereo_width": "0.000",
-    "original_file": "suiteki2.wav"
+    "original_file": "suiteki2.wav",
+    "wav_path": "/se/wav/suiteki2.wav"
   },
   {
     "file": "suiteki3.wav",
@@ -10103,7 +10428,8 @@
     "zero_crossing_rate": "0.294",
     "attack_ms": "99",
     "stereo_width": "0.000",
-    "original_file": "suiteki3.wav"
+    "original_file": "suiteki3.wav",
+    "wav_path": "/se/wav/suiteki3.wav"
   },
   {
     "file": "sutesaza.wav",
@@ -10134,7 +10460,8 @@
     "zero_crossing_rate": "0.046",
     "attack_ms": "1553",
     "stereo_width": "0.633",
-    "original_file": "sutesaza.wav"
+    "original_file": "sutesaza.wav",
+    "wav_path": "/se/wav/sutesaza.wav"
   },
   {
     "file": "suzume.wav",
@@ -10165,7 +10492,8 @@
     "zero_crossing_rate": "0.128",
     "attack_ms": "229",
     "stereo_width": "0.000",
-    "original_file": "suzume.wav"
+    "original_file": "suzume.wav",
+    "wav_path": "/se/wav/suzume.wav"
   },
   {
     "file": "suzume_2.wav",
@@ -10196,7 +10524,8 @@
     "zero_crossing_rate": "0.351",
     "attack_ms": "89",
     "stereo_width": "0.000",
-    "original_file": "suzume__v2.wav"
+    "original_file": "suzume__v2.wav",
+    "wav_path": "/se/wav/suzume_2.wav"
   },
   {
     "file": "suzumusi.wav",
@@ -10227,7 +10556,8 @@
     "zero_crossing_rate": "0.363",
     "attack_ms": "407",
     "stereo_width": "0.000",
-    "original_file": "suzumusi.wav"
+    "original_file": "suzumusi.wav",
+    "wav_path": "/se/wav/suzumusi.wav"
   },
   {
     "file": "suzumusi_2.wav",
@@ -10258,7 +10588,8 @@
     "zero_crossing_rate": "0.125",
     "attack_ms": "1756",
     "stereo_width": "0.000",
-    "original_file": "suzumusi__v2.wav"
+    "original_file": "suzumusi__v2.wav",
+    "wav_path": "/se/wav/suzumusi_2.wav"
   },
   {
     "file": "switch.wav",
@@ -10289,7 +10620,8 @@
     "zero_crossing_rate": "0.061",
     "attack_ms": "11",
     "stereo_width": "0.000",
-    "original_file": "swich.wav"
+    "original_file": "swich.wav",
+    "wav_path": "/se/wav/switch.wav"
   },
   {
     "file": "taihou.wav",
@@ -10320,7 +10652,8 @@
     "zero_crossing_rate": "0.026",
     "attack_ms": "134",
     "stereo_width": "0.000",
-    "original_file": "taihou.wav"
+    "original_file": "taihou.wav",
+    "wav_path": "/se/wav/taihou.wav"
   },
   {
     "file": "taki.wav",
@@ -10351,7 +10684,8 @@
     "zero_crossing_rate": "0.000",
     "attack_ms": "285",
     "stereo_width": "0.000",
-    "original_file": "taki.wav"
+    "original_file": "taki.wav",
+    "wav_path": "/se/wav/taki.wav"
   },
   {
     "file": "taki2.wav",
@@ -10382,7 +10716,8 @@
     "zero_crossing_rate": "0.000",
     "attack_ms": "211",
     "stereo_width": "0.000",
-    "original_file": "taki2.wav"
+    "original_file": "taki2.wav",
+    "wav_path": "/se/wav/taki2.wav"
   },
   {
     "file": "tambourine_31a.wav",
@@ -10413,7 +10748,8 @@
     "zero_crossing_rate": "0.633",
     "attack_ms": "33",
     "stereo_width": "0.000",
-    "original_file": "tamb_31a.wav"
+    "original_file": "tamb_31a.wav",
+    "wav_path": "/se/wav/tambourine_31a.wav"
   },
   {
     "file": "tambourine_31b.wav",
@@ -10444,7 +10780,8 @@
     "zero_crossing_rate": "0.725",
     "attack_ms": "15",
     "stereo_width": "0.000",
-    "original_file": "tamb_31b.wav"
+    "original_file": "tamb_31b.wav",
+    "wav_path": "/se/wav/tambourine_31b.wav"
   },
   {
     "file": "tenteki.wav",
@@ -10475,7 +10812,8 @@
     "zero_crossing_rate": "0.086",
     "attack_ms": "22",
     "stereo_width": "0.000",
-    "original_file": "tenteki.wav"
+    "original_file": "tenteki.wav",
+    "wav_path": "/se/wav/tenteki.wav"
   },
   {
     "file": "tesi.wav",
@@ -10506,7 +10844,8 @@
     "zero_crossing_rate": "0.126",
     "attack_ms": "3",
     "stereo_width": "0.000",
-    "original_file": "tesi.wav"
+    "original_file": "tesi.wav",
+    "wav_path": "/se/wav/tesi.wav"
   },
   {
     "file": "tori.wav",
@@ -10537,7 +10876,8 @@
     "zero_crossing_rate": "0.188",
     "attack_ms": "477",
     "stereo_width": "0.000",
-    "original_file": "tori.wav"
+    "original_file": "tori.wav",
+    "wav_path": "/se/wav/tori.wav"
   },
   {
     "file": "tramp.wav",
@@ -10568,7 +10908,8 @@
     "zero_crossing_rate": "0.056",
     "attack_ms": "16",
     "stereo_width": "0.000",
-    "original_file": "tramp.wav"
+    "original_file": "tramp.wav",
+    "wav_path": "/se/wav/tramp.wav"
   },
   {
     "file": "tramp_2.wav",
@@ -10599,7 +10940,8 @@
     "zero_crossing_rate": "0.011",
     "attack_ms": "36",
     "stereo_width": "0.000",
-    "original_file": "tramp__v2.wav"
+    "original_file": "tramp__v2.wav",
+    "wav_path": "/se/wav/tramp_2.wav"
   },
   {
     "file": "tubamego.wav",
@@ -10630,7 +10972,8 @@
     "zero_crossing_rate": "0.187",
     "attack_ms": "233",
     "stereo_width": "0.000",
-    "original_file": "tubamego.wav"
+    "original_file": "tubamego.wav",
+    "wav_path": "/se/wav/tubamego.wav"
   },
   {
     "file": "tukutaku.wav",
@@ -10661,7 +11004,8 @@
     "zero_crossing_rate": "0.219",
     "attack_ms": "603",
     "stereo_width": "0.000",
-    "original_file": "tukutaku.wav"
+    "original_file": "tukutaku.wav",
+    "wav_path": "/se/wav/tukutaku.wav"
   },
   {
     "file": "utujin.wav",
@@ -10692,7 +11036,8 @@
     "zero_crossing_rate": "0.095",
     "attack_ms": "340",
     "stereo_width": "0.000",
-    "original_file": "utujin.wav"
+    "original_file": "utujin.wav",
+    "wav_path": "/se/wav/utujin.wav"
   },
   {
     "file": "electronic_tone_wiwi.wav",
@@ -10723,7 +11068,8 @@
     "zero_crossing_rate": "0.159",
     "attack_ms": "35",
     "stereo_width": "0.000",
-    "original_file": "wiwi.wav"
+    "original_file": "wiwi.wav",
+    "wav_path": "/se/wav/electronic_tone_wiwi.wav"
   },
   {
     "file": "woob_low_tone.wav",
@@ -10754,7 +11100,8 @@
     "zero_crossing_rate": "0.053",
     "attack_ms": "93",
     "stereo_width": "0.000",
-    "original_file": "woob-public_d-151.wav"
+    "original_file": "woob-public_d-151.wav",
+    "wav_path": "/se/wav/woob_low_tone.wav"
   },
   {
     "file": "xmas.wav",
@@ -10785,7 +11132,8 @@
     "zero_crossing_rate": "0.143",
     "attack_ms": "2255",
     "stereo_width": "0.000",
-    "original_file": "xmas.wav"
+    "original_file": "xmas.wav",
+    "wav_path": "/se/wav/xmas.wav"
   },
   {
     "file": "xmas2.wav",
@@ -10816,7 +11164,8 @@
     "zero_crossing_rate": "0.124",
     "attack_ms": "1372",
     "stereo_width": "0.000",
-    "original_file": "xmas2.wav"
+    "original_file": "xmas2.wav",
+    "wav_path": "/se/wav/xmas2.wav"
   },
   {
     "file": "zasi.wav",
@@ -10847,7 +11196,8 @@
     "zero_crossing_rate": "0.113",
     "attack_ms": "7",
     "stereo_width": "0.000",
-    "original_file": "zasi.wav"
+    "original_file": "zasi.wav",
+    "wav_path": "/se/wav/zasi.wav"
   },
   {
     "file": "zasizasi.wav",
@@ -10878,7 +11228,8 @@
     "zero_crossing_rate": "0.176",
     "attack_ms": "12",
     "stereo_width": "0.000",
-    "original_file": "zasizasi.wav"
+    "original_file": "zasizasi.wav",
+    "wav_path": "/se/wav/zasizasi.wav"
   },
   {
     "file": "uchoichoi2.wav",
@@ -10909,7 +11260,8 @@
     "zero_crossing_rate": "0.090",
     "attack_ms": "12",
     "stereo_width": "0.178",
-    "original_file": "うちょいちょい２.wav"
+    "original_file": "うちょいちょい２.wav",
+    "wav_path": "/se/wav/uchoichoi2.wav"
   },
   {
     "file": "koorogi.wav",
@@ -10940,7 +11292,8 @@
     "zero_crossing_rate": "0.129",
     "attack_ms": "418",
     "stereo_width": "0.770",
-    "original_file": "こおろぎ.wav"
+    "original_file": "こおろぎ.wav",
+    "wav_path": "/se/wav/koorogi.wav"
   },
   {
     "file": "koorogi2.wav",
@@ -10971,7 +11324,8 @@
     "zero_crossing_rate": "0.298",
     "attack_ms": "294",
     "stereo_width": "0.759",
-    "original_file": "こおろぎ2.wav"
+    "original_file": "こおろぎ2.wav",
+    "wav_path": "/se/wav/koorogi2.wav"
   },
   {
     "file": "torotto_mizu_kougeki.wav",
@@ -11002,7 +11356,8 @@
     "zero_crossing_rate": "0.027",
     "attack_ms": "476",
     "stereo_width": "0.828",
-    "original_file": "とろっとした水の攻撃.wav"
+    "original_file": "とろっとした水の攻撃.wav",
+    "wav_path": "/se/wav/torotto_mizu_kougeki.wav"
   },
   {
     "file": "nikutarashii_bass_drum.wav",
@@ -11033,7 +11388,8 @@
     "zero_crossing_rate": "0.008",
     "attack_ms": "2",
     "stereo_width": "0.250",
-    "original_file": "にくたらしいベースドラム.wav"
+    "original_file": "にくたらしいベースドラム.wav",
+    "wav_path": "/se/wav/nikutarashii_bass_drum.wav"
   },
   {
     "file": "hyuun.wav",
@@ -11064,7 +11420,8 @@
     "zero_crossing_rate": "0.545",
     "attack_ms": "79",
     "stereo_width": "0.190",
-    "original_file": "ひゅーん.wav"
+    "original_file": "ひゅーん.wav",
+    "wav_path": "/se/wav/hyuun.wav"
   },
   {
     "file": "piroriro_rp.wav",
@@ -11095,7 +11452,8 @@
     "zero_crossing_rate": "0.345",
     "attack_ms": "58",
     "stereo_width": "0.231",
-    "original_file": "ぴろりろｒｐ.wav"
+    "original_file": "ぴろりろｒｐ.wav",
+    "wav_path": "/se/wav/piroriro_rp.wav"
   },
   {
     "file": "piroriro_rp2.wav",
@@ -11126,7 +11484,8 @@
     "zero_crossing_rate": "0.347",
     "attack_ms": "239",
     "stereo_width": "0.324",
-    "original_file": "ぴろりろｒｐ２.wav"
+    "original_file": "ぴろりろｒｐ２.wav",
+    "wav_path": "/se/wav/piroriro_rp2.wav"
   },
   {
     "file": "aa.wav",
@@ -11157,7 +11516,8 @@
     "zero_crossing_rate": "0.051",
     "attack_ms": "74",
     "stereo_width": "0.005",
-    "original_file": "アー.wav"
+    "original_file": "アー.wav",
+    "wav_path": "/se/wav/aa.wav"
   },
   {
     "file": "u_voice_tone.wav",
@@ -11188,7 +11548,8 @@
     "zero_crossing_rate": "0.111",
     "attack_ms": "51",
     "stereo_width": "0.093",
-    "original_file": "ウ.wav"
+    "original_file": "ウ.wav",
+    "wav_path": "/se/wav/u_voice_tone.wav"
   },
   {
     "file": "u_choichoi.wav",
@@ -11219,7 +11580,8 @@
     "zero_crossing_rate": "0.045",
     "attack_ms": "10",
     "stereo_width": "0.029",
-    "original_file": "ウちょいちょい.wav"
+    "original_file": "ウちょいちょい.wav",
+    "wav_path": "/se/wav/u_choichoi.wav"
   },
   {
     "file": "u_takai.wav",
@@ -11250,7 +11612,8 @@
     "zero_crossing_rate": "0.045",
     "attack_ms": "1",
     "stereo_width": "0.027",
-    "original_file": "ウ高い.wav"
+    "original_file": "ウ高い.wav",
+    "wav_path": "/se/wav/u_takai.wav"
   },
   {
     "file": "gashiin.wav",
@@ -11281,7 +11644,8 @@
     "zero_crossing_rate": "0.358",
     "attack_ms": "87",
     "stereo_width": "0.421",
-    "original_file": "ガシーン！.wav"
+    "original_file": "ガシーン！.wav",
+    "wav_path": "/se/wav/gashiin.wav"
   },
   {
     "file": "goki.wav",
@@ -11312,7 +11676,8 @@
     "zero_crossing_rate": "0.623",
     "attack_ms": "909",
     "stereo_width": "0.399",
-    "original_file": "ゴキ.wav"
+    "original_file": "ゴキ.wav",
+    "wav_path": "/se/wav/goki.wav"
   },
   {
     "file": "sutangan.wav",
@@ -11343,7 +11708,8 @@
     "zero_crossing_rate": "0.415",
     "attack_ms": "207",
     "stereo_width": "0.828",
-    "original_file": "スタンガン.wav"
+    "original_file": "スタンガン.wav",
+    "wav_path": "/se/wav/sutangan.wav"
   },
   {
     "file": "sutangan_2.wav",
@@ -11374,7 +11740,8 @@
     "zero_crossing_rate": "0.398",
     "attack_ms": "11",
     "stereo_width": "0.362",
-    "original_file": "スタンガン__v2.wav"
+    "original_file": "スタンガン__v2.wav",
+    "wav_path": "/se/wav/sutangan_2.wav"
   },
   {
     "file": "status_shou_kaifuku.wav",
@@ -11405,7 +11772,8 @@
     "zero_crossing_rate": "0.135",
     "attack_ms": "35",
     "stereo_width": "0.937",
-    "original_file": "ステータス小回復.wav"
+    "original_file": "ステータス小回復.wav",
+    "wav_path": "/se/wav/status_shou_kaifuku.wav"
   },
   {
     "file": "status_shou_kaifuku2.wav",
@@ -11436,7 +11804,8 @@
     "zero_crossing_rate": "0.112",
     "attack_ms": "35",
     "stereo_width": "0.884",
-    "original_file": "ステータス小回復２.wav"
+    "original_file": "ステータス小回復２.wav",
+    "wav_path": "/se/wav/status_shou_kaifuku2.wav"
   },
   {
     "file": "status_shou_kaifuku3.wav",
@@ -11467,7 +11836,8 @@
     "zero_crossing_rate": "0.104",
     "attack_ms": "81",
     "stereo_width": "1.285",
-    "original_file": "ステータス小回復３.wav"
+    "original_file": "ステータス小回復３.wav",
+    "wav_path": "/se/wav/status_shou_kaifuku3.wav"
   },
   {
     "file": "status_shou_kaifuku4.wav",
@@ -11498,7 +11868,8 @@
     "zero_crossing_rate": "0.109",
     "attack_ms": "120",
     "stereo_width": "1.320",
-    "original_file": "ステータス小回復４.wav"
+    "original_file": "ステータス小回復４.wav",
+    "wav_path": "/se/wav/status_shou_kaifuku4.wav"
   },
   {
     "file": "status_shou_kaifuku5.wav",
@@ -11529,7 +11900,8 @@
     "zero_crossing_rate": "0.157",
     "attack_ms": "75",
     "stereo_width": "3.053",
-    "original_file": "ステータス小回復５.wav"
+    "original_file": "ステータス小回復５.wav",
+    "wav_path": "/se/wav/status_shou_kaifuku5.wav"
   },
   {
     "file": "status_chou_kaifuku.wav",
@@ -11560,7 +11932,8 @@
     "zero_crossing_rate": "0.162",
     "attack_ms": "227",
     "stereo_width": "0.858",
-    "original_file": "ステータス超回復.wav"
+    "original_file": "ステータス超回復.wav",
+    "wav_path": "/se/wav/status_chou_kaifuku.wav"
   },
   {
     "file": "deden.wav",
@@ -11591,7 +11964,8 @@
     "zero_crossing_rate": "0.023",
     "attack_ms": "53",
     "stereo_width": "0.181",
-    "original_file": "デデン.wav"
+    "original_file": "デデン.wav",
+    "wav_path": "/se/wav/deden.wav"
   },
   {
     "file": "ban1.wav",
@@ -11622,7 +11996,8 @@
     "zero_crossing_rate": "0.094",
     "attack_ms": "7",
     "stereo_width": "0.150",
-    "original_file": "バン１.wav"
+    "original_file": "バン１.wav",
+    "wav_path": "/se/wav/ban1.wav"
   },
   {
     "file": "ban2.wav",
@@ -11653,7 +12028,8 @@
     "zero_crossing_rate": "0.100",
     "attack_ms": "14",
     "stereo_width": "0.154",
-    "original_file": "バン２.wav"
+    "original_file": "バン２.wav",
+    "wav_path": "/se/wav/ban2.wav"
   },
   {
     "file": "ban3.wav",
@@ -11684,7 +12060,8 @@
     "zero_crossing_rate": "0.112",
     "attack_ms": "12",
     "stereo_width": "0.156",
-    "original_file": "バン３.wav"
+    "original_file": "バン３.wav",
+    "wav_path": "/se/wav/ban3.wav"
   },
   {
     "file": "pan_ja.wav",
@@ -11715,7 +12092,8 @@
     "zero_crossing_rate": "0.623",
     "attack_ms": "0",
     "stereo_width": "5.179",
-    "original_file": "パン.wav"
+    "original_file": "パン.wav",
+    "wav_path": "/se/wav/pan_ja.wav"
   },
   {
     "file": "pikopiko_ja.wav",
@@ -11746,7 +12124,8 @@
     "zero_crossing_rate": "0.023",
     "attack_ms": "126",
     "stereo_width": "0.000",
-    "original_file": "ピコピコ.wav"
+    "original_file": "ピコピコ.wav",
+    "wav_path": "/se/wav/pikopiko_ja.wav"
   },
   {
     "file": "pikopiko_ja2.wav",
@@ -11777,7 +12156,8 @@
     "zero_crossing_rate": "0.027",
     "attack_ms": "126",
     "stereo_width": "0.000",
-    "original_file": "ピコピコ２.wav"
+    "original_file": "ピコピコ２.wav",
+    "wav_path": "/se/wav/pikopiko_ja2.wav"
   },
   {
     "file": "pipi.wav",
@@ -11808,7 +12188,8 @@
     "zero_crossing_rate": "0.206",
     "attack_ms": "75",
     "stereo_width": "0.000",
-    "original_file": "ピピッ.wav"
+    "original_file": "ピピッ.wav",
+    "wav_path": "/se/wav/pipi.wav"
   },
   {
     "file": "pipin.wav",
@@ -11839,7 +12220,8 @@
     "zero_crossing_rate": "0.040",
     "attack_ms": "83",
     "stereo_width": "0.033",
-    "original_file": "ピピン.wav"
+    "original_file": "ピピン.wav",
+    "wav_path": "/se/wav/pipin.wav"
   },
   {
     "file": "pipin2.wav",
@@ -11870,7 +12252,8 @@
     "zero_crossing_rate": "0.036",
     "attack_ms": "469",
     "stereo_width": "0.000",
-    "original_file": "ピピン２.wav"
+    "original_file": "ピピン２.wav",
+    "wav_path": "/se/wav/pipin2.wav"
   },
   {
     "file": "buu_long.wav",
@@ -11901,7 +12284,8 @@
     "zero_crossing_rate": "0.146",
     "attack_ms": "3",
     "stereo_width": "0.000",
-    "original_file": "ブー.wav"
+    "original_file": "ブー.wav",
+    "wav_path": "/se/wav/buu_long.wav"
   },
   {
     "file": "bass_techno.wav",
@@ -11932,7 +12316,8 @@
     "zero_crossing_rate": "0.012",
     "attack_ms": "2",
     "stereo_width": "0.160",
-    "original_file": "ベース（テクノな感じ）.wav"
+    "original_file": "ベース（テクノな感じ）.wav",
+    "wav_path": "/se/wav/bass_techno.wav"
   },
   {
     "file": "bass_techno_normal.wav",
@@ -11963,7 +12348,8 @@
     "zero_crossing_rate": "0.008",
     "attack_ms": "2",
     "stereo_width": "0.000",
-    "original_file": "ベース（テクノノーマル）.wav"
+    "original_file": "ベース（テクノノーマル）.wav",
+    "wav_path": "/se/wav/bass_techno_normal.wav"
   },
   {
     "file": "horror.wav",
@@ -11994,7 +12380,8 @@
     "zero_crossing_rate": "0.051",
     "attack_ms": "27",
     "stereo_width": "0.642",
-    "original_file": "ホラー.wav"
+    "original_file": "ホラー.wav",
+    "wav_path": "/se/wav/horror.wav"
   },
   {
     "file": "game_jump.wav",
@@ -12025,7 +12412,8 @@
     "zero_crossing_rate": "0.003",
     "attack_ms": "2",
     "stereo_width": "0.285",
-    "original_file": "マリオ系.wav"
+    "original_file": "マリオ系.wav",
+    "wav_path": "/se/wav/game_jump.wav"
   },
   {
     "file": "game_jump_2.wav",
@@ -12056,7 +12444,8 @@
     "zero_crossing_rate": "0.090",
     "attack_ms": "2",
     "stereo_width": "0.285",
-    "original_file": "マリオ系__v2.wav"
+    "original_file": "マリオ系__v2.wav",
+    "wav_path": "/se/wav/game_jump_2.wav"
   },
   {
     "file": "misairu.wav",
@@ -12087,7 +12476,8 @@
     "zero_crossing_rate": "0.081",
     "attack_ms": "59",
     "stereo_width": "0.633",
-    "original_file": "ミサイル音.wav"
+    "original_file": "ミサイル音.wav",
+    "wav_path": "/se/wav/misairu.wav"
   },
   {
     "file": "radar_shougai.wav",
@@ -12118,7 +12508,8 @@
     "zero_crossing_rate": "0.048",
     "attack_ms": "688",
     "stereo_width": "0.242",
-    "original_file": "レーダー障害.wav"
+    "original_file": "レーダー障害.wav",
+    "wav_path": "/se/wav/radar_shougai.wav"
   },
   {
     "file": "radar_tansaku.wav",
@@ -12149,7 +12540,8 @@
     "zero_crossing_rate": "0.069",
     "attack_ms": "259",
     "stereo_width": "0.242",
-    "original_file": "レーダー音探索系.wav"
+    "original_file": "レーダー音探索系.wav",
+    "wav_path": "/se/wav/radar_tansaku.wav"
   },
   {
     "file": "robo_asioto.wav",
@@ -12180,7 +12572,8 @@
     "zero_crossing_rate": "0.076",
     "attack_ms": "39",
     "stereo_width": "0.904",
-    "original_file": "ロボ足音.wav"
+    "original_file": "ロボ足音.wav",
+    "wav_path": "/se/wav/robo_asioto.wav"
   },
   {
     "file": "waiiu.wav",
@@ -12211,7 +12604,8 @@
     "zero_crossing_rate": "0.232",
     "attack_ms": "58",
     "stereo_width": "1.106",
-    "original_file": "ワイーウ.wav"
+    "original_file": "ワイーウ.wav",
+    "wav_path": "/se/wav/waiiu.wav"
   },
   {
     "file": "hikui_rara.wav",
@@ -12242,7 +12636,8 @@
     "zero_crossing_rate": "0.153",
     "attack_ms": "51",
     "stereo_width": "0.951",
-    "original_file": "低いララ.wav"
+    "original_file": "低いララ.wav",
+    "wav_path": "/se/wav/hikui_rara.wav"
   },
   {
     "file": "hikui_rara2.wav",
@@ -12273,7 +12668,8 @@
     "zero_crossing_rate": "0.148",
     "attack_ms": "26",
     "stereo_width": "0.329",
-    "original_file": "低いララ２.wav"
+    "original_file": "低いララ２.wav",
+    "wav_path": "/se/wav/hikui_rara2.wav"
   },
   {
     "file": "taihou_on.wav",
@@ -12304,7 +12700,8 @@
     "zero_crossing_rate": "0.039",
     "attack_ms": "5",
     "stereo_width": "1.954",
-    "original_file": "大砲音.wav"
+    "original_file": "大砲音.wav",
+    "wav_path": "/se/wav/taihou_on.wav"
   },
   {
     "file": "taihou_ja2.wav",
@@ -12335,7 +12732,8 @@
     "zero_crossing_rate": "0.029",
     "attack_ms": "2",
     "stereo_width": "0.283",
-    "original_file": "大砲２.wav"
+    "original_file": "大砲２.wav",
+    "wav_path": "/se/wav/taihou_ja2.wav"
   },
   {
     "file": "uchuuteki.wav",
@@ -12366,7 +12764,8 @@
     "zero_crossing_rate": "0.075",
     "attack_ms": "3894",
     "stereo_width": "0.694",
-    "original_file": "宇宙的.wav"
+    "original_file": "宇宙的.wav",
+    "wav_path": "/se/wav/uchuuteki.wav"
   },
   {
     "file": "teki_bakuhatsu_mae.wav",
@@ -12397,7 +12796,8 @@
     "zero_crossing_rate": "0.297",
     "attack_ms": "7",
     "stereo_width": "0.979",
-    "original_file": "敵が爆発する前.wav"
+    "original_file": "敵が爆発する前.wav",
+    "wav_path": "/se/wav/teki_bakuhatsu_mae.wav"
   },
   {
     "file": "teki_bakuhatsu_mae2.wav",
@@ -12428,7 +12828,8 @@
     "zero_crossing_rate": "0.240",
     "attack_ms": "7",
     "stereo_width": "0.995",
-    "original_file": "敵が爆発する前２.wav"
+    "original_file": "敵が爆発する前２.wav",
+    "wav_path": "/se/wav/teki_bakuhatsu_mae2.wav"
   },
   {
     "file": "teki_lockon.wav",
@@ -12459,7 +12860,8 @@
     "zero_crossing_rate": "0.416",
     "attack_ms": "2",
     "stereo_width": "0.885",
-    "original_file": "敵ロックオン音.wav"
+    "original_file": "敵ロックオン音.wav",
+    "wav_path": "/se/wav/teki_lockon.wav"
   },
   {
     "file": "mukashi_type.wav",
@@ -12490,7 +12892,8 @@
     "zero_crossing_rate": "0.371",
     "attack_ms": "28",
     "stereo_width": "0.000",
-    "original_file": "昔のタイプ.wav"
+    "original_file": "昔のタイプ.wav",
+    "wav_path": "/se/wav/mukashi_type.wav"
   },
   {
     "file": "kikai_kaiseki.wav",
@@ -12521,7 +12924,8 @@
     "zero_crossing_rate": "0.527",
     "attack_ms": "1",
     "stereo_width": "0.000",
-    "original_file": "機械の解析音.wav"
+    "original_file": "機械の解析音.wav",
+    "wav_path": "/se/wav/kikai_kaiseki.wav"
   },
   {
     "file": "kettei.wav",
@@ -12552,7 +12956,8 @@
     "zero_crossing_rate": "0.024",
     "attack_ms": "31",
     "stereo_width": "0.615",
-    "original_file": "決定音.wav"
+    "original_file": "決定音.wav",
+    "wav_path": "/se/wav/kettei.wav"
   },
   {
     "file": "kettei_2.wav",
@@ -12583,7 +12988,8 @@
     "zero_crossing_rate": "0.139",
     "attack_ms": "31",
     "stereo_width": "0.615",
-    "original_file": "決定音__v2.wav"
+    "original_file": "決定音__v2.wav",
+    "wav_path": "/se/wav/kettei_2.wav"
   },
   {
     "file": "hikei_radar_shougai.wav",
@@ -12614,7 +13020,8 @@
     "zero_crossing_rate": "0.004",
     "attack_ms": "4151",
     "stereo_width": "0.242",
-    "original_file": "波形が綺麗。低いレーダー音障害系.wav"
+    "original_file": "波形が綺麗。低いレーダー音障害系.wav",
+    "wav_path": "/se/wav/hikei_radar_shougai.wav"
   },
   {
     "file": "hiuchishikei.wav",
@@ -12645,7 +13052,8 @@
     "zero_crossing_rate": "0.722",
     "attack_ms": "6",
     "stereo_width": "0.397",
-    "original_file": "火打石系.wav"
+    "original_file": "火打石系.wav",
+    "wav_path": "/se/wav/hiuchishikei.wav"
   },
   {
     "file": "hiuchishikei_2.wav",
@@ -12676,7 +13084,8 @@
     "zero_crossing_rate": "0.720",
     "attack_ms": "5",
     "stereo_width": "0.397",
-    "original_file": "火打石系__v2.wav"
+    "original_file": "火打石系__v2.wav",
+    "wav_path": "/se/wav/hiuchishikei_2.wav"
   },
   {
     "file": "kaen_houshaki.wav",
@@ -12707,7 +13116,8 @@
     "zero_crossing_rate": "0.055",
     "attack_ms": "5",
     "stereo_width": "0.000",
-    "original_file": "火炎放射器.wav"
+    "original_file": "火炎放射器.wav",
+    "wav_path": "/se/wav/kaen_houshaki.wav"
   },
   {
     "file": "muon.wav",
@@ -12738,7 +13148,8 @@
     "zero_crossing_rate": "0.000",
     "attack_ms": "0",
     "stereo_width": "0.000",
-    "original_file": "無音.wav"
+    "original_file": "無音.wav",
+    "wav_path": "/se/wav/muon.wav"
   },
   {
     "file": "tamago_pon.wav",
@@ -12769,7 +13180,8 @@
     "zero_crossing_rate": "0.053",
     "attack_ms": "7",
     "stereo_width": "0.423",
-    "original_file": "玉子がポン.wav"
+    "original_file": "玉子がポン.wav",
+    "wav_path": "/se/wav/tamago_pon.wav"
   },
   {
     "file": "seiri_kyoufu.wav",
@@ -12800,7 +13212,8 @@
     "zero_crossing_rate": "0.078",
     "attack_ms": "3409",
     "stereo_width": "0.221",
-    "original_file": "生理的な恐怖.wav"
+    "original_file": "生理的な恐怖.wav",
+    "wav_path": "/se/wav/seiri_kyoufu.wav"
   },
   {
     "file": "ikuukan.wav",
@@ -12831,7 +13244,8 @@
     "zero_crossing_rate": "0.005",
     "attack_ms": "4154",
     "stereo_width": "0.239",
-    "original_file": "異空間.wav"
+    "original_file": "異空間.wav",
+    "wav_path": "/se/wav/ikuukan.wav"
   },
   {
     "file": "hassha.wav",
@@ -12862,7 +13276,8 @@
     "zero_crossing_rate": "0.025",
     "attack_ms": "267",
     "stereo_width": "0.760",
-    "original_file": "発射？.wav"
+    "original_file": "発射？.wav",
+    "wav_path": "/se/wav/hassha.wav"
   },
   {
     "file": "piroriro_hikui.wav",
@@ -12893,7 +13308,8 @@
     "zero_crossing_rate": "0.099",
     "attack_ms": "26",
     "stereo_width": "0.912",
-    "original_file": "相違ピロリロ低いよ.wav"
+    "original_file": "相違ピロリロ低いよ.wav",
+    "wav_path": "/se/wav/piroriro_hikui.wav"
   },
   {
     "file": "piroriro_takai.wav",
@@ -12924,7 +13340,8 @@
     "zero_crossing_rate": "0.333",
     "attack_ms": "239",
     "stereo_width": "0.927",
-    "original_file": "相違ピロリロ高いよ.wav"
+    "original_file": "相違ピロリロ高いよ.wav",
+    "wav_path": "/se/wav/piroriro_takai.wav"
   },
   {
     "file": "hakai.wav",
@@ -12955,7 +13372,8 @@
     "zero_crossing_rate": "0.211",
     "attack_ms": "14",
     "stereo_width": "1.498",
-    "original_file": "破壊音.wav"
+    "original_file": "破壊音.wav",
+    "wav_path": "/se/wav/hakai.wav"
   },
   {
     "file": "noise_doshasaigai.wav",
@@ -12986,7 +13404,8 @@
     "zero_crossing_rate": "0.005",
     "attack_ms": "281",
     "stereo_width": "0.000",
-    "original_file": "耳障りなノイズ土砂災害.wav"
+    "original_file": "耳障りなノイズ土砂災害.wav",
+    "wav_path": "/se/wav/noise_doshasaigai.wav"
   },
   {
     "file": "noise_jishin.wav",
@@ -13017,7 +13436,8 @@
     "zero_crossing_rate": "0.006",
     "attack_ms": "5450",
     "stereo_width": "0.000",
-    "original_file": "耳障りなノイズ地震.wav"
+    "original_file": "耳障りなノイズ地震.wav",
+    "wav_path": "/se/wav/noise_jishin.wav"
   },
   {
     "file": "noise_taikion.wav",
@@ -13048,7 +13468,8 @@
     "zero_crossing_rate": "0.010",
     "attack_ms": "5444",
     "stereo_width": "0.000",
-    "original_file": "耳障りなノイズ大気音.wav"
+    "original_file": "耳障りなノイズ大気音.wav",
+    "wav_path": "/se/wav/noise_taikion.wav"
   },
   {
     "file": "noise1.wav",
@@ -13079,7 +13500,8 @@
     "zero_crossing_rate": "0.734",
     "attack_ms": "0",
     "stereo_width": "0.995",
-    "original_file": "耳障りなノイズ１.wav"
+    "original_file": "耳障りなノイズ１.wav",
+    "wav_path": "/se/wav/noise1.wav"
   },
   {
     "file": "noise2.wav",
@@ -13110,7 +13532,8 @@
     "zero_crossing_rate": "0.735",
     "attack_ms": "0",
     "stereo_width": "0.995",
-    "original_file": "耳障りなノイズ２.wav"
+    "original_file": "耳障りなノイズ２.wav",
+    "wav_path": "/se/wav/noise2.wav"
   },
   {
     "file": "noise3.wav",
@@ -13141,7 +13564,8 @@
     "zero_crossing_rate": "0.754",
     "attack_ms": "5",
     "stereo_width": "1.044",
-    "original_file": "耳障りなノイズ３.wav"
+    "original_file": "耳障りなノイズ３.wav",
+    "wav_path": "/se/wav/noise3.wav"
   },
   {
     "file": "noise4.wav",
@@ -13172,7 +13596,8 @@
     "zero_crossing_rate": "0.845",
     "attack_ms": "0",
     "stereo_width": "0.000",
-    "original_file": "耳障りなノイズ４.wav"
+    "original_file": "耳障りなノイズ４.wav",
+    "wav_path": "/se/wav/noise4.wav"
   },
   {
     "file": "soubi.wav",
@@ -13203,7 +13628,8 @@
     "zero_crossing_rate": "0.571",
     "attack_ms": "28",
     "stereo_width": "0.155",
-    "original_file": "装備音.wav"
+    "original_file": "装備音.wav",
+    "wav_path": "/se/wav/soubi.wav"
   },
   {
     "file": "karui_juusei.wav",
@@ -13234,7 +13660,8 @@
     "zero_crossing_rate": "0.193",
     "attack_ms": "1",
     "stereo_width": "0.516",
-    "original_file": "軽い銃声.wav"
+    "original_file": "軽い銃声.wav",
+    "wav_path": "/se/wav/karui_juusei.wav"
   },
   {
     "file": "sokuhou.wav",
@@ -13265,7 +13692,8 @@
     "zero_crossing_rate": "0.088",
     "attack_ms": "1570",
     "stereo_width": "0.000",
-    "original_file": "速報.wav"
+    "original_file": "速報.wav",
+    "wav_path": "/se/wav/sokuhou.wav"
   },
   {
     "file": "rensha_gun.wav",
@@ -13296,7 +13724,8 @@
     "zero_crossing_rate": "0.374",
     "attack_ms": "29",
     "stereo_width": "0.000",
-    "original_file": "連射ガン.wav"
+    "original_file": "連射ガン.wav",
+    "wav_path": "/se/wav/rensha_gun.wav"
   },
   {
     "file": "omoi_bass.wav",
@@ -13327,7 +13756,8 @@
     "zero_crossing_rate": "0.007",
     "attack_ms": "289",
     "stereo_width": "0.223",
-    "original_file": "重いベース音.wav"
+    "original_file": "重いベース音.wav",
+    "wav_path": "/se/wav/omoi_bass.wav"
   },
   {
     "file": "kinzoku_kezuru.wav",
@@ -13358,7 +13788,8 @@
     "zero_crossing_rate": "0.786",
     "attack_ms": "681",
     "stereo_width": "0.023",
-    "original_file": "金属を削る音.wav"
+    "original_file": "金属を削る音.wav",
+    "wav_path": "/se/wav/kinzoku_kezuru.wav"
   },
   {
     "file": "suzu.wav",
@@ -13389,7 +13820,8 @@
     "zero_crossing_rate": "0.826",
     "attack_ms": "1",
     "stereo_width": "0.192",
-    "original_file": "鈴の音.wav"
+    "original_file": "鈴の音.wav",
+    "wav_path": "/se/wav/suzu.wav"
   },
   {
     "file": "kaminari_ja.wav",
@@ -13420,7 +13852,8 @@
     "zero_crossing_rate": "0.026",
     "attack_ms": "256",
     "stereo_width": "0.929",
-    "original_file": "雷.wav"
+    "original_file": "雷.wav",
+    "wav_path": "/se/wav/kaminari_ja.wav"
   },
   {
     "file": "fax_musen_noise.wav",
@@ -13451,6 +13884,7 @@
     "zero_crossing_rate": "0.192",
     "attack_ms": "278",
     "stereo_width": "0.013",
-    "original_file": "ｆａｘや無線交信などの電磁ノイズ音.wav"
+    "original_file": "ｆａｘや無線交信などの電磁ノイズ音.wav",
+    "wav_path": "/se/wav/fax_musen_noise.wav"
   }
 ]

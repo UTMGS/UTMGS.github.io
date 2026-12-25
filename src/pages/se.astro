@@ -129,12 +129,12 @@
 				<p class="se__guide-lead">全{sounds.length}音（うち8bitレトロ音{count8bit}音）をカテゴリ別に収録しています。ゲーム制作のUI・演出、動画編集のアクセント、配信の効果音として、そのまま使えます。</p>
 				<ul class="se__guide-list">
 					{categoryIntro.map((c) => (
-						<li><a href={`/se/?cat=${encodeURIComponent(c.name)}`}>{c.name}<span class="se__count">{catCounts[c.name]}</span></a><span>{c.text}</span></li>
+						<li><a href={`/se/?cat=${encodeURIComponent(c.name)}`} data-guide-cat={c.name}>{c.name}<span class="se__count">{catCounts[c.name]}</span></a><span>{c.text}</span></li>
 					))}
 				</ul>
 			</section>
 
-			<div class="se__controls">
+			<div class="se__controls" id="se-controls">
  				<div class="se__controls-top">
  					<label class="se__search">
  						<span class="se__search-label">検索</span>
@@ -595,6 +595,7 @@
  	}
  
 	.se__card[hidden] { display: none; }
+	.se__controls { scroll-margin-top: 1rem; }
 	.se__guide { margin: 0 0 1.5rem; padding: 1.25rem; border: 1px solid var(--border-color); background: var(--surface-color); }
 	.se__guide h2, .se__faq h2 { margin: 0 0 0.75rem; font-size: 1rem; font-weight: 600; }
 	.se__guide-lead { margin: 0 0 0.9rem; color: var(--muted-color); font-size: 0.92rem; line-height: 1.8; }
@@ -748,6 +749,19 @@
 		clearBtn.addEventListener('click', function () {
 			activeCat = 'すべて'; activeBit = 'all'; activeTag = ''; searchEl.value = '';
 			render();
+		});
+
+		/* ---- カテゴリと用途のリンク：リロードせず絞り込み＋検索エリアへスクロール ---- */
+		var controlsEl = document.getElementById('se-controls');
+		Array.prototype.forEach.call(document.querySelectorAll('[data-guide-cat]'), function (link) {
+			link.addEventListener('click', function (e) {
+				if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+				e.preventDefault();
+				activeCat = link.dataset.guideCat;
+				render();
+				var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+				controlsEl.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+			});
 		});
 
 		readQuery();

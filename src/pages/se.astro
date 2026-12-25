@@ -52,9 +52,9 @@
  					</label>
  					<p class="se__status" id="se-status" role="status">読み込み中…</p>
  				</div>
- 				<div class="se__cats" id="se-cats" role="group" aria-label="カテゴリ"></div>
+ 				<div class="se__filter-row"><span class="se__filter-label">カテゴリ</span><div class="se__cats" id="se-cats" role="group" aria-label="カテゴリ"></div></div>
 				<div class="se__tags-row">
-					<span class="se__bits-label">タグ</span>
+					<span class="se__filter-label">タグ</span>
 					<div class="se__tags" id="se-tags" role="group" aria-label="タグ"></div>
 					<button type="button" class="se__clear" id="se-clear" hidden>絞り込みをクリア</button>
 				</div>
@@ -63,7 +63,7 @@
 					<div class="se__tags" id="se-alltags" role="group" aria-label="すべてのタグ"></div>
 				</details>
  				<div class="se__bits-row">
- 					<span class="se__bits-label" id="se-bits-label">ビット深度</span>
+ 					<span class="se__filter-label" id="se-bits-label">音質</span>
  					<div class="se__bits" id="se-bits" role="group" aria-labelledby="se-bits-label">
  						<button type="button" class="se__bit" data-bit="all" aria-pressed="true">すべて</button>
  						<button type="button" class="se__bit" data-bit="8" aria-pressed="false">8bit</button>
@@ -282,7 +282,16 @@
 	.se__cardtag{padding:.1rem .5rem;font:inherit;font-size:.72rem;color:var(--muted-color);background:transparent;border:1px solid var(--border-color);border-radius:999px;cursor:pointer}
 	.se__cardtag:hover{border-color:var(--hover-color);color:var(--hover-color)}
 	.se__catchip{flex:0 0 auto;padding:.08rem .5rem;font-size:.72rem;font-weight:600;line-height:1.5;color:var(--muted-color);background:var(--page-background);border:1px solid var(--border-color);border-radius:999px}
-	/* ---- カードグリッド ---- */
+	
+	.se__filter-row{display:flex;align-items:flex-start;gap:.6rem;margin-top:.7rem}
+	.se__filter-label{flex:0 0 4.2em;padding-top:.32rem;font-size:.8rem;font-weight:700;letter-spacing:.08em;color:var(--text-color)}
+	.se__filter-row .se__cats{margin-top:0;flex:1}
+	.se__cat{border-radius:.55rem;background:var(--surface-color);font-weight:600}
+	.se__tag{border-style:dashed;background:transparent}
+	.se__catchip{border-radius:.45rem;background:var(--hover-color);border-color:var(--hover-color);color:var(--page-background)}
+	.se__cardtag{border-style:dashed}
+	@media (max-width:640px){.se__filter-label{flex-basis:3.6em}}
+/* ---- カードグリッド ---- */
  	.se__list {
  		display: grid;
  		grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -615,7 +624,7 @@
 		function buildTags(){
 			var counts={}; sounds.forEach(function(s){tagsOf(s).forEach(function(t){counts[t]=(counts[t]||0)+1;});});
 			var all=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]||a.localeCompare(b,'ja');});
-			function chip(t){return '<button type="button" class="se__tag" data-tag="'+esc(t)+'" aria-pressed="'+String(t===activeTag)+'">'+esc(t)+'<span class="se__count">'+counts[t]+'</span></button>';}
+			function chip(t){return '<button type="button" class="se__tag" data-tag="'+esc(t)+'" aria-pressed="'+String(t===activeTag)+'">#'+esc(t)+'<span class="se__count">'+counts[t]+'</span></button>';}
 			tagsEl.innerHTML=all.slice(0,12).map(chip).join('');
 			allTagsEl.innerHTML=all.map(chip).join('');
 		}

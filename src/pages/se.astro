@@ -162,12 +162,9 @@
  		color: var(--hover-color);
  	}
 
- 	/* ---- 絞り込みバー（sticky） ---- */
+ 	/* ---- 絞り込みバー（通常フロー、スクロールで流れる） ---- */
  	.se__controls {
- 		position: sticky;
- 		top: 0;
- 		z-index: 2;
- 		padding: 0.9rem 1rem;
+ 		padding: 0.7rem 0.9rem;
  		border: 1px solid var(--border-color);
  		background: var(--surface-color);
  	}
@@ -215,11 +212,11 @@
  		display: flex;
  		flex-wrap: wrap;
  		gap: 0.4rem;
- 		margin-top: 0.8rem;
+ 		margin-top: 0.55rem;
  	}
  	/* チップ／ボタンはテーマ切替ボタンと同じピル型 */
  	.se__cat {
- 		padding: 0.35rem 0.75rem;
+ 		padding: 0.25rem 0.65rem;
  		font: inherit;
  		font-size: 0.85rem;
  		color: var(--text-color);
@@ -246,7 +243,7 @@
  		display: flex;
  		align-items: center;
  		gap: 0.6rem;
- 		margin-top: 0.8rem;
+ 		margin-top: 0.55rem;
  	}
  	.se__bits-label {
  		font-size: 0.85rem;
@@ -286,13 +283,13 @@
  		outline-offset: 2px;
  	}
 
- 	.se__tags-row{display:flex;align-items:flex-start;gap:.6rem;margin-top:.8rem}
-	.se__tags{display:flex;flex-wrap:wrap;gap:.35rem;flex:1}
-	.se__tag{padding:.22rem .6rem;font:inherit;font-size:.8rem;color:var(--muted-color);background:var(--page-background);border:1px solid var(--border-color);border-radius:999px;cursor:pointer}
+ 	.se__tags-row{display:flex;align-items:flex-start;gap:.5rem;margin-top:.55rem}
+	.se__tags{display:flex;flex-wrap:wrap;gap:.28rem;flex:1}
+	.se__tag{padding:.14rem .5rem;font:inherit;font-size:.76rem;color:var(--muted-color);background:var(--page-background);border:1px solid var(--border-color);border-radius:999px;cursor:pointer}
 	.se__tag:hover{border-color:var(--hover-color);color:var(--text-color)}
 	.se__tag[aria-pressed='true']{background:var(--hover-color);border-color:var(--hover-color);color:var(--page-background);font-weight:600}
 	.se__clear{flex:0 0 auto;padding:.25rem .7rem;font:inherit;font-size:.8rem;color:var(--text-color);background:transparent;border:1px solid var(--border-color);border-radius:999px;cursor:pointer}
-	.se__alltags{margin-top:.6rem;font-size:.85rem;color:var(--muted-color)}
+	.se__alltags{margin-top:.45rem;font-size:.8rem;color:var(--muted-color)}
 	.se__alltags summary{cursor:pointer}
 	.se__alltags .se__tags{margin-top:.5rem}
 	.se__cardtags{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.5rem}
@@ -450,9 +447,9 @@
  			grid-template-columns: 1fr;
  		}
  		.se__controls {
- 			padding: 0.8rem;
+ 			padding: 0.65rem;
  		}
- 		/* stickyバーが縦に伸びすぎないよう、カテゴリは1行横スクロール */
+ 		/* モバイルではカテゴリは1行横スクロール */
  		.se__cats {
  			flex-wrap: nowrap;
  			overflow-x: auto;
@@ -641,7 +638,7 @@
 			var counts={}; sounds.forEach(function(s){tagsOf(s).forEach(function(t){counts[t]=(counts[t]||0)+1;});});
 			var all=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]||a.localeCompare(b,'ja');});
 			function chip(t){return '<button type="button" class="se__tag" data-tag="'+esc(t)+'" aria-pressed="'+String(t===activeTag)+'">'+esc(t)+'<span class="se__count">'+counts[t]+'</span></button>';}
-			tagsEl.innerHTML=all.slice(0,18).map(chip).join('');
+			tagsEl.innerHTML=all.slice(0,12).map(chip).join('');
 			allTagsEl.innerHTML=all.map(chip).join('');
 		}
 		function setTag(t){activeTag=(activeTag===t?'':t);buildTags();render();}

@@ -19,7 +19,7 @@
       "name": "bright_noise_instrument_7s",
       "category": "楽器",
       "description": "クラッシュシンバル風の長いノイズ音。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ10",
       "tags": [
         "楽器",
         "ノイズ",
@@ -59,7 +59,7 @@
       "name": "footsteps_30s",
       "category": "足音",
       "description": "トントンと続く足音、ロング版。歩行シーンや環境音ループ。",
-      "onomatopoeia": "トントン",
+      "onomatopoeia": "トントン6",
       "tags": [
         "足音",
         "ループ",
@@ -99,7 +99,7 @@
       "name": "footsteps_30s_2",
       "category": "足音",
       "description": "トントンと続く足音、ロング版。歩行シーンや環境音ループ。",
-      "onomatopoeia": "トントン",
+      "onomatopoeia": "トントン7",
       "tags": [
         "足音",
         "ロング"
@@ -136,7 +136,7 @@
       "name": "ui_decide_low",
       "category": "決定音",
       "description": "低くこもった音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ10",
       "tags": [
         "UI",
         "決定"
@@ -178,7 +178,7 @@
       "name": "a_voice_tone",
       "category": "その他",
       "description": "声。汎用効果音。",
-      "onomatopoeia": "ポーン",
+      "onomatopoeia": "ポーン9",
       "tags": [
         "アクセント",
         "声",
@@ -216,7 +216,7 @@
       "name": "a_voice_noise",
       "category": "その他",
       "description": "声。汎用効果音。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ12",
       "tags": [
         "アクセント",
         "声",
@@ -254,7 +254,7 @@
       "name": "ame",
       "category": "自然音",
       "description": "雨音。雨の環境音。",
-      "onomatopoeia": "ザーザー",
+      "onomatopoeia": "ザーザー2",
       "tags": [
         "自然",
         "雨",
@@ -297,7 +297,7 @@
       "name": "ame_2",
       "category": "自然音",
       "description": "雨音。雨の環境音。",
-      "onomatopoeia": "ザーザー",
+      "onomatopoeia": "ザーザー3",
       "tags": [
         "自然",
         "雨",
@@ -421,7 +421,7 @@
       "name": "footsteps_2",
       "category": "足音",
       "description": "足音。歩行シーン。",
-      "onomatopoeia": "トントン",
+      "onomatopoeia": "トントン4",
       "tags": [
         "足音",
         "レトロ",
@@ -460,7 +460,7 @@
       "name": "footsteps_3",
       "category": "足音",
       "description": "足音。歩行シーン。",
-      "onomatopoeia": "トントン",
+      "onomatopoeia": "トントン5",
       "tags": [
         "足音",
         "レトロ"
@@ -498,7 +498,7 @@
       "name": "footsteps_4",
       "category": "足音",
       "description": "足音。歩行シーン。",
-      "onomatopoeia": "トントン",
+      "onomatopoeia": "トントン8",
       "tags": [
         "足音",
         "レトロ"
@@ -537,7 +537,7 @@
       "name": "footsteps_5",
       "category": "足音",
       "description": "足音。歩行シーン。",
-      "onomatopoeia": "トントン",
+      "onomatopoeia": "トントン9",
       "tags": [
         "足音",
         "レトロ"
@@ -574,7 +574,7 @@
       "name": "footsteps_6",
       "category": "足音",
       "description": "足音。歩行シーン。",
-      "onomatopoeia": "トントン",
+      "onomatopoeia": "トントン10",
       "tags": [
         "足音",
         "レトロ"
@@ -611,7 +611,7 @@
       "name": "footsteps_10s",
       "category": "足音",
       "description": "トントンと続く足音、ロング版。歩行シーンや環境音ループ。",
-      "onomatopoeia": "トントン",
+      "onomatopoeia": "トントン2",
       "tags": [
         "足音",
         "ループ",
@@ -651,7 +651,7 @@
       "name": "footsteps_10s_2",
       "category": "足音",
       "description": "トントンと続く足音、ロング版。歩行シーンや環境音ループ。",
-      "onomatopoeia": "トントン",
+      "onomatopoeia": "トントン3",
       "tags": [
         "足音",
         "ロング"
@@ -688,7 +688,7 @@
       "name": "footsteps_7",
       "category": "足音",
       "description": "足音。歩行シーン。",
-      "onomatopoeia": "トントン",
+      "onomatopoeia": "トントン11",
       "tags": [
         "足音",
         "レトロ"
@@ -726,7 +726,7 @@
       "name": "footsteps_8",
       "category": "足音",
       "description": "足音。歩行シーン。",
-      "onomatopoeia": "トントン",
+      "onomatopoeia": "トントン12",
       "tags": [
         "足音",
         "レトロ",
@@ -765,7 +765,7 @@
       "name": "footsteps_9",
       "category": "足音",
       "description": "足音。歩行シーン。",
-      "onomatopoeia": "トントン",
+      "onomatopoeia": "トントン13",
       "tags": [
         "足音",
         "レトロ"
@@ -839,7 +839,7 @@
       "name": "tone_low_023",
       "category": "その他",
       "description": "低くこもった音程のある音。重めのアクセントや汎用効果音。",
-      "onomatopoeia": "ポーン",
+      "onomatopoeia": "ポーン12",
       "tags": [
         "アクセント",
         "ショート"
@@ -878,7 +878,7 @@
       "name": "tone_024",
       "category": "その他",
       "description": "音程のある短い音。汎用効果音やアクセント。",
-      "onomatopoeia": "ポーン",
+      "onomatopoeia": "ポーン11",
       "tags": [
         "アクセント",
         "ショート"
@@ -916,7 +916,7 @@
       "name": "tone_b_short",
       "category": "楽器",
       "description": "電子パーカッション風の短い音。",
-      "onomatopoeia": "ポーン",
+      "onomatopoeia": "ポーン6",
       "tags": [
         "楽器",
         "電子音",
@@ -1036,7 +1036,7 @@
       "name": "bashi",
       "category": "その他",
       "description": "明るい。単発アクセント。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン17",
       "tags": [
         "アクセント",
         "レトロ",
@@ -1076,7 +1076,7 @@
       "name": "bashi_2",
       "category": "その他",
       "description": "明るい。単発アクセント。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン18",
       "tags": [
         "アクセント",
         "レトロ",
@@ -1159,7 +1159,7 @@
       "name": "basi_2",
       "category": "攻撃音・破壊音",
       "description": "明るい。打撃・攻撃演出。",
-      "onomatopoeia": "ポカッ",
+      "onomatopoeia": "ポカッ2",
       "tags": [
         "攻撃",
         "打撃",
@@ -1204,7 +1204,7 @@
       "name": "basi_3",
       "category": "その他",
       "description": "打撃・攻撃演出。",
-      "onomatopoeia": "ポカッ",
+      "onomatopoeia": "ポカッ4",
       "tags": [
         "アクセント",
         "打撃",
@@ -1244,7 +1244,7 @@
       "name": "ambient_noise_loop_29s",
       "category": "環境音",
       "description": "ノイズ音。環境音ループ。",
-      "onomatopoeia": "ゴーッ",
+      "onomatopoeia": "ゴーッ4",
       "tags": [
         "環境音",
         "ループ",
@@ -1561,7 +1561,7 @@
       "name": "bokaan_2",
       "category": "機械音・発射音",
       "description": "中程度の爆発音、低め。発射・機械演出。",
-      "onomatopoeia": "ドカーン",
+      "onomatopoeia": "ドカーン2",
       "tags": [
         "機械",
         "爆発",
@@ -1643,7 +1643,7 @@
       "name": "bokan_2",
       "category": "機械音・発射音",
       "description": "大砲のような音。打撃・攻撃演出。",
-      "onomatopoeia": "ドカン",
+      "onomatopoeia": "ドカン2",
       "tags": [
         "機械",
         "打撃",
@@ -1684,7 +1684,7 @@
       "name": "bokan_3",
       "category": "機械音・発射音",
       "description": "大砲のような音。打撃・攻撃演出。",
-      "onomatopoeia": "ドカン",
+      "onomatopoeia": "ドカン3",
       "tags": [
         "機械",
         "打撃",
@@ -1729,7 +1729,7 @@
       "name": "bokan_4",
       "category": "攻撃音・破壊音",
       "description": "打撃・攻撃演出。",
-      "onomatopoeia": "ドカン",
+      "onomatopoeia": "ドカン4",
       "tags": [
         "攻撃",
         "打撃",
@@ -1771,7 +1771,7 @@
       "name": "bokan_5",
       "category": "攻撃音・破壊音",
       "description": "打撃・攻撃演出。",
-      "onomatopoeia": "ドカン",
+      "onomatopoeia": "ドカン5",
       "tags": [
         "攻撃",
         "打撃",
@@ -1815,7 +1815,7 @@
       "name": "bone",
       "category": "その他",
       "description": "骨のような打撃。単発アクセント。",
-      "onomatopoeia": "ドカッ",
+      "onomatopoeia": "ドカッ4",
       "tags": [
         "アクセント",
         "電子音",
@@ -1932,7 +1932,7 @@
       "name": "bouhatei",
       "category": "その他",
       "description": "防波堤に当たる波の音。環境音ループ。",
-      "onomatopoeia": "ザブーン",
+      "onomatopoeia": "ザブーン2",
       "tags": [
         "アクセント",
         "波",
@@ -2051,7 +2051,7 @@
       "name": "bubu_2",
       "category": "その他",
       "description": "汎用効果音。",
-      "onomatopoeia": "ブブ",
+      "onomatopoeia": "ブブ2",
       "tags": [
         "アクセント",
         "電子音",
@@ -2170,7 +2170,7 @@
       "name": "bui_reverb",
       "category": "決定音",
       "description": "ブイッ（リバーブ付き）。決定・選択のUI音。",
-      "onomatopoeia": "ブイッ",
+      "onomatopoeia": "ブイッ2",
       "tags": [
         "UI",
         "決定",
@@ -2248,7 +2248,7 @@
       "name": "bupyo_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "ブピョ",
+      "onomatopoeia": "ブピョ2",
       "tags": [
         "UI",
         "決定",
@@ -2333,7 +2333,7 @@
       "name": "buuu_2",
       "category": "決定音",
       "description": "低め。不正解・失敗演出。",
-      "onomatopoeia": "ブー",
+      "onomatopoeia": "ブー2",
       "tags": [
         "UI",
         "決定",
@@ -2376,7 +2376,7 @@
       "name": "buuu_3",
       "category": "決定音",
       "description": "低め。不正解・失敗演出。",
-      "onomatopoeia": "ブー",
+      "onomatopoeia": "ブー3",
       "tags": [
         "UI",
         "決定",
@@ -2459,7 +2459,7 @@
       "name": "buzz_tone_high",
       "category": "楽器",
       "description": "シンセリード風の高めの音。",
-      "onomatopoeia": "ポーン",
+      "onomatopoeia": "ポーン3",
       "tags": [
         "楽器",
         "電子音",
@@ -2501,7 +2501,7 @@
       "name": "bike",
       "category": "その他",
       "description": "バイクのような持続。環境音ループ。",
-      "onomatopoeia": "ブーン",
+      "onomatopoeia": "ブーン6",
       "tags": [
         "アクセント",
         "乗り物",
@@ -2542,7 +2542,7 @@
       "name": "bright_tone_ch",
       "category": "楽器",
       "description": "トライアングル風の高めの音。",
-      "onomatopoeia": "ポーン",
+      "onomatopoeia": "ポーン2",
       "tags": [
         "楽器",
         "電子音",
@@ -2626,7 +2626,7 @@
       "name": "cha_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "チャッ",
+      "onomatopoeia": "チャッ2",
       "tags": [
         "UI",
         "決定",
@@ -2708,7 +2708,7 @@
       "name": "chime_bell_long",
       "category": "楽器",
       "description": "チャイムベルが繰り返し鳴る音。通知・ベル演出。",
-      "onomatopoeia": "キンコン",
+      "onomatopoeia": "キンコン2",
       "tags": [
         "楽器",
         "ベル",
@@ -2793,7 +2793,7 @@
       "name": "chu",
       "category": "鳴き声・人の声",
       "description": "鳴き声・声演出。",
-      "onomatopoeia": "チュッ",
+      "onomatopoeia": "チュッ2",
       "tags": [
         "声",
         "レトロ",
@@ -2873,7 +2873,7 @@
       "name": "chu_2",
       "category": "鳴き声・人の声",
       "description": "低め。鳴き声・声演出。",
-      "onomatopoeia": "チュッ",
+      "onomatopoeia": "チュッ3",
       "tags": [
         "声",
         "レトロ",
@@ -2947,7 +2947,7 @@
       "name": "chumimin",
       "category": "機械音・発射音",
       "description": "注射器で吸い上げるような音。機械演出。",
-      "onomatopoeia": "シュッ",
+      "onomatopoeia": "シュッ3",
       "tags": [
         "機械",
         "レトロ"
@@ -2986,7 +2986,7 @@
       "name": "clack",
       "category": "その他",
       "description": "打撃。単発アクセント。",
-      "onomatopoeia": "カチッ",
+      "onomatopoeia": "カチッ2",
       "tags": [
         "アクセント",
         "レトロ",
@@ -3025,7 +3025,7 @@
       "name": "hand_clap",
       "category": "楽器",
       "description": "ハンドクラップ（手拍子）の音。",
-      "onomatopoeia": "パン",
+      "onomatopoeia": "パン3",
       "tags": [
         "楽器",
         "ドラム",
@@ -3065,7 +3065,7 @@
       "name": "dadada",
       "category": "その他",
       "description": "汎用効果音。",
-      "onomatopoeia": "ダダダ",
+      "onomatopoeia": "ダダダ2",
       "tags": [
         "アクセント",
         "レトロ",
@@ -3185,7 +3185,7 @@
       "name": "ui_decide_low_short",
       "category": "決定音",
       "description": "低くこもった音。決定・選択のUI音。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン5",
       "tags": [
         "UI",
         "決定",
@@ -3268,7 +3268,7 @@
       "name": "denki_2",
       "category": "攻撃音・破壊音",
       "description": "電気、明るい。攻撃・破壊演出。",
-      "onomatopoeia": "ザザッ",
+      "onomatopoeia": "ザザッ2",
       "tags": [
         "攻撃",
         "破壊",
@@ -3354,7 +3354,7 @@
       "name": "densha_2",
       "category": "機械音・発射音",
       "description": "電車。発射・機械演出。",
-      "onomatopoeia": "ガタンゴトン",
+      "onomatopoeia": "ガタンゴトン2",
       "tags": [
         "機械",
         "乗り物",
@@ -3482,7 +3482,7 @@
       "name": "ui_decide_low_repeat_short",
       "category": "決定音",
       "description": "ノイズ音。決定・選択のUI音。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン4",
       "tags": [
         "UI",
         "決定",
@@ -3523,7 +3523,7 @@
       "name": "doeu",
       "category": "決定音",
       "description": "決定音。決定・選択のUI音。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン2",
       "tags": [
         "UI",
         "決定",
@@ -3565,7 +3565,7 @@
       "name": "dogu",
       "category": "その他",
       "description": "道具のような音。汎用効果音。",
-      "onomatopoeia": "ポッ",
+      "onomatopoeia": "ポッ4",
       "tags": [
         "アクセント",
         "レトロ",
@@ -3603,7 +3603,7 @@
       "name": "doku",
       "category": "その他",
       "description": "毒、低め。汎用効果音。",
-      "onomatopoeia": "ポッ",
+      "onomatopoeia": "ポッ5",
       "tags": [
         "アクセント",
         "レトロ",
@@ -3641,7 +3641,7 @@
       "name": "engine",
       "category": "その他",
       "description": "低め。環境音ループ。",
-      "onomatopoeia": "ブーン",
+      "onomatopoeia": "ブーン7",
       "tags": [
         "アクセント",
         "乗り物",
@@ -3722,7 +3722,7 @@
       "name": "fan_1",
       "category": "その他",
       "description": "ファンのような音。汎用効果音。",
-      "onomatopoeia": "ブーン",
+      "onomatopoeia": "ブーン8",
       "tags": [
         "アクセント",
         "ショート"
@@ -3799,7 +3799,7 @@
       "name": "fau_2",
       "category": "その他",
       "description": "低め。環境音ループ。",
-      "onomatopoeia": "ファウ",
+      "onomatopoeia": "ファウ2",
       "tags": [
         "アクセント",
         "ループ",
@@ -3879,7 +3879,7 @@
       "name": "faufau_2",
       "category": "決定音",
       "description": "低め。決定・選択のUI音。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン3",
       "tags": [
         "UI",
         "決定",
@@ -4272,7 +4272,7 @@
       "name": "gon",
       "category": "その他",
       "description": "低め。単発アクセント。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン19",
       "tags": [
         "アクセント",
         "レトロ",
@@ -4310,7 +4310,7 @@
       "name": "ambient_roar_loop_29s",
       "category": "環境音",
       "description": "環境音ループ。",
-      "onomatopoeia": "ゴーッ",
+      "onomatopoeia": "ゴーッ6",
       "tags": [
         "環境音",
         "ループ",
@@ -4349,7 +4349,7 @@
       "name": "ambient_roar_loop_29s_2",
       "category": "環境音",
       "description": "環境音ループ。",
-      "onomatopoeia": "ゴーッ",
+      "onomatopoeia": "ゴーッ7",
       "tags": [
         "環境音",
         "ループ",
@@ -4468,7 +4468,7 @@
       "name": "gun_2",
       "category": "機械音・発射音",
       "description": "銃の発射音。発射・機械演出。",
-      "onomatopoeia": "バン",
+      "onomatopoeia": "バン2",
       "tags": [
         "機械",
         "銃",
@@ -4511,7 +4511,7 @@
       "name": "gun_3",
       "category": "機械音・発射音",
       "description": "銃の発射音。発射・機械演出。",
-      "onomatopoeia": "バン",
+      "onomatopoeia": "バン3",
       "tags": [
         "機械",
         "銃",
@@ -4554,7 +4554,7 @@
       "name": "gun_stereo",
       "category": "機械音・発射音",
       "description": "銃の発射音。発射・機械演出。",
-      "onomatopoeia": "バン",
+      "onomatopoeia": "バン4",
       "tags": [
         "機械",
         "銃",
@@ -4597,7 +4597,7 @@
       "name": "gun_stereo_2",
       "category": "機械音・発射音",
       "description": "銃の発射音。発射・機械演出。",
-      "onomatopoeia": "バン",
+      "onomatopoeia": "バン5",
       "tags": [
         "機械",
         "銃",
@@ -4638,7 +4638,7 @@
       "name": "gun_stereo_3",
       "category": "機械音・発射音",
       "description": "銃の発射音。発射・機械演出。",
-      "onomatopoeia": "バン",
+      "onomatopoeia": "バン6",
       "tags": [
         "機械",
         "銃",
@@ -4681,7 +4681,7 @@
       "name": "guns_2",
       "category": "機械音・発射音",
       "description": "銃の連射。発射・機械演出。",
-      "onomatopoeia": "バン",
+      "onomatopoeia": "バン7",
       "tags": [
         "機械",
         "銃",
@@ -4910,7 +4910,7 @@
       "name": "hagaru",
       "category": "その他",
       "description": "剥がれるような音。演出のアクセント。",
-      "onomatopoeia": "ポッ",
+      "onomatopoeia": "ポッ6",
       "tags": [
         "アクセント",
         "レトロ"
@@ -4947,7 +4947,7 @@
       "name": "hanabi_ambient_loop_29s",
       "category": "環境音",
       "description": "花火、低め。環境音ループ。",
-      "onomatopoeia": "ゴーッ",
+      "onomatopoeia": "ゴーッ8",
       "tags": [
         "環境音",
         "ループ",
@@ -5115,7 +5115,7 @@
       "name": "hihat_closed_15b",
       "category": "楽器",
       "description": "ハイハット（クローズド）の短い音。",
-      "onomatopoeia": "チッ",
+      "onomatopoeia": "チッ2",
       "tags": [
         "楽器",
         "ドラム",
@@ -5156,7 +5156,7 @@
       "name": "hihat_open_03j",
       "category": "楽器",
       "description": "ハイハット（オープン）の音。",
-      "onomatopoeia": "チッ",
+      "onomatopoeia": "チッ3",
       "tags": [
         "楽器",
         "ドラム",
@@ -5197,7 +5197,7 @@
       "name": "hihat_open_06b",
       "category": "楽器",
       "description": "ハイハット（オープン）の音。",
-      "onomatopoeia": "チッ",
+      "onomatopoeia": "チッ4",
       "tags": [
         "楽器",
         "ドラム",
@@ -5237,7 +5237,7 @@
       "name": "hihat_open_09g",
       "category": "楽器",
       "description": "ハイハット（オープン）の短い音。",
-      "onomatopoeia": "チッ",
+      "onomatopoeia": "チッ5",
       "tags": [
         "楽器",
         "ドラム",
@@ -5278,7 +5278,7 @@
       "name": "hihat_open_12a",
       "category": "楽器",
       "description": "ハイハット（オープン）の音。",
-      "onomatopoeia": "チッ",
+      "onomatopoeia": "チッ6",
       "tags": [
         "楽器",
         "ドラム",
@@ -5318,7 +5318,7 @@
       "name": "hihat_open_15j",
       "category": "楽器",
       "description": "ハイハット（オープン）の音。",
-      "onomatopoeia": "チッ",
+      "onomatopoeia": "チッ7",
       "tags": [
         "楽器",
         "ドラム",
@@ -5558,7 +5558,7 @@
       "name": "honou_2",
       "category": "機械音・発射音",
       "description": "炎。炎演出。",
-      "onomatopoeia": "ゴオオ",
+      "onomatopoeia": "ゴオオ2",
       "tags": [
         "機械",
         "炎",
@@ -5601,7 +5601,7 @@
       "name": "honou_3",
       "category": "機械音・発射音",
       "description": "炎、低め。炎演出。",
-      "onomatopoeia": "ゴオオ",
+      "onomatopoeia": "ゴオオ3",
       "tags": [
         "機械",
         "炎",
@@ -5759,7 +5759,7 @@
       "name": "ambient_noise_loop_29s_2",
       "category": "環境音",
       "description": "ノイズ音。環境音ループ。",
-      "onomatopoeia": "ゴーッ",
+      "onomatopoeia": "ゴーッ5",
       "tags": [
         "環境音",
         "ループ",
@@ -5799,7 +5799,7 @@
       "name": "ambient_noise_loop_28s",
       "category": "環境音",
       "description": "ノイズ音。環境音ループ。",
-      "onomatopoeia": "ゴーッ",
+      "onomatopoeia": "ゴーッ3",
       "tags": [
         "環境音",
         "ループ",
@@ -5917,7 +5917,7 @@
       "name": "electronic_tone_iwiw",
       "category": "その他",
       "description": "電子音。汎用効果音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ20",
       "tags": [
         "アクセント",
         "電子音",
@@ -5997,7 +5997,7 @@
       "name": "jakupan",
       "category": "攻撃音・破壊音",
       "description": "弱いパンチ。攻撃・破壊演出。",
-      "onomatopoeia": "ポカッ",
+      "onomatopoeia": "ポカッ3",
       "tags": [
         "攻撃",
         "打撃",
@@ -6038,7 +6038,7 @@
       "name": "ambient_low_loop_29s",
       "category": "環境音",
       "description": "低くこもった音。環境音ループ。",
-      "onomatopoeia": "ゴーッ",
+      "onomatopoeia": "ゴーッ2",
       "tags": [
         "環境音",
         "ループ",
@@ -6117,7 +6117,7 @@
       "name": "hit_noise_short",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ13",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -6234,7 +6234,7 @@
       "name": "kaichou_2",
       "category": "鳴き声・人の声",
       "description": "鳥の鳴き声風。鳴き声・声演出。",
-      "onomatopoeia": "キィー",
+      "onomatopoeia": "キィー2",
       "tags": [
         "声",
         "鳥",
@@ -6394,7 +6394,7 @@
       "name": "kansei",
       "category": "その他",
       "description": "歓声。環境音ループ。",
-      "onomatopoeia": "ワーッ",
+      "onomatopoeia": "ワーッ2",
       "tags": [
         "アクセント",
         "歓声",
@@ -6478,7 +6478,7 @@
       "name": "kaze_2",
       "category": "自然音",
       "description": "風２の音。風の環境音。",
-      "onomatopoeia": "ヒューッ",
+      "onomatopoeia": "ヒューッ2",
       "tags": [
         "自然",
         "風",
@@ -6605,7 +6605,7 @@
       "name": "kick_05f",
       "category": "楽器",
       "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン9",
       "tags": [
         "楽器",
         "ショート"
@@ -6644,7 +6644,7 @@
       "name": "kick_11c",
       "category": "楽器",
       "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン10",
       "tags": [
         "楽器",
         "ショート"
@@ -6683,7 +6683,7 @@
       "name": "kick_11d",
       "category": "楽器",
       "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン11",
       "tags": [
         "楽器",
         "ショート"
@@ -6721,7 +6721,7 @@
       "name": "kick_11g",
       "category": "楽器",
       "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン12",
       "tags": [
         "楽器",
         "ショート"
@@ -6761,7 +6761,7 @@
       "name": "kick_14g",
       "category": "楽器",
       "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン13",
       "tags": [
         "楽器",
         "ショート"
@@ -6800,7 +6800,7 @@
       "name": "kick_14j",
       "category": "楽器",
       "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン14",
       "tags": [
         "楽器",
         "ショート"
@@ -6840,7 +6840,7 @@
       "name": "kick_23k",
       "category": "楽器",
       "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン15",
       "tags": [
         "楽器",
         "ショート"
@@ -6922,7 +6922,7 @@
       "name": "kiiin_2",
       "category": "機械音・発射音",
       "description": "明るい。発射・機械演出。",
-      "onomatopoeia": "キーン",
+      "onomatopoeia": "キーン2",
       "tags": [
         "機械",
         "ループ",
@@ -6964,7 +6964,7 @@
       "name": "kikai",
       "category": "決定音",
       "description": "機械、明るい。決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ4",
       "tags": [
         "UI",
         "決定",
@@ -7005,7 +7005,7 @@
       "name": "kikai_2",
       "category": "その他",
       "description": "機械、高め。汎用効果音。",
-      "onomatopoeia": "キーン",
+      "onomatopoeia": "キーン6",
       "tags": [
         "アクセント",
         "機械",
@@ -7047,7 +7047,7 @@
       "name": "kikai_ashi",
       "category": "足音",
       "description": "機械の足音。環境音ループ。",
-      "onomatopoeia": "ザー",
+      "onomatopoeia": "ザー2",
       "tags": [
         "足音",
         "機械",
@@ -7088,7 +7088,7 @@
       "name": "kin",
       "category": "機械音・発射音",
       "description": "火打石を叩いたような音。",
-      "onomatopoeia": "キーン",
+      "onomatopoeia": "キーン3",
       "tags": [
         "機械",
         "金属",
@@ -7132,7 +7132,7 @@
       "name": "kin_2",
       "category": "機械音・発射音",
       "description": "火打石を叩いたような音。",
-      "onomatopoeia": "キーン",
+      "onomatopoeia": "キーン4",
       "tags": [
         "機械",
         "金属",
@@ -7176,7 +7176,7 @@
       "name": "hit_noise_short_2",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ14",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -7216,7 +7216,7 @@
       "name": "hit_noise_short_3",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ15",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -7255,7 +7255,7 @@
       "name": "hit_noise_short_4",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ16",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -7377,7 +7377,7 @@
       "name": "ui_decide_low_kon_1",
       "category": "決定音",
       "description": "低くこもった音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ12",
       "tags": [
         "UI",
         "決定"
@@ -7418,7 +7418,7 @@
       "name": "ui_decide_low_kon1_short",
       "category": "決定音",
       "description": "低くこもった音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ11",
       "tags": [
         "UI",
         "決定",
@@ -7459,7 +7459,7 @@
       "name": "kougeki_poi",
       "category": "その他",
       "description": "攻撃風、明るい。汎用効果音。",
-      "onomatopoeia": "ヒューッ",
+      "onomatopoeia": "ヒューッ3",
       "tags": [
         "アクセント",
         "攻撃",
@@ -7615,7 +7615,7 @@
       "name": "ui_decide_kyo_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "キョッ",
+      "onomatopoeia": "キョッ2",
       "tags": [
         "UI",
         "決定",
@@ -7742,7 +7742,7 @@
       "name": "ui_decide_kyop_short",
       "category": "決定音",
       "description": "高め。決定・選択のUI音。",
-      "onomatopoeia": "キョプッ",
+      "onomatopoeia": "キョプッ2",
       "tags": [
         "UI",
         "決定",
@@ -7822,7 +7822,7 @@
       "name": "kyu_1",
       "category": "決定音",
       "description": "高め。決定・選択のUI音。",
-      "onomatopoeia": "キュッ",
+      "onomatopoeia": "キュッ4",
       "tags": [
         "UI",
         "決定"
@@ -7862,7 +7862,7 @@
       "name": "kyu1_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "キュッ",
+      "onomatopoeia": "キュッ2",
       "tags": [
         "UI",
         "決定",
@@ -7903,7 +7903,7 @@
       "name": "kyu_2",
       "category": "決定音",
       "description": "高め。決定・選択のUI音。",
-      "onomatopoeia": "キュッ",
+      "onomatopoeia": "キュッ5",
       "tags": [
         "UI",
         "決定",
@@ -7946,7 +7946,7 @@
       "name": "kyu2_2",
       "category": "決定音",
       "description": "高め。決定・選択のUI音。",
-      "onomatopoeia": "キュッ",
+      "onomatopoeia": "キュッ3",
       "tags": [
         "UI",
         "決定",
@@ -8027,7 +8027,7 @@
       "name": "ui_decide_kyuko_short",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "キュコッ",
+      "onomatopoeia": "キュコッ2",
       "tags": [
         "UI",
         "決定",
@@ -8105,7 +8105,7 @@
       "name": "lighter",
       "category": "その他",
       "description": "明るい。汎用効果音。",
-      "onomatopoeia": "カチッ",
+      "onomatopoeia": "カチッ3",
       "tags": [
         "アクセント",
         "レトロ",
@@ -8189,7 +8189,7 @@
       "name": "machine_gun_2",
       "category": "機械音・発射音",
       "description": "低め。発射・機械演出。",
-      "onomatopoeia": "ダダダダ",
+      "onomatopoeia": "ダダダダ2",
       "tags": [
         "機械",
         "銃",
@@ -8266,7 +8266,7 @@
       "name": "mezamashi",
       "category": "機械音・発射音",
       "description": "目覚し時計の音。発射・機械演出。",
-      "onomatopoeia": "キーン",
+      "onomatopoeia": "キーン5",
       "tags": [
         "機械",
         "警報",
@@ -8348,7 +8348,7 @@
       "name": "long_mix_1m16s",
       "category": "その他",
       "description": "長いミックス音。演出や環境音の土台。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ17",
       "tags": [
         "アクセント",
         "ショート"
@@ -8385,7 +8385,7 @@
       "name": "ui_decide_low_mo_1",
       "category": "決定音",
       "description": "低くこもった音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ14",
       "tags": [
         "UI",
         "決定"
@@ -8426,7 +8426,7 @@
       "name": "ui_decide_low_mo1_short",
       "category": "決定音",
       "description": "低くこもった音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ13",
       "tags": [
         "UI",
         "決定",
@@ -8467,7 +8467,7 @@
       "name": "instrument_tone_module_6_12",
       "category": "楽器",
       "description": "オルガン風シンセの持続音。",
-      "onomatopoeia": "ポーン",
+      "onomatopoeia": "ポーン4",
       "tags": [
         "楽器",
         "電子音"
@@ -8550,7 +8550,7 @@
       "name": "mokkin",
       "category": "決定音",
       "description": "木琴風の電子音。決定・選択のUI音。",
-      "onomatopoeia": "コンコン",
+      "onomatopoeia": "コンコン2",
       "tags": [
         "UI",
         "決定",
@@ -8594,7 +8594,7 @@
       "name": "mokkkin",
       "category": "決定音",
       "description": "木琴風の電子音。決定・選択のUI音。",
-      "onomatopoeia": "コンコン",
+      "onomatopoeia": "コンコン3",
       "tags": [
         "UI",
         "決定",
@@ -8675,7 +8675,7 @@
       "name": "muchi_2",
       "category": "その他",
       "description": "鞭。汎用効果音。",
-      "onomatopoeia": "ビシッ",
+      "onomatopoeia": "ビシッ2",
       "tags": [
         "アクセント",
         "レトロ",
@@ -8793,7 +8793,7 @@
       "name": "nagareboshi",
       "category": "その他",
       "description": "流れ星、高め。流れ星演出。",
-      "onomatopoeia": "ザー",
+      "onomatopoeia": "ザー3",
       "tags": [
         "アクセント",
         "ループ",
@@ -8836,7 +8836,7 @@
       "name": "nami",
       "category": "その他",
       "description": "波の音。波の環境音。",
-      "onomatopoeia": "ザブーン",
+      "onomatopoeia": "ザブーン3",
       "tags": [
         "アクセント",
         "波",
@@ -8880,7 +8880,7 @@
       "name": "nami_2",
       "category": "その他",
       "description": "波の音。波の環境音。",
-      "onomatopoeia": "ザブーン",
+      "onomatopoeia": "ザブーン4",
       "tags": [
         "アクセント",
         "波",
@@ -8923,7 +8923,7 @@
       "name": "nami_4",
       "category": "その他",
       "description": "波の音。波の環境音。",
-      "onomatopoeia": "ザブーン",
+      "onomatopoeia": "ザブーン5",
       "tags": [
         "アクセント",
         "波",
@@ -9051,7 +9051,7 @@
       "name": "nihonkai_fuyu",
       "category": "その他",
       "description": "日本海の冬の風と波の音。環境音ループ。",
-      "onomatopoeia": "ヒューッ",
+      "onomatopoeia": "ヒューッ4",
       "tags": [
         "アクセント",
         "波",
@@ -9093,7 +9093,7 @@
       "name": "nya",
       "category": "鳴き声・人の声",
       "description": "鳴き声・声演出。",
-      "onomatopoeia": "ニャー",
+      "onomatopoeia": "ニャー2",
       "tags": [
         "声",
         "レトロ",
@@ -9208,7 +9208,7 @@
       "name": "open_hihat_25",
       "category": "楽器",
       "description": "ハイハット（オープン）の高めの音。",
-      "onomatopoeia": "チッ",
+      "onomatopoeia": "チッ8",
       "tags": [
         "楽器",
         "ドラム",
@@ -9374,7 +9374,7 @@
       "name": "pop_noise_short",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ18",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -9413,7 +9413,7 @@
       "name": "pachi",
       "category": "その他",
       "description": "単発アクセント。",
-      "onomatopoeia": "パチッ",
+      "onomatopoeia": "パチッ2",
       "tags": [
         "アクセント",
         "レトロ",
@@ -9496,7 +9496,7 @@
       "name": "pan_2",
       "category": "機械音・発射音",
       "description": "発射・機械演出。",
-      "onomatopoeia": "パン",
+      "onomatopoeia": "パン2",
       "tags": [
         "機械",
         "レトロ",
@@ -9653,7 +9653,7 @@
       "name": "pi",
       "category": "決定音",
       "description": "高め。決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ5",
       "tags": [
         "UI",
         "決定",
@@ -9697,7 +9697,7 @@
       "name": "pi_2",
       "category": "決定音",
       "description": "高め。決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ6",
       "tags": [
         "UI",
         "決定",
@@ -9741,7 +9741,7 @@
       "name": "pi_3",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ7",
       "tags": [
         "UI",
         "決定",
@@ -9783,7 +9783,7 @@
       "name": "pi_4",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ8",
       "tags": [
         "UI",
         "決定",
@@ -9907,7 +9907,7 @@
       "name": "piko_2",
       "category": "決定音",
       "description": "ビコン / ピコッ。決定・選択のUI音。",
-      "onomatopoeia": "ビコン",
+      "onomatopoeia": "ビコン2",
       "tags": [
         "UI",
         "決定",
@@ -9992,7 +9992,7 @@
       "name": "pikoon_2",
       "category": "決定音",
       "description": "正解・成功演出。",
-      "onomatopoeia": "ピコーン",
+      "onomatopoeia": "ピコーン2",
       "tags": [
         "UI",
         "決定",
@@ -10035,7 +10035,7 @@
       "name": "pikopiko",
       "category": "機械音・発射音",
       "description": "低め。発射・機械演出。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ3",
       "tags": [
         "機械",
         "レトロ",
@@ -10075,7 +10075,7 @@
       "name": "pikopiko_2",
       "category": "機械音・発射音",
       "description": "低め。発射・機械演出。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ4",
       "tags": [
         "機械",
         "レトロ"
@@ -10278,7 +10278,7 @@
       "name": "po_1",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "ポッ",
+      "onomatopoeia": "ポッ3",
       "tags": [
         "UI",
         "決定"
@@ -10318,7 +10318,7 @@
       "name": "po1_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "ポッ",
+      "onomatopoeia": "ポッ2",
       "tags": [
         "UI",
         "決定",
@@ -10358,7 +10358,7 @@
       "name": "po_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ9",
       "tags": [
         "UI",
         "決定",
@@ -10401,7 +10401,7 @@
       "name": "ui_decide_poa_1",
       "category": "決定音",
       "description": "音程のある音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ16",
       "tags": [
         "UI",
         "決定"
@@ -10441,7 +10441,7 @@
       "name": "ui_decide_poa1_short",
       "category": "決定音",
       "description": "音程のある音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ15",
       "tags": [
         "UI",
         "決定",
@@ -10524,7 +10524,7 @@
       "name": "poi_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "ポイッ",
+      "onomatopoeia": "ポイッ2",
       "tags": [
         "UI",
         "決定",
@@ -10565,7 +10565,7 @@
       "name": "poi_2_reverb",
       "category": "決定音",
       "description": "ポイッ２（リバーブ付き）。決定・選択のUI音。",
-      "onomatopoeia": "ポイッ",
+      "onomatopoeia": "ポイッ3",
       "tags": [
         "UI",
         "決定",
@@ -10606,7 +10606,7 @@
       "name": "poi_reverb",
       "category": "決定音",
       "description": "ポイッ（リバーブ付き）。決定・選択のUI音。",
-      "onomatopoeia": "ポイッ",
+      "onomatopoeia": "ポイッ4",
       "tags": [
         "UI",
         "決定",
@@ -10692,7 +10692,7 @@
       "name": "poka_1",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "ぽかっ",
+      "onomatopoeia": "ぽかっ2",
       "tags": [
         "UI",
         "決定",
@@ -10734,7 +10734,7 @@
       "name": "poka_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "ぽかっ",
+      "onomatopoeia": "ぽかっ3",
       "tags": [
         "UI",
         "決定",
@@ -10775,7 +10775,7 @@
       "name": "poka_3",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "ぽかっ",
+      "onomatopoeia": "ぽかっ4",
       "tags": [
         "UI",
         "決定",
@@ -10945,7 +10945,7 @@
       "name": "pon_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "ポンッ",
+      "onomatopoeia": "ポンッ2",
       "tags": [
         "UI",
         "決定",
@@ -11065,7 +11065,7 @@
       "name": "pop_noise_short_2",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ19",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -11105,7 +11105,7 @@
       "name": "pop_noise_short_3",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ20",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -11144,7 +11144,7 @@
       "name": "pop_noise_short_4",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ21",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -11183,7 +11183,7 @@
       "name": "pop_noise_short_5",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ22",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -11306,7 +11306,7 @@
       "name": "ratman",
       "category": "その他",
       "description": "低めの短いノイズ音。汎用効果音。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ23",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -11427,7 +11427,7 @@
       "name": "rimshot_21d",
       "category": "楽器",
       "description": "リムショットの短い音。",
-      "onomatopoeia": "カッ",
+      "onomatopoeia": "カッ2",
       "tags": [
         "楽器",
         "ドラム",
@@ -11466,7 +11466,7 @@
       "name": "robo_200",
       "category": "その他",
       "description": "ロボット。機械演出。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ6",
       "tags": [
         "アクセント",
         "ロボット",
@@ -11505,7 +11505,7 @@
       "name": "robo_300",
       "category": "その他",
       "description": "ロボット。機械演出。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ7",
       "tags": [
         "アクセント",
         "ロボット",
@@ -11543,7 +11543,7 @@
       "name": "robo_400",
       "category": "その他",
       "description": "ロボット。機械演出。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ8",
       "tags": [
         "アクセント",
         "ロボット",
@@ -11581,7 +11581,7 @@
       "name": "robo_500",
       "category": "その他",
       "description": "ロボット。機械演出。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ9",
       "tags": [
         "アクセント",
         "ロボット",
@@ -11620,7 +11620,7 @@
       "name": "robo_600",
       "category": "その他",
       "description": "低め。機械演出。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ10",
       "tags": [
         "アクセント",
         "ロボット",
@@ -11659,7 +11659,7 @@
       "name": "robo_700",
       "category": "その他",
       "description": "ロボット。機械演出。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ11",
       "tags": [
         "アクセント",
         "ロボット",
@@ -11697,7 +11697,7 @@
       "name": "robo_800",
       "category": "その他",
       "description": "ロボット。機械演出。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ12",
       "tags": [
         "アクセント",
         "ロボット",
@@ -11736,7 +11736,7 @@
       "name": "robo_900",
       "category": "その他",
       "description": "ロボット。機械演出。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ13",
       "tags": [
         "アクセント",
         "ロボット",
@@ -11775,7 +11775,7 @@
       "name": "robotto",
       "category": "その他",
       "description": "汎用効果音。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ14",
       "tags": [
         "アクセント",
         "ロボット",
@@ -11812,7 +11812,7 @@
       "name": "short_high_tone",
       "category": "その他",
       "description": "高め電子音。汎用効果音。",
-      "onomatopoeia": "ポーン",
+      "onomatopoeia": "ポーン10",
       "tags": [
         "アクセント",
         "電子音",
@@ -11853,7 +11853,7 @@
       "name": "short_noise_high",
       "category": "その他",
       "description": "ノイズ音。汎用効果音。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ24",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -11892,7 +11892,7 @@
       "name": "short_hit_high",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ22",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -11975,7 +11975,7 @@
       "name": "siren_2",
       "category": "その他",
       "description": "環境音ループ。",
-      "onomatopoeia": "ウーウー",
+      "onomatopoeia": "ウーウー2",
       "tags": [
         "アクセント",
         "サイレン",
@@ -12015,7 +12015,7 @@
       "name": "scratch_1_5",
       "category": "その他",
       "description": "引っかく音。汎用効果音。",
-      "onomatopoeia": "カリカリ",
+      "onomatopoeia": "カリカリ2",
       "tags": [
         "アクセント",
         "レトロ",
@@ -12090,7 +12090,7 @@
       "name": "scratch_2_5",
       "category": "その他",
       "description": "引っかく音。汎用効果音。",
-      "onomatopoeia": "カリカリ",
+      "onomatopoeia": "カリカリ4",
       "tags": [
         "アクセント",
         "レトロ",
@@ -12128,7 +12128,7 @@
       "name": "scratch_2",
       "category": "その他",
       "description": "引っかく音、高め。汎用効果音。",
-      "onomatopoeia": "カリカリ",
+      "onomatopoeia": "カリカリ3",
       "tags": [
         "アクセント",
         "電子音",
@@ -12168,7 +12168,7 @@
       "name": "scratch_3",
       "category": "その他",
       "description": "引っかく音、高め。汎用効果音。",
-      "onomatopoeia": "カリカリ",
+      "onomatopoeia": "カリカリ5",
       "tags": [
         "アクセント",
         "電子音",
@@ -12209,7 +12209,7 @@
       "name": "scratch_4",
       "category": "その他",
       "description": "引っかく音。汎用効果音。",
-      "onomatopoeia": "カリカリ",
+      "onomatopoeia": "カリカリ6",
       "tags": [
         "アクセント",
         "レトロ",
@@ -12245,7 +12245,7 @@
       "name": "scratch_5",
       "category": "その他",
       "description": "引っかく音。汎用効果音。",
-      "onomatopoeia": "カリカリ",
+      "onomatopoeia": "カリカリ7",
       "tags": [
         "アクセント",
         "レトロ",
@@ -12283,7 +12283,7 @@
       "name": "scratch_long",
       "category": "その他",
       "description": "引っかく音。環境音ループ。",
-      "onomatopoeia": "カリカリ",
+      "onomatopoeia": "カリカリ8",
       "tags": [
         "アクセント",
         "ループ",
@@ -12324,7 +12324,7 @@
       "name": "snare_drum_5010",
       "category": "楽器",
       "description": "スネアドラムの明るい音。",
-      "onomatopoeia": "タッ",
+      "onomatopoeia": "タッ4",
       "tags": [
         "楽器",
         "ドラム",
@@ -12446,7 +12446,7 @@
       "name": "shu_2",
       "category": "決定音",
       "description": "低め。決定・選択のUI音。",
-      "onomatopoeia": "シュッ",
+      "onomatopoeia": "シュッ2",
       "tags": [
         "UI",
         "決定",
@@ -12486,7 +12486,7 @@
       "name": "shu_3",
       "category": "その他",
       "description": "汎用効果音。",
-      "onomatopoeia": "シュッ",
+      "onomatopoeia": "シュッ5",
       "tags": [
         "アクセント",
         "レトロ",
@@ -12522,7 +12522,7 @@
       "name": "shu_4",
       "category": "その他",
       "description": "汎用効果音。",
-      "onomatopoeia": "シュッ",
+      "onomatopoeia": "シュッ6",
       "tags": [
         "アクセント",
         "レトロ"
@@ -12559,7 +12559,7 @@
       "name": "shinpi",
       "category": "その他",
       "description": "高め電子音。魔法・神秘的な演出。",
-      "onomatopoeia": "キラーン",
+      "onomatopoeia": "キラーン3",
       "tags": [
         "アクセント",
         "魔法",
@@ -12649,7 +12649,7 @@
       "name": "shinpi_3",
       "category": "機械音・発射音",
       "description": "高め電子音。魔法・神秘的な演出。",
-      "onomatopoeia": "キラーン",
+      "onomatopoeia": "キラーン2",
       "tags": [
         "機械",
         "魔法",
@@ -12695,7 +12695,7 @@
       "name": "shinpi_4",
       "category": "その他",
       "description": "神秘的な音。魔法・神秘的な演出。",
-      "onomatopoeia": "キラーン",
+      "onomatopoeia": "キラーン4",
       "tags": [
         "アクセント",
         "魔法",
@@ -12734,7 +12734,7 @@
       "name": "shinpi_5",
       "category": "その他",
       "description": "神秘的な音。魔法・神秘的な演出。",
-      "onomatopoeia": "キラーン",
+      "onomatopoeia": "キラーン5",
       "tags": [
         "アクセント",
         "魔法",
@@ -12816,7 +12816,7 @@
       "name": "snare_16n",
       "category": "楽器",
       "description": "スネアドラムの音。",
-      "onomatopoeia": "タッ",
+      "onomatopoeia": "タッ2",
       "tags": [
         "楽器",
         "ドラム",
@@ -12857,7 +12857,7 @@
       "name": "snare_22a",
       "category": "楽器",
       "description": "スネアドラムの明るい音。",
-      "onomatopoeia": "タッ",
+      "onomatopoeia": "タッ3",
       "tags": [
         "楽器",
         "ドラム",
@@ -12897,7 +12897,7 @@
       "name": "snare_ord_r38",
       "category": "楽器",
       "description": "スネアドラムの余韻の長い音。",
-      "onomatopoeia": "タッ",
+      "onomatopoeia": "タッ5",
       "tags": [
         "楽器",
         "ドラム",
@@ -12938,7 +12938,7 @@
       "name": "snare_prs_l28",
       "category": "楽器",
       "description": "スネアドラムの余韻のある音。",
-      "onomatopoeia": "タッ",
+      "onomatopoeia": "タッ6",
       "tags": [
         "楽器",
         "ドラム"
@@ -13019,7 +13019,7 @@
       "name": "short_noise_high_2",
       "category": "その他",
       "description": "ノイズ音。汎用効果音。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ25",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -13058,7 +13058,7 @@
       "name": "suiteki",
       "category": "その他",
       "description": "水滴。単発アクセント。",
-      "onomatopoeia": "ポチャン",
+      "onomatopoeia": "ポチャン4",
       "tags": [
         "アクセント",
         "水",
@@ -13141,7 +13141,7 @@
       "name": "suiteki_3",
       "category": "決定音",
       "description": "水滴のようなポチャッ。決定・選択のUI音。",
-      "onomatopoeia": "ポチャン",
+      "onomatopoeia": "ポチャン2",
       "tags": [
         "UI",
         "決定",
@@ -13183,7 +13183,7 @@
       "name": "sutesaza",
       "category": "その他",
       "description": "数回鳴る音。汎用効果音。",
-      "onomatopoeia": "ポッ",
+      "onomatopoeia": "ポッ7",
       "tags": [
         "アクセント",
         "レトロ"
@@ -13261,7 +13261,7 @@
       "name": "suzume_2",
       "category": "鳴き声・人の声",
       "description": "スズメの鳴き声風。鳥の鳴き声演出。",
-      "onomatopoeia": "チュンチュン",
+      "onomatopoeia": "チュンチュン2",
       "tags": [
         "声",
         "鳥",
@@ -13349,7 +13349,7 @@
       "name": "suzumushi_2",
       "category": "自然音",
       "description": "鈴虫の音。虫の鳴き声演出。",
-      "onomatopoeia": "リンリン",
+      "onomatopoeia": "リンリン2",
       "tags": [
         "自然",
         "虫",
@@ -13435,7 +13435,7 @@
       "name": "taihou",
       "category": "機械音・発射音",
       "description": "大砲。発射・機械演出。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン6",
       "tags": [
         "機械",
         "レトロ",
@@ -13472,7 +13472,7 @@
       "name": "taki",
       "category": "その他",
       "description": "滝、明るい。環境音ループ。",
-      "onomatopoeia": "ゴーッ",
+      "onomatopoeia": "ゴーッ9",
       "tags": [
         "アクセント",
         "水",
@@ -13514,7 +13514,7 @@
       "name": "taki_2",
       "category": "その他",
       "description": "滝。環境音ループ。",
-      "onomatopoeia": "ゴーッ",
+      "onomatopoeia": "ゴーッ10",
       "tags": [
         "アクセント",
         "水",
@@ -13596,7 +13596,7 @@
       "name": "tambourine_31b",
       "category": "楽器",
       "description": "タンバリンの短い高めの音。",
-      "onomatopoeia": "シャン",
+      "onomatopoeia": "シャン2",
       "tags": [
         "楽器",
         "ドラム",
@@ -13718,7 +13718,7 @@
       "name": "tori",
       "category": "自然音",
       "description": "鳥の音。鳥の鳴き声演出。",
-      "onomatopoeia": "チュンチュン",
+      "onomatopoeia": "チュンチュン3",
       "tags": [
         "自然",
         "鳥",
@@ -13800,7 +13800,7 @@
       "name": "trump_card_2",
       "category": "その他",
       "description": "トランプをめくる音。汎用効果音。",
-      "onomatopoeia": "パラパラ",
+      "onomatopoeia": "パラパラ2",
       "tags": [
         "アクセント",
         "レトロ",
@@ -13878,7 +13878,7 @@
       "name": "tsukutaku",
       "category": "その他",
       "description": "高めの短いノイズ音。汎用効果音。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ26",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -13918,7 +13918,7 @@
       "name": "uchuujin",
       "category": "鳴き声・人の声",
       "description": "宇宙人風の電子音。鳴き声・声演出。",
-      "onomatopoeia": "ヒューン",
+      "onomatopoeia": "ヒューン2",
       "tags": [
         "声",
         "風",
@@ -13959,7 +13959,7 @@
       "name": "electronic_tone_wiwi",
       "category": "その他",
       "description": "電子音。単発アクセント。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ21",
       "tags": [
         "アクセント",
         "電子音",
@@ -13999,7 +13999,7 @@
       "name": "woob_low_tone",
       "category": "楽器",
       "description": "シンセベース風の低くこもった短い音。",
-      "onomatopoeia": "ブーン",
+      "onomatopoeia": "ブーン5",
       "tags": [
         "楽器",
         "ショート"
@@ -14075,7 +14075,7 @@
       "name": "christmas_2",
       "category": "その他",
       "description": "クリスマス風。環境音ループ。",
-      "onomatopoeia": "シャンシャン",
+      "onomatopoeia": "シャンシャン2",
       "tags": [
         "アクセント",
         "ループ",
@@ -14197,7 +14197,7 @@
       "name": "uchoichoi_2",
       "category": "楽器",
       "description": "声のような短い電子楽器音。",
-      "onomatopoeia": "ドカッ",
+      "onomatopoeia": "ドカッ3",
       "tags": [
         "楽器",
         "打撃",
@@ -14278,7 +14278,7 @@
       "name": "koorogi_2",
       "category": "鳴き声・人の声",
       "description": "高め。虫の鳴き声演出。",
-      "onomatopoeia": "リーン",
+      "onomatopoeia": "リーン2",
       "tags": [
         "声",
         "虫",
@@ -14321,7 +14321,7 @@
       "name": "torotto_mizu_kougeki",
       "category": "攻撃音・破壊音",
       "description": "水の攻撃音。攻撃・破壊演出。",
-      "onomatopoeia": "ポチャン",
+      "onomatopoeia": "ポチャン3",
       "tags": [
         "攻撃",
         "水",
@@ -14363,7 +14363,7 @@
       "name": "nikutarashii_bass_drum",
       "category": "楽器",
       "description": "ベースドラム風の低くこもった音。",
-      "onomatopoeia": "ブーン",
+      "onomatopoeia": "ブーン3",
       "tags": [
         "楽器",
         "ドラム",
@@ -14444,7 +14444,7 @@
       "name": "piroriro_rp",
       "category": "楽器",
       "description": "シンセリード風の短い音。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ11",
       "tags": [
         "楽器",
         "ノイズ",
@@ -14481,7 +14481,7 @@
       "name": "piroriro_rp_2",
       "category": "楽器",
       "description": "シンセリード風の高めの短い音。",
-      "onomatopoeia": "ポーン",
+      "onomatopoeia": "ポーン5",
       "tags": [
         "楽器",
         "電子音",
@@ -14556,7 +14556,7 @@
       "name": "u_voice_tone",
       "category": "楽器",
       "description": "声のような非常に短い電子楽器音。",
-      "onomatopoeia": "ポーン",
+      "onomatopoeia": "ポーン8",
       "tags": [
         "楽器",
         "ショート"
@@ -14592,7 +14592,7 @@
       "name": "u_choichoi",
       "category": "楽器",
       "description": "声のような短い電子楽器音。",
-      "onomatopoeia": "ドカッ",
+      "onomatopoeia": "ドカッ2",
       "tags": [
         "楽器",
         "打撃",
@@ -14630,7 +14630,7 @@
       "name": "u_takai",
       "category": "楽器",
       "description": "声のような高めの短い電子楽器音。",
-      "onomatopoeia": "ポーン",
+      "onomatopoeia": "ポーン7",
       "tags": [
         "楽器",
         "ショート"
@@ -14788,7 +14788,7 @@
       "name": "sutangan_2",
       "category": "攻撃音・破壊音",
       "description": "明るい。攻撃・破壊演出。",
-      "onomatopoeia": "スタンガン",
+      "onomatopoeia": "スタンガン2",
       "tags": [
         "攻撃",
         "破壊",
@@ -14829,7 +14829,7 @@
       "name": "status_shou_kaifuku",
       "category": "決定音",
       "description": "ステータス小回復。決定・選択のUI音。",
-      "onomatopoeia": "キラキラ",
+      "onomatopoeia": "キラキラ2",
       "tags": [
         "UI",
         "決定",
@@ -14873,7 +14873,7 @@
       "name": "status_shou_kaifuku_2",
       "category": "決定音",
       "description": "ステータス小回復2。決定・選択のUI音。",
-      "onomatopoeia": "キラキラ",
+      "onomatopoeia": "キラキラ3",
       "tags": [
         "UI",
         "決定",
@@ -14917,7 +14917,7 @@
       "name": "status_shou_kaifuku_3",
       "category": "決定音",
       "description": "ステータス小回復3。決定・選択のUI音。",
-      "onomatopoeia": "キラキラ",
+      "onomatopoeia": "キラキラ4",
       "tags": [
         "UI",
         "決定",
@@ -14960,7 +14960,7 @@
       "name": "status_shou_kaifuku_4",
       "category": "決定音",
       "description": "ステータス小回復4。決定・選択のUI音。",
-      "onomatopoeia": "キラキラ",
+      "onomatopoeia": "キラキラ5",
       "tags": [
         "UI",
         "決定",
@@ -15003,7 +15003,7 @@
       "name": "status_shou_kaifuku_5",
       "category": "決定音",
       "description": "ステータス小回復5。決定・選択のUI音。",
-      "onomatopoeia": "キラキラ",
+      "onomatopoeia": "キラキラ6",
       "tags": [
         "UI",
         "決定",
@@ -15128,7 +15128,7 @@
       "name": "ban_1",
       "category": "楽器",
       "description": "タム風の低めの打撃音。",
-      "onomatopoeia": "バン",
+      "onomatopoeia": "バン9",
       "tags": [
         "楽器",
         "ショート"
@@ -15165,7 +15165,7 @@
       "name": "ban_2",
       "category": "楽器",
       "description": "タム風の低めの打撃音。",
-      "onomatopoeia": "バン",
+      "onomatopoeia": "バン10",
       "tags": [
         "楽器",
         "ショート"
@@ -15203,7 +15203,7 @@
       "name": "ban_3",
       "category": "楽器",
       "description": "タム風の低めの打撃音。",
-      "onomatopoeia": "バン",
+      "onomatopoeia": "バン11",
       "tags": [
         "楽器",
         "ショート"
@@ -15241,7 +15241,7 @@
       "name": "pan_ja",
       "category": "楽器",
       "description": "ハンドクラップ風の明るい打撃音。",
-      "onomatopoeia": "パン",
+      "onomatopoeia": "パン4",
       "tags": [
         "楽器",
         "ショート"
@@ -15321,7 +15321,7 @@
       "name": "pikopiko_ja_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ2",
       "tags": [
         "UI",
         "決定",
@@ -15437,7 +15437,7 @@
       "name": "pipin_2",
       "category": "楽器",
       "description": "シンセパッド風の低めの持続音。",
-      "onomatopoeia": "ピピン",
+      "onomatopoeia": "ピピン2",
       "tags": [
         "楽器",
         "ショート"
@@ -15476,7 +15476,7 @@
       "name": "buu",
       "category": "機械音・発射音",
       "description": "不正解・失敗演出。",
-      "onomatopoeia": "ブー",
+      "onomatopoeia": "ブー4",
       "tags": [
         "機械",
         "正解",
@@ -15561,7 +15561,7 @@
       "name": "bass_techno_normal",
       "category": "楽器",
       "description": "シンセベースの音。",
-      "onomatopoeia": "ブーン",
+      "onomatopoeia": "ブーン2",
       "tags": [
         "楽器",
         "ベース",
@@ -15601,7 +15601,7 @@
       "name": "horror",
       "category": "その他",
       "description": "魔法・神秘的な演出。",
-      "onomatopoeia": "ヒュードロ",
+      "onomatopoeia": "ヒュードロ2",
       "tags": [
         "アクセント",
         "ホラー",
@@ -15683,7 +15683,7 @@
       "name": "game_jump_2",
       "category": "決定音",
       "description": "跳ねるようなゲームのジャンプ音。決定・選択のUI音。",
-      "onomatopoeia": "ピョーン",
+      "onomatopoeia": "ピョーン2",
       "tags": [
         "UI",
         "決定",
@@ -15764,7 +15764,7 @@
       "name": "radar_shougai",
       "category": "機械音・発射音",
       "description": "レーダーの電子音。機械演出。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ18",
       "tags": [
         "機械",
         "電子音"
@@ -15804,7 +15804,7 @@
       "name": "radar_tansaku",
       "category": "機械音・発射音",
       "description": "レーダー探索風の電子音。機械演出。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ19",
       "tags": [
         "機械",
         "風",
@@ -15843,7 +15843,7 @@
       "name": "robo_ashioto",
       "category": "足音",
       "description": "ロボットの足音、低め。機械の歩行演出。",
-      "onomatopoeia": "ピコピコ",
+      "onomatopoeia": "ピコピコ5",
       "tags": [
         "足音",
         "ロボット",
@@ -15959,7 +15959,7 @@
       "name": "hikui_rara_2",
       "category": "楽器",
       "description": "シンセリード風の低めの短い音。",
-      "onomatopoeia": "ララ",
+      "onomatopoeia": "ララ2",
       "tags": [
         "楽器",
         "ショート"
@@ -15996,7 +15996,7 @@
       "name": "taihou_ja",
       "category": "機械音・発射音",
       "description": "大砲音、低め。発射・機械演出。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン7",
       "tags": [
         "機械",
         "ショート"
@@ -16035,7 +16035,7 @@
       "name": "taihou_ja_2",
       "category": "機械音・発射音",
       "description": "大砲、低め。発射・機械演出。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン8",
       "tags": [
         "機械",
         "ショート"
@@ -16074,7 +16074,7 @@
       "name": "uchuuteki",
       "category": "その他",
       "description": "宇宙を思わせる持続音。魔法・神秘演出。",
-      "onomatopoeia": "ヒューン",
+      "onomatopoeia": "ヒューン3",
       "tags": [
         "アクセント",
         "魔法",
@@ -16116,7 +16116,7 @@
       "name": "teki_bakuhatsu_mae",
       "category": "攻撃音・破壊音",
       "description": "爆発直前の音。攻撃・破壊演出。",
-      "onomatopoeia": "ドカーン",
+      "onomatopoeia": "ドカーン3",
       "tags": [
         "攻撃",
         "爆発",
@@ -16158,7 +16158,7 @@
       "name": "teki_bakuhatsu_mae_2",
       "category": "攻撃音・破壊音",
       "description": "爆発直前の音。攻撃・破壊演出。",
-      "onomatopoeia": "ドカーン",
+      "onomatopoeia": "ドカーン4",
       "tags": [
         "攻撃",
         "爆発",
@@ -16327,7 +16327,7 @@
       "name": "kettei",
       "category": "決定音",
       "description": "決定音、低め。決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ2",
       "tags": [
         "UI",
         "決定"
@@ -16366,7 +16366,7 @@
       "name": "kettei_2",
       "category": "決定音",
       "description": "決定音、低め。決定・選択のUI音。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ3",
       "tags": [
         "UI",
         "決定",
@@ -16404,7 +16404,7 @@
       "name": "hikei_radar_shougai",
       "category": "機械音・発射音",
       "description": "低くこもったレーダー風の持続音。機械演出。",
-      "onomatopoeia": "ピッ",
+      "onomatopoeia": "ピッ17",
       "tags": [
         "機械",
         "風",
@@ -16494,7 +16494,7 @@
       "name": "hiuchishikei_2",
       "category": "楽器",
       "description": "火打石のような高めの打撃音。炎演出。",
-      "onomatopoeia": "メラメラ",
+      "onomatopoeia": "メラメラ2",
       "tags": [
         "楽器",
         "炎",
@@ -16539,7 +16539,7 @@
       "name": "kaen_houshaki",
       "category": "攻撃音・破壊音",
       "description": "火炎放射器。炎演出。",
-      "onomatopoeia": "ゴオオ",
+      "onomatopoeia": "ゴオオ4",
       "tags": [
         "攻撃",
         "炎",
@@ -16582,7 +16582,7 @@
       "name": "muon",
       "category": "楽器",
       "description": "ほぼ無音の短い音。",
-      "onomatopoeia": "ドン",
+      "onomatopoeia": "ドン16",
       "tags": [
         "楽器",
         "ショート"
@@ -16748,7 +16748,7 @@
       "name": "hassha",
       "category": "機械音・発射音",
       "description": "発射のような。攻撃・破壊演出。",
-      "onomatopoeia": "シュッ",
+      "onomatopoeia": "シュッ4",
       "tags": [
         "機械",
         "破壊",
@@ -16825,7 +16825,7 @@
       "name": "piroriro_takai",
       "category": "楽器",
       "description": "シンセリード風の高めの短い音。",
-      "onomatopoeia": "ピロリロ",
+      "onomatopoeia": "ピロリロ2",
       "tags": [
         "楽器",
         "電子音",
@@ -16904,7 +16904,7 @@
       "name": "noise_doshasaigai",
       "category": "機械音・発射音",
       "description": "土砂災害を思わせる低めのノイズ。機械演出。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ7",
       "tags": [
         "機械",
         "ノイズ",
@@ -16947,7 +16947,7 @@
       "name": "noise_jishin",
       "category": "機械音・発射音",
       "description": "地震を思わせる低めのノイズ。機械演出。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ8",
       "tags": [
         "機械",
         "ノイズ",
@@ -16991,7 +16991,7 @@
       "name": "noise_taikion",
       "category": "機械音・発射音",
       "description": "大気を思わせる低めのノイズ。機械演出。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ9",
       "tags": [
         "機械",
         "ノイズ",
@@ -17034,7 +17034,7 @@
       "name": "noise_1",
       "category": "機械音・発射音",
       "description": "明るいノイズ音1。機械演出。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ3",
       "tags": [
         "機械",
         "ノイズ",
@@ -17078,7 +17078,7 @@
       "name": "noise_2",
       "category": "機械音・発射音",
       "description": "明るいノイズ音2。機械演出。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ4",
       "tags": [
         "機械",
         "ノイズ",
@@ -17122,7 +17122,7 @@
       "name": "noise_3",
       "category": "機械音・発射音",
       "description": "明るいノイズ音3。機械演出。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ5",
       "tags": [
         "機械",
         "ノイズ",
@@ -17168,7 +17168,7 @@
       "name": "noise_4",
       "category": "機械音・発射音",
       "description": "明るいノイズ音4。機械演出。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ6",
       "tags": [
         "機械",
         "ノイズ",
@@ -17256,7 +17256,7 @@
       "name": "karui_juusei",
       "category": "機械音・発射音",
       "description": "軽い銃声。攻撃・破壊演出。",
-      "onomatopoeia": "バン",
+      "onomatopoeia": "バン8",
       "tags": [
         "機械",
         "銃",
@@ -17382,7 +17382,7 @@
       "name": "omoi_bass",
       "category": "楽器",
       "description": "シンセベースの重い音。",
-      "onomatopoeia": "ブーン",
+      "onomatopoeia": "ブーン4",
       "tags": [
         "楽器",
         "ベース",
@@ -17507,7 +17507,7 @@
       "name": "kaminari_ja",
       "category": "自然音",
       "description": "雷。雷演出。",
-      "onomatopoeia": "ゴロゴロ",
+      "onomatopoeia": "ゴロゴロ2",
       "tags": [
         "自然",
         "雷"
@@ -17545,7 +17545,7 @@
       "name": "fax_musen_noise",
       "category": "機械音・発射音",
       "description": "通信ノイズ風の電子音。通信ノイズ演出。",
-      "onomatopoeia": "ザーッ",
+      "onomatopoeia": "ザーッ2",
       "tags": [
         "機械",
         "風",

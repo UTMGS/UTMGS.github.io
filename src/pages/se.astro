@@ -184,14 +184,14 @@
 				{sounds.map((s) => {
 					const stem = stemOf(s.file);
 					const is8 = String(s.bit_depth) === '8';
-					const meta = [fmtDur(s.duration_sec), s.onomatopoeia].filter(Boolean).join(' ・ ');
+					const dur = fmtDur(s.duration_sec);
 					return (
 						<li class="se__card" data-cat={s.category} data-bit={is8 ? '8' : 'other'} data-tags={tagsOf(s).join(' ')} data-search={hayOf(s)}>
-							<button type="button" class="se__play" data-src={s.mp3_path || s.ogg_path} data-stem={stem} aria-pressed="false" aria-label={`${stem} を再生`}>▶</button>
+							<div class="se__top"><button type="button" class="se__play" data-src={s.mp3_path || s.ogg_path} data-stem={stem} aria-pressed="false" aria-label={`${stem} を再生`}>▶</button><h3 class="se__name" title={s.onomatopoeia}>{s.onomatopoeia || stem}</h3>{s.category && <span class="se__catchip">{s.category}</span>}{is8 && <span class="se__badge">8bit</span>}</div>
 							<div class="se__body">
-								<div class="se__title-row"><h3 class="se__name">{stem}</h3>{s.category && <span class="se__catchip">{s.category}</span>}{is8 && <span class="se__badge">8bit</span>}</div>
+								{/* カード上段は再生ボタン＋擬音＋カテゴリ／8bit、ファイル名は説明下のメタ行に表示 */}
 								<p class="se__desc" title={s.description}>{s.description}</p>
-								{meta && <p class="se__meta">{meta}</p>}
+								<p class="se__meta"><span class="se__filename" title={stem}>{stem}</span>{dur && <span class="se__dur"> ・ {dur}</span>}</p>
 								{tagsOf(s).length > 0 && (
 									<div class="se__cardtags">{tagsOf(s).map((t) => <button type="button" class="se__cardtag" data-tag={t}>#{t}</button>)}</div>
 								)}
@@ -445,8 +445,9 @@
 		cursor: default;
 		-webkit-tap-highlight-color: transparent;
  		display: flex;
- 		align-items: flex-start;
- 		gap: 0.9rem;
+ 		flex-direction: column;
+		align-items: stretch;
+ 		gap: 0;
  		padding: 1rem;
  		border: 1px solid var(--border-color);
  		background: var(--surface-color);
@@ -475,22 +476,25 @@
  		color: var(--page-background);
  	}
  	.se__body {
- 		flex: 1 1 auto;
- 		min-width: 0;
- 	}
- 	.se__title-row {
+		min-width: 0;
+	}
+ 	.se__top {
+		min-width: 0;
  		display: flex;
  		flex-wrap: wrap;
  		align-items: center;
  		gap: 0.3rem 0.5rem;
  	}
  	.se__name {
- 		margin: 0;
- 		font-size: 1rem;
- 		font-weight: 600;
- 		line-height: 1.4;
- 		overflow-wrap: anywhere;
- 	}
+		flex: 0 1 auto;
+		min-width: 0;
+		margin: 0;
+		font-size: 1.1rem;
+		font-weight: 700;
+		line-height: 1.4;
+		letter-spacing: 0.02em;
+		overflow-wrap: anywhere;
+	}
  	.se__cat {
 		flex: 0 0 auto;
 		padding: 0.08rem 0.5rem;
@@ -518,18 +522,26 @@
  		-webkit-box-orient: vertical;
  		overflow: hidden;
  		min-height: calc(2 * 1.55em);
- 		margin: 0.3rem 0 0;
+ 		margin: 0.55rem 0 0;
  		color: var(--muted-color);
  		font-size: 0.875rem;
  		line-height: 1.55;
  	}
  	.se__meta {
- 		margin: 0.4rem 0 0;
- 		color: var(--muted-color);
- 		font-size: 0.78rem;
- 		line-height: 1.5;
- 		overflow-wrap: anywhere;
- 	}
+		margin: 0.4rem 0 0;
+		color: var(--muted-color);
+		font-size: 0.78rem;
+		line-height: 1.5;
+		overflow-wrap: anywhere;
+	}
+	.se__filename {
+		font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+		color: var(--text-color);
+		overflow-wrap: anywhere;
+	}
+	.se__dur {
+		white-space: nowrap;
+	}
  	.se__dl {
  		display: flex;
  		flex-wrap: wrap;

@@ -2,7 +2,7 @@
  {
   "file": "bright_noise_instrument_7s.wav",
   "category": "楽器",
-  "description": "明るいノイズ音。楽器・ジングル素材。",
+  "description": "明るい長いノイズ音。",
   "tags": "楽器;ノイズ;ロング",
   "onomatopoeia": "ザーッ",
   "duration_sec": "6.858",
@@ -738,7 +738,7 @@
  {
   "file": "tone_b_short.wav",
   "category": "楽器",
-  "description": "電子音。楽器・ジングル素材。",
+  "description": "電子音。",
   "tags": "楽器;電子音;ショート",
   "onomatopoeia": "ポーン",
   "duration_sec": "0.329",
@@ -1954,7 +1954,7 @@
  {
   "file": "buzz_tone_high.wav",
   "category": "楽器",
-  "description": "高め電子音。楽器・ジングル素材。",
+  "description": "高め電子音。",
   "tags": "楽器;電子音;ショート",
   "onomatopoeia": "ポーン",
   "duration_sec": "0.455",
@@ -2018,7 +2018,7 @@
  {
   "file": "bright_tone_ch.wav",
   "category": "楽器",
-  "description": "高め電子音。楽器・ジングル素材。",
+  "description": "高め電子音。",
   "tags": "楽器;電子音;ショート",
   "onomatopoeia": "ポーン",
   "duration_sec": "0.25",
@@ -2402,7 +2402,7 @@
  {
   "file": "hand_clap.wav",
   "category": "楽器",
-  "description": "手拍子。楽器・ジングル素材。",
+  "description": "手拍子。",
   "tags": "楽器;ドラム;ショート",
   "onomatopoeia": "パン",
   "duration_sec": "0.289",
@@ -4034,7 +4034,7 @@
  {
   "file": "hihat_closed_03f.wav",
   "category": "楽器",
-  "description": "ハイハット風。楽器・ジングル素材。",
+  "description": "ハイハット風。",
   "tags": "楽器;ドラム;電子音;ショート",
   "onomatopoeia": "チッ",
   "duration_sec": "0.257",
@@ -4066,7 +4066,7 @@
  {
   "file": "hihat_closed_15b.wav",
   "category": "楽器",
-  "description": "ハイハット風。楽器・ジングル素材。",
+  "description": "ハイハット風。",
   "tags": "楽器;ドラム;ショート",
   "onomatopoeia": "チッ",
   "duration_sec": "0.098",
@@ -4098,7 +4098,7 @@
  {
   "file": "hihat_open_03j.wav",
   "category": "楽器",
-  "description": "ハイハット風。楽器・ジングル素材。",
+  "description": "ハイハット風。",
   "tags": "楽器;ドラム;ショート",
   "onomatopoeia": "チッ",
   "duration_sec": "0.386",
@@ -4130,7 +4130,7 @@
  {
   "file": "hihat_open_06b.wav",
   "category": "楽器",
-  "description": "ハイハット風。楽器・ジングル素材。",
+  "description": "ハイハット風。",
   "tags": "楽器;ドラム;ショート",
   "onomatopoeia": "チッ",
   "duration_sec": "0.473",
@@ -4162,7 +4162,7 @@
  {
   "file": "hihat_open_09g.wav",
   "category": "楽器",
-  "description": "ハイハット風。楽器・ジングル素材。",
+  "description": "ハイハット風。",
   "tags": "楽器;ドラム;ショート",
   "onomatopoeia": "チッ",
   "duration_sec": "0.165",
@@ -4194,7 +4194,7 @@
  {
   "file": "hihat_open_12a.wav",
   "category": "楽器",
-  "description": "ハイハット風。楽器・ジングル素材。",
+  "description": "ハイハット風。",
   "tags": "楽器;ドラム;ショート",
   "onomatopoeia": "チッ",
   "duration_sec": "0.291",
@@ -4226,7 +4226,7 @@
  {
   "file": "hihat_open_15j.wav",
   "category": "楽器",
-  "description": "ハイハット風。楽器・ジングル素材。",
+  "description": "ハイハット風。",
   "tags": "楽器;ドラム;ショート",
   "onomatopoeia": "チッ",
   "duration_sec": "0.363",
@@ -5250,7 +5250,7 @@
  {
   "file": "kick_05f.wav",
   "category": "楽器",
-  "description": "短い音。楽器・ジングル素材。",
+  "description": "キックドラム風の短い音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ドン",
   "duration_sec": "0.318",
@@ -5282,7 +5282,7 @@
  {
   "file": "kick_11c.wav",
   "category": "楽器",
-  "description": "短い音。楽器・ジングル素材。",
+  "description": "キックドラム風の短い音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ドン",
   "duration_sec": "0.302",
@@ -5314,7 +5314,7 @@
  {
   "file": "kick_11d.wav",
   "category": "楽器",
-  "description": "短い音。楽器・ジングル素材。",
+  "description": "キックドラム風の短い音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ドン",
   "duration_sec": "0.383",
@@ -5346,7 +5346,7 @@
  {
   "file": "kick_11g.wav",
   "category": "楽器",
-  "description": "短い音。楽器・ジングル素材。",
+  "description": "キックドラム風の短い音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ドン",
   "duration_sec": "0.252",
@@ -5378,7 +5378,7 @@
  {
   "file": "kick_14g.wav",
   "category": "楽器",
-  "description": "短い音。楽器・ジングル素材。",
+  "description": "キックドラム風の短い音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ドン",
   "duration_sec": "0.129",
@@ -5410,7 +5410,7 @@
  {
   "file": "kick_14j.wav",
   "category": "楽器",
-  "description": "短い音。楽器・ジングル素材。",
+  "description": "キックドラム風の短い音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ドン",
   "duration_sec": "0.253",
@@ -5442,7 +5442,7 @@
  {
   "file": "kick_23k.wav",
   "category": "楽器",
-  "description": "短い音。楽器・ジングル素材。",
+  "description": "キックドラム風の短い音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ドン",
   "duration_sec": "0.344",
@@ -6722,7 +6722,7 @@
  {
   "file": "instrument_tone_module_6_12.wav",
   "category": "楽器",
-  "description": "電子音。楽器・ジングル素材。",
+  "description": "音程のある電子音。",
   "tags": "楽器;電子音",
   "onomatopoeia": "ポーン",
   "duration_sec": "3.135",
@@ -7298,7 +7298,7 @@
  {
   "file": "open_hihat_25.wav",
   "category": "楽器",
-  "description": "オープンハイハット風。高め。楽器・ジングル素材。",
+  "description": "オープンハイハット風、高め。",
   "tags": "楽器;ドラム;電子音;ショート",
   "onomatopoeia": "チッ",
   "duration_sec": "0.25",
@@ -8994,7 +8994,7 @@
  {
   "file": "rimshot_10v.wav",
   "category": "楽器",
-  "description": "リムショット風。楽器・ジングル素材。",
+  "description": "リムショット風。",
   "tags": "楽器;ドラム;電子音;ショート",
   "onomatopoeia": "カッ",
   "duration_sec": "0.285",
@@ -9026,7 +9026,7 @@
  {
   "file": "rimshot_21d.wav",
   "category": "楽器",
-  "description": "リムショット風。楽器・ジングル素材。",
+  "description": "リムショット風。",
   "tags": "楽器;ドラム;ショート",
   "onomatopoeia": "カッ",
   "duration_sec": "0.094",
@@ -9762,7 +9762,7 @@
  {
   "file": "snare_drum_5010.wav",
   "category": "楽器",
-  "description": "スネアドラム風、明るい。楽器・ジングル素材。",
+  "description": "スネアドラム風、明るい。",
   "tags": "楽器;ドラム;ショート",
   "onomatopoeia": "タッ",
   "duration_sec": "0.5",
@@ -10114,7 +10114,7 @@
  {
   "file": "snare_13d.wav",
   "category": "楽器",
-  "description": "スネア風。楽器・ジングル素材。",
+  "description": "スネア風。",
   "tags": "楽器;ドラム;電子音;ショート",
   "onomatopoeia": "タッ",
   "duration_sec": "0.111",
@@ -10146,7 +10146,7 @@
  {
   "file": "snare_16n.wav",
   "category": "楽器",
-  "description": "スネア風。楽器・ジングル素材。",
+  "description": "スネア風。",
   "tags": "楽器;ドラム;電子音;ショート",
   "onomatopoeia": "タッ",
   "duration_sec": "0.322",
@@ -10178,7 +10178,7 @@
  {
   "file": "snare_22a.wav",
   "category": "楽器",
-  "description": "スネア風、明るい。楽器・ジングル素材。",
+  "description": "スネア風、明るい。",
   "tags": "楽器;ドラム;ショート",
   "onomatopoeia": "タッ",
   "duration_sec": "0.251",
@@ -10210,7 +10210,7 @@
  {
   "file": "snare_ord_r38.wav",
   "category": "楽器",
-  "description": "スネア風。楽器・ジングル素材。",
+  "description": "スネア風。",
   "tags": "楽器;ドラム;電子音",
   "onomatopoeia": "タッ",
   "duration_sec": "1.425",
@@ -10242,7 +10242,7 @@
  {
   "file": "snare_prs_l28.wav",
   "category": "楽器",
-  "description": "スネア風。楽器・ジングル素材。",
+  "description": "スネア風。",
   "tags": "楽器;ドラム",
   "onomatopoeia": "タッ",
   "duration_sec": "1.27",
@@ -10722,7 +10722,7 @@
  {
   "file": "tambourine_31a.wav",
   "category": "楽器",
-  "description": "タンバリン風、高め。楽器・ジングル素材。",
+  "description": "タンバリン風、高め。",
   "tags": "楽器;ドラム;電子音;ショート",
   "onomatopoeia": "シャン",
   "duration_sec": "0.146",
@@ -10754,7 +10754,7 @@
  {
   "file": "tambourine_31b.wav",
   "category": "楽器",
-  "description": "タンバリン風、高め。楽器・ジングル素材。",
+  "description": "タンバリン風、高め。",
   "tags": "楽器;ドラム;電子音;ショート",
   "onomatopoeia": "シャン",
   "duration_sec": "0.045",
@@ -11074,7 +11074,7 @@
  {
   "file": "woob_low_tone.wav",
   "category": "楽器",
-  "description": "短い音。楽器・ジングル素材。",
+  "description": "低くこもった短い音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ブーン",
   "duration_sec": "0.188",
@@ -11234,7 +11234,7 @@
  {
   "file": "uchoichoi_2.wav",
   "category": "楽器",
-  "description": "短い打撃音。楽器・ジングル素材。",
+  "description": "短い打撃音。",
   "tags": "楽器;打撃;ショート",
   "onomatopoeia": "ドカッ",
   "duration_sec": "0.043",
@@ -11362,7 +11362,7 @@
  {
   "file": "nikutarashii_bass_drum.wav",
   "category": "楽器",
-  "description": "楽器・ジングル素材。",
+  "description": "低くこもったベースドラム音。",
   "tags": "楽器;ドラム;ベース;ショート",
   "onomatopoeia": "ブーン",
   "duration_sec": "0.882",
@@ -11426,7 +11426,7 @@
  {
   "file": "piroriro_rp.wav",
   "category": "楽器",
-  "description": "短いノイズ音。楽器・ジングル素材。",
+  "description": "短いノイズ音。",
   "tags": "楽器;ノイズ;ショート",
   "onomatopoeia": "ザーッ",
   "duration_sec": "0.329",
@@ -11458,7 +11458,7 @@
  {
   "file": "piroriro_rp_2.wav",
   "category": "楽器",
-  "description": "高めの短い電子音。楽器・ジングル素材。",
+  "description": "高めの短い電子音。",
   "tags": "楽器;電子音;ショート",
   "onomatopoeia": "ポーン",
   "duration_sec": "0.329",
@@ -11490,7 +11490,7 @@
  {
   "file": "aa.wav",
   "category": "楽器",
-  "description": "楽器・ジングル素材。",
+  "description": "短い音程のある楽器音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "アー",
   "duration_sec": "0.279",
@@ -11522,7 +11522,7 @@
  {
   "file": "u_voice_tone.wav",
   "category": "楽器",
-  "description": "楽器・ジングル素材。",
+  "description": "非常に短い音程のある楽器音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ポーン",
   "duration_sec": "0.066",
@@ -11554,7 +11554,7 @@
  {
   "file": "u_choichoi.wav",
   "category": "楽器",
-  "description": "短い打撃音。楽器・ジングル素材。",
+  "description": "短い打撃音。",
   "tags": "楽器;打撃;ショート",
   "onomatopoeia": "ドカッ",
   "duration_sec": "0.043",
@@ -11586,7 +11586,7 @@
  {
   "file": "u_takai.wav",
   "category": "楽器",
-  "description": "高めの短い音。楽器・ジングル素材。",
+  "description": "高めの短い音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ポーン",
   "duration_sec": "0.043",
@@ -11938,7 +11938,7 @@
  {
   "file": "deden.wav",
   "category": "楽器",
-  "description": "楽器・ジングル素材。",
+  "description": "低くこもった音が数回鳴る楽器音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "デデン",
   "duration_sec": "0.978",
@@ -11970,7 +11970,7 @@
  {
   "file": "ban_1.wav",
   "category": "楽器",
-  "description": "低め。楽器・ジングル素材。",
+  "description": "低めの打撃音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "バン",
   "duration_sec": "0.102",
@@ -12002,7 +12002,7 @@
  {
   "file": "ban_2.wav",
   "category": "楽器",
-  "description": "低め。楽器・ジングル素材。",
+  "description": "低めの打撃音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "バン",
   "duration_sec": "0.334",
@@ -12034,7 +12034,7 @@
  {
   "file": "ban_3.wav",
   "category": "楽器",
-  "description": "低め。楽器・ジングル素材。",
+  "description": "低めの打撃音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "バン",
   "duration_sec": "0.218",
@@ -12066,7 +12066,7 @@
  {
   "file": "pan_ja.wav",
   "category": "楽器",
-  "description": "明るい。楽器・ジングル素材。",
+  "description": "明るい打撃音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "パン",
   "duration_sec": "0.073",
@@ -12194,7 +12194,7 @@
  {
   "file": "pipin.wav",
   "category": "楽器",
-  "description": "楽器・ジングル素材。",
+  "description": "数回鳴る音程のある短い楽器音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ピピン",
   "duration_sec": "0.76",
@@ -12226,7 +12226,7 @@
  {
   "file": "pipin_2.wav",
   "category": "楽器",
-  "description": "楽器・ジングル素材。",
+  "description": "ゆっくり立ち上がる低めの音程のある音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ピピン",
   "duration_sec": "0.801",
@@ -12290,7 +12290,7 @@
  {
   "file": "bass_techno.wav",
   "category": "楽器",
-  "description": "テクノ風ベース音。楽器・ジングル素材。",
+  "description": "テクノ風ベース音。",
   "tags": "楽器;ベース;ショート",
   "onomatopoeia": "ブーン",
   "duration_sec": "0.448",
@@ -12322,7 +12322,7 @@
  {
   "file": "bass_techno_normal.wav",
   "category": "楽器",
-  "description": "テクノ風ベース音。楽器・ジングル素材。",
+  "description": "テクノ風ベース音。",
   "tags": "楽器;ベース;ショート",
   "onomatopoeia": "ブーン",
   "duration_sec": "0.384",
@@ -12578,7 +12578,7 @@
  {
   "file": "waiiu.wav",
   "category": "楽器",
-  "description": "高め。楽器・ジングル素材。",
+  "description": "高めの音程のある音。",
   "tags": "楽器;電子音;ショート",
   "onomatopoeia": "ワイーウ",
   "duration_sec": "0.906",
@@ -12610,7 +12610,7 @@
  {
   "file": "hikui_rara.wav",
   "category": "楽器",
-  "description": "低いララ。楽器・ジングル素材。",
+  "description": "低めの短い音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ララ",
   "duration_sec": "0.329",
@@ -12642,7 +12642,7 @@
  {
   "file": "hikui_rara_2.wav",
   "category": "楽器",
-  "description": "低いララ。楽器・ジングル素材。",
+  "description": "低めの短い音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ララ",
   "duration_sec": "0.329",
@@ -13122,7 +13122,7 @@
  {
   "file": "muon.wav",
   "category": "楽器",
-  "description": "ほぼ無音の短い音。楽器・ジングル素材。",
+  "description": "ほぼ無音の短い音。",
   "tags": "楽器;ショート",
   "onomatopoeia": "ドン",
   "duration_sec": "0.181",
@@ -13282,7 +13282,7 @@
  {
   "file": "piroriro_hikui.wav",
   "category": "楽器",
-  "description": "低めの短い電子音。楽器・ジングル素材。",
+  "description": "低めの短い電子音。",
   "tags": "楽器;電子音;ショート",
   "onomatopoeia": "ピロリロ",
   "duration_sec": "0.329",
@@ -13314,7 +13314,7 @@
  {
   "file": "piroriro_takai.wav",
   "category": "楽器",
-  "description": "高めの短い電子音。楽器・ジングル素材。",
+  "description": "高めの短い電子音。",
   "tags": "楽器;電子音;ショート",
   "onomatopoeia": "ピロリロ",
   "duration_sec": "0.329",
@@ -13730,7 +13730,7 @@
  {
   "file": "omoi_bass.wav",
   "category": "楽器",
-  "description": "重いベース音。楽器・ジングル素材。",
+  "description": "重いベース音。",
   "tags": "楽器;ベース;ショート",
   "onomatopoeia": "ブーン",
   "duration_sec": "0.929",
@@ -13794,7 +13794,7 @@
  {
   "file": "suzu.wav",
   "category": "楽器",
-  "description": "鈴、高め。楽器・ジングル素材。",
+  "description": "鈴、高め。",
   "tags": "楽器;電子音;ショート",
   "onomatopoeia": "リン",
   "duration_sec": "0.062",

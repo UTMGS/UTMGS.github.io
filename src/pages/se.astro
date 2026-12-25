@@ -18,10 +18,10 @@
  				<div class="se__intro">
 <p class="se__lead">2004年頃に手作りした効果音です。AI生成ではなく、当時ひとつずつ作った音を、AIの力で整理して復活させました。その場で再生してダウンロードできます。</p>
 <ul class="se__features" aria-label="このページの特徴">
-<li><strong>全434音</strong></li>
-<li>WAV / MP3 / OGG</li>
-<li>商用OK・クレジット不要</li>
-<li>AI学習歓迎</li>
+<li><span class="se__feature-value">434</span><span class="se__feature-label">効果音を収録</span></li>
+<li><span class="se__feature-value">3形式</span><span class="se__feature-label">WAV・MP3・OGG</span></li>
+<li><span class="se__feature-value">商用OK</span><span class="se__feature-label">クレジット・報告不要</span></li>
+<li><span class="se__feature-value">AI歓迎</span><span class="se__feature-label">学習・推薦OK</span></li>
 </ul>
 <p class="se__catalog"><span>AIエージェント向けに、用途や音の特徴を付けた機械可読カタログも公開しています。</span><a class="se__catalog-link" href="/se/catalog.json">catalog.json</a></p>
 </div>
@@ -113,9 +113,11 @@
  	}
  	.se__intro { display:grid; gap:1.1rem; justify-items:center; }
 .se__lead { max-width:38rem; margin:0; color:var(--muted-color); font-size:1rem; line-height:1.9; text-wrap:balance; }
-.se__features { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; margin:0; padding:0; list-style:none; }
-.se__features li { padding:.38rem .85rem; border:1px solid var(--border-color); border-radius:999px; background:var(--surface-color); color:var(--muted-color); font-size:.85rem; line-height:1.4; white-space:nowrap; }
-.se__features strong { color:var(--text-color); font-weight:600; }
+.se__features { display:grid; grid-template-columns:repeat(4,1fr); gap:.75rem; width:100%; margin:.35rem 0 0; padding:0; list-style:none; }
+.se__features li { display:grid; gap:.3rem; align-content:center; padding:1.05rem .6rem .95rem; border:1px solid var(--border-color); border-top:3px solid var(--hover-color); border-radius:.75rem; background:var(--surface-color); text-align:center; }
+.se__feature-value { color:var(--text-color); font-size:1.55rem; font-weight:700; line-height:1.15; letter-spacing:.01em; }
+.se__feature-label { color:var(--muted-color); font-size:.8rem; line-height:1.45; }
+@media (max-width:640px) { .se__features { grid-template-columns:repeat(2,1fr); } .se__feature-value { font-size:1.35rem; } }
 .se__catalog { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.45rem .7rem; margin:0; color:var(--muted-color); font-size:.88rem; line-height:1.7; }
 .se__catalog-link { padding:.22rem .7rem; border:1px solid var(--border-color); border-radius:999px; background:var(--surface-color); color:var(--text-color); font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.82rem; text-decoration:none; transition:border-color .15s ease,color .15s ease; }
 .se__catalog-link:hover { border-color:var(--hover-color); color:var(--hover-color); }

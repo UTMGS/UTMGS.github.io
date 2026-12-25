@@ -2,7 +2,7 @@
   {
     "file": "bright_noise_instrument_7s.wav",
     "category": "楽器",
-    "description": "明るいノイズっぽい繰り返す音（約6.9秒）。楽器・ジングルの素材に。",
+    "description": "明るいノイズ音。楽器・ジングル素材。",
     "tags": "楽器",
     "onomatopoeia": "",
     "duration_sec": "6.858",
@@ -34,7 +34,7 @@
   {
     "file": "footsteps_30s.wav",
     "category": "足音",
-    "description": "トントンと続く足音、約30秒のロング版。歩行シーンや環境音ループに。",
+    "description": "トントンと続く足音、ロング版。歩行シーンや環境音ループ。",
     "tags": "その他;ロング",
     "onomatopoeia": "トントン",
     "duration_sec": "30.298",
@@ -66,7 +66,7 @@
   {
     "file": "footsteps_30s_2.wav",
     "category": "足音",
-    "description": "トントンと続く足音、約30秒のロング版。歩行シーンや環境音ループに。",
+    "description": "トントンと続く足音、ロング版。歩行シーンや環境音ループ。",
     "tags": "その他;ロング",
     "onomatopoeia": "トントン",
     "duration_sec": "30.296",
@@ -98,7 +98,7 @@
   {
     "file": "ui_decide_low.wav",
     "category": "決定音",
-    "description": "低くこもった打撃的に減衰する単発の音（約1.1秒）。決定・選択のUI音に。",
+    "description": "低くこもった音。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "",
     "duration_sec": "1.086",
@@ -130,7 +130,7 @@
   {
     "file": "a_voice_tone.wav",
     "category": "その他",
-    "description": "ア。音程のある繰り返す音（約0.6秒）で、汎用の効果音に。",
+    "description": "アという声。汎用効果音。",
     "tags": "ショート;フリーサウンドの墓",
     "onomatopoeia": "",
     "duration_sec": "0.591",
@@ -162,7 +162,7 @@
   {
     "file": "a_voice_noise.wav",
     "category": "その他",
-    "description": "ア。ノイズっぽい繰り返す音（約0.8秒）で、汎用の効果音に。",
+    "description": "アという声。汎用効果音。",
     "tags": "ショート;フリーサウンドの墓",
     "onomatopoeia": "",
     "duration_sec": "0.759",
@@ -194,7 +194,7 @@
   {
     "file": "ame.wav",
     "category": "自然音",
-    "description": "ザーザー。雨音で、持続する音（約7.5秒）。雨の環境音に。",
+    "description": "ザーザーという雨音。雨の環境音。",
     "tags": "自然音",
     "onomatopoeia": "ザーザー",
     "duration_sec": "7.488",
@@ -226,7 +226,7 @@
   {
     "file": "ame1.wav",
     "category": "自然音",
-    "description": "ザーザー。雨音で、明るいノイズっぽい持続する音（約5.0秒）。雨の環境音に。",
+    "description": "ザーザーという雨音。雨の環境音。",
     "tags": "自然音",
     "onomatopoeia": "ザーザー",
     "duration_sec": "5.0",
@@ -258,7 +258,7 @@
   {
     "file": "aranami.wav",
     "category": "その他",
-    "description": "荒波の音。低めの繰り返し持続する音（約3.2秒）で、環境音ループに。",
+    "description": "低めの荒波。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "3.158",
@@ -290,7 +290,7 @@
   {
     "file": "footsteps_10.wav",
     "category": "足音",
-    "description": "トントンという足音（約1.0秒）。ノイズっぽい繰り返す音で、歩行シーンに。",
+    "description": "トントンという足音。歩行シーン。",
     "tags": "その他",
     "onomatopoeia": "トントン",
     "duration_sec": "1.0",
@@ -322,7 +322,7 @@
   {
     "file": "footsteps_2.wav",
     "category": "足音",
-    "description": "トントンという足音（約5.5秒）。低めの繰り返す音で、歩行シーンに。",
+    "description": "トントンという足音。歩行シーン。",
     "tags": "その他",
     "onomatopoeia": "トントン",
     "duration_sec": "5.453",
@@ -354,7 +354,7 @@
   {
     "file": "footsteps_3.wav",
     "category": "足音",
-    "description": "トントンという足音（約1.1秒）。低めの繰り返す音で、歩行シーンに。",
+    "description": "トントンという足音。歩行シーン。",
     "tags": "その他",
     "onomatopoeia": "トントン",
     "duration_sec": "1.12",
@@ -386,7 +386,7 @@
   {
     "file": "footsteps_4.wav",
     "category": "足音",
-    "description": "トントンという足音（約3.0秒）。ノイズっぽい繰り返す音で、歩行シーンに。",
+    "description": "トントンという足音。歩行シーン。",
     "tags": "その他",
     "onomatopoeia": "トントン",
     "duration_sec": "3.0",
@@ -418,7 +418,7 @@
   {
     "file": "footsteps_5.wav",
     "category": "足音",
-    "description": "トントンという足音（約1.0秒）。低めの数回鳴る音で、歩行シーンに。",
+    "description": "トントンという足音。歩行シーン。",
     "tags": "その他",
     "onomatopoeia": "トントン",
     "duration_sec": "1.0",
@@ -450,7 +450,7 @@
   {
     "file": "footsteps_6.wav",
     "category": "足音",
-    "description": "トントンという足音（約2.0秒）。数回鳴る音で、歩行シーンに。",
+    "description": "トントンという足音。歩行シーン。",
     "tags": "その他",
     "onomatopoeia": "トントン",
     "duration_sec": "2.0",
@@ -482,7 +482,7 @@
   {
     "file": "footsteps_10s.wav",
     "category": "足音",
-    "description": "トントンと続く足音、約10秒版。歩行シーンや環境音ループに。",
+    "description": "トントンと続く足音、ロング版。歩行シーンや環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "トントン",
     "duration_sec": "10.031",
@@ -514,7 +514,7 @@
   {
     "file": "footsteps_10s_2.wav",
     "category": "足音",
-    "description": "トントンと続く足音、約10秒版。歩行シーンや環境音ループに。",
+    "description": "トントンと続く足音、ロング版。歩行シーンや環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "トントン",
     "duration_sec": "10.005",
@@ -546,7 +546,7 @@
   {
     "file": "footsteps_7.wav",
     "category": "足音",
-    "description": "トントンという足音（約2.0秒）。低めの数回鳴る音で、歩行シーンに。",
+    "description": "トントンという足音。歩行シーン。",
     "tags": "その他",
     "onomatopoeia": "トントン",
     "duration_sec": "2.0",
@@ -578,7 +578,7 @@
   {
     "file": "footsteps_8.wav",
     "category": "足音",
-    "description": "トントンという足音（約0.5秒）。低めの数回鳴る音で、歩行シーンに。",
+    "description": "トントンという足音。歩行シーン。",
     "tags": "その他;ショート",
     "onomatopoeia": "トントン",
     "duration_sec": "0.493",
@@ -610,7 +610,7 @@
   {
     "file": "footsteps_9.wav",
     "category": "足音",
-    "description": "トントンという足音（約1.0秒）。低めの数回鳴る音で、歩行シーンに。",
+    "description": "トントンという足音。歩行シーン。",
     "tags": "その他",
     "onomatopoeia": "トントン",
     "duration_sec": "1.0",
@@ -642,7 +642,7 @@
   {
     "file": "asioto.wav",
     "category": "足音",
-    "description": "カツカツという足音（約3.6秒）。繰り返す低めの音で、歩行シーンに。",
+    "description": "カツカツという足音。歩行シーン。",
     "tags": "足音",
     "onomatopoeia": "カツカツ",
     "duration_sec": "3.6",
@@ -674,7 +674,7 @@
   {
     "file": "tone_low_023.wav",
     "category": "その他",
-    "description": "低くこもった音程のある音（約0.9秒）。重めのアクセントや汎用の効果音に。",
+    "description": "低くこもった音程のある音。重めのアクセントや汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.906",
@@ -706,7 +706,7 @@
   {
     "file": "tone_024.wav",
     "category": "その他",
-    "description": "音程のある短い音（約0.8秒）。汎用の効果音やアクセントに。",
+    "description": "音程のある短い音。汎用効果音やアクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.789",
@@ -738,7 +738,7 @@
   {
     "file": "tone_b_short.wav",
     "category": "楽器",
-    "description": "短い電子音っぽい数回鳴る音。楽器・ジングルの素材に。",
+    "description": "電子音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.329",
@@ -770,7 +770,7 @@
   {
     "file": "bachi.wav",
     "category": "決定音",
-    "description": "バチッ。ごく短い高めの単発の音で、決定・選択のUI音に。",
+    "description": "バチッ、高め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "バチッ",
     "duration_sec": "0.041",
@@ -802,7 +802,7 @@
   {
     "file": "bahu.wav",
     "category": "決定音",
-    "description": "バフッ。ごく短い低めの打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "バフッ、低め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "バフッ",
     "duration_sec": "0.1",
@@ -834,7 +834,7 @@
   {
     "file": "bashi.wav",
     "category": "その他",
-    "description": "バシッ。短い明るいノイズっぽい打撃的に減衰する単発の音で、単発のアクセントに。",
+    "description": "バシッ、明るい。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "ドン",
     "duration_sec": "0.273",
@@ -866,7 +866,7 @@
   {
     "file": "bashi2.wav",
     "category": "その他",
-    "description": "バシッ。短い明るいノイズっぽい数回鳴る音で、単発のアクセントに。",
+    "description": "バシッ、明るい。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "ドン",
     "duration_sec": "0.35",
@@ -898,7 +898,7 @@
   {
     "file": "basi.wav",
     "category": "攻撃音・破壊音",
-    "description": "バシッ。短い明るいノイズっぽい単発の音で、打撃・攻撃の演出に。",
+    "description": "バシッ、明るい。打撃・攻撃演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "ポカッ",
     "duration_sec": "0.189",
@@ -930,7 +930,7 @@
   {
     "file": "basi_2.wav",
     "category": "攻撃音・破壊音",
-    "description": "バシッ。短い明るいノイズっぽい打撃的に減衰する単発の音で、打撃・攻撃の演出に。",
+    "description": "バシッ、明るい。打撃・攻撃演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "ポカッ",
     "duration_sec": "0.25",
@@ -962,7 +962,7 @@
   {
     "file": "basi2.wav",
     "category": "その他",
-    "description": "バシッ。短いノイズっぽい単発の音で、打撃・攻撃の演出に。",
+    "description": "バシッ。打撃・攻撃演出。",
     "tags": "その他;ショート",
     "onomatopoeia": "ポカッ",
     "duration_sec": "0.381",
@@ -994,7 +994,7 @@
   {
     "file": "ambient_noise_loop_29s.wav",
     "category": "環境音",
-    "description": "ノイズっぽい繰り返し持続する音（約29秒）。環境音ループに。",
+    "description": "ノイズ音。環境音ループ。",
     "tags": "ロング;環境音",
     "onomatopoeia": "",
     "duration_sec": "28.577",
@@ -1026,7 +1026,7 @@
   {
     "file": "bi.wav",
     "category": "決定音",
-    "description": "ビッ。ごく短いノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "ビッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ビッ",
     "duration_sec": "0.071",
@@ -1058,7 +1058,7 @@
   {
     "file": "bishaguru.wav",
     "category": "機械音・発射音",
-    "description": "ビシャグルル。ノイズっぽい単発の音（約0.9秒）で、発射・機械の演出に。",
+    "description": "ビシャグルル。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ビシャグルル",
     "duration_sec": "0.877",
@@ -1090,7 +1090,7 @@
   {
     "file": "bishao.wav",
     "category": "機械音・発射音",
-    "description": "ビシャオ。ノイズっぽい単発の音（約0.9秒）で、発射・機械の演出に。",
+    "description": "ビシャオ。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ビシャオ",
     "duration_sec": "0.877",
@@ -1122,7 +1122,7 @@
   {
     "file": "bishon.wav",
     "category": "その他",
-    "description": "ビションの音。短い高めの単発の音で、汎用の効果音に。",
+    "description": "ビション、高め。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.373",
@@ -1154,7 +1154,7 @@
   {
     "file": "bo_hanabi.wav",
     "category": "機械音・発射音",
-    "description": "花火の音（ザー）。明るいノイズっぽい繰り返し持続する音（約3.0秒）で、発射・機械の演出に。",
+    "description": "花火の音（ザー）。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "ザー",
     "duration_sec": "3.0",
@@ -1186,7 +1186,7 @@
   {
     "file": "bogo.wav",
     "category": "決定音",
-    "description": "ボゴッ。ごく短い低めの単発の音で、決定・選択のUI音に。",
+    "description": "ボゴッ、低め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.088",
@@ -1218,7 +1218,7 @@
   {
     "file": "bokaan.wav",
     "category": "機械音・発射音",
-    "description": "中程度の爆発音。低めの数回鳴る音（約1.0秒）で、発射・機械の演出に。",
+    "description": "中程度の爆発音、低め。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "1.0",
@@ -1250,7 +1250,7 @@
   {
     "file": "bokaan_2.wav",
     "category": "機械音・発射音",
-    "description": "中程度の爆発音。低めの数回鳴る音（約1.1秒）で、発射・機械の演出に。",
+    "description": "中程度の爆発音、低め。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "1.069",
@@ -1282,7 +1282,7 @@
   {
     "file": "bokan.wav",
     "category": "機械音・発射音",
-    "description": "大砲のような音。短い打撃的に減衰する単発の音で、打撃・攻撃の演出に。",
+    "description": "大砲のような音。打撃・攻撃演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ポカッ",
     "duration_sec": "0.245",
@@ -1314,7 +1314,7 @@
   {
     "file": "bokan_2.wav",
     "category": "機械音・発射音",
-    "description": "大砲のような音。単発の音（約1.7秒）で、打撃・攻撃の演出に。",
+    "description": "大砲のような音。打撃・攻撃演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "ポカッ",
     "duration_sec": "1.741",
@@ -1346,7 +1346,7 @@
   {
     "file": "bokan_3.wav",
     "category": "機械音・発射音",
-    "description": "大砲のような音。ノイズっぽい数回鳴る音（約0.6秒）で、打撃・攻撃の演出に。",
+    "description": "大砲のような音。打撃・攻撃演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ポカッ",
     "duration_sec": "0.644",
@@ -1378,7 +1378,7 @@
   {
     "file": "bokan2.wav",
     "category": "攻撃音・破壊音",
-    "description": "ボカンの音。短いノイズっぽい数回鳴る音で、打撃・攻撃の演出に。",
+    "description": "ボカン。打撃・攻撃演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "ポカッ",
     "duration_sec": "0.259",
@@ -1410,7 +1410,7 @@
   {
     "file": "bokan2_2.wav",
     "category": "攻撃音・破壊音",
-    "description": "ボカンの音。ノイズっぽい打撃的に減衰する単発の音（約0.6秒）で、打撃・攻撃の演出に。",
+    "description": "ボカン。打撃・攻撃演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "ポカッ",
     "duration_sec": "0.612",
@@ -1442,7 +1442,7 @@
   {
     "file": "bone.wav",
     "category": "その他",
-    "description": "骨っぽい打撃。電子音っぽい数回鳴る音（約0.8秒）で、単発のアクセントに。",
+    "description": "骨のような打撃。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.809",
@@ -1474,7 +1474,7 @@
   {
     "file": "bonyobonyo.wav",
     "category": "その他",
-    "description": "ぼにょぼにょの音。打撃的に減衰する単発の音（約0.5秒）で、単発のアクセントに。",
+    "description": "ぼにょぼにょ。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.5",
@@ -1506,7 +1506,7 @@
   {
     "file": "bosu.wav",
     "category": "その他",
-    "description": "ボスッ。ごく短い単発の音で、汎用の効果音に。",
+    "description": "ボスッ。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.038",
@@ -1538,7 +1538,7 @@
   {
     "file": "bouhatei.wav",
     "category": "その他",
-    "description": "防波堤に当たる波の音。明るいノイズっぽい数回鳴る音（約6.0秒）で、環境音ループに。",
+    "description": "防波堤に当たる波の音。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "ザー",
     "duration_sec": "6.0",
@@ -1570,7 +1570,7 @@
   {
     "file": "bow.wav",
     "category": "その他",
-    "description": "バウッ。短い音程のある打撃的に減衰する単発の音で、単発のアクセントに。",
+    "description": "バウッ。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.261",
@@ -1602,7 +1602,7 @@
   {
     "file": "bubu.wav",
     "category": "その他",
-    "description": "ブブ。数回鳴る音（約0.5秒）で、単発のアクセントに。",
+    "description": "ブブ。単発アクセント。",
     "tags": "ショート;フリーサウンドの墓",
     "onomatopoeia": "ブブ",
     "duration_sec": "0.534",
@@ -1634,7 +1634,7 @@
   {
     "file": "bubu_2.wav",
     "category": "その他",
-    "description": "ブブ。電子音っぽい数回鳴る音（約1.0秒）で、汎用の効果音に。",
+    "description": "ブブ。汎用効果音。",
     "tags": "フリーサウンドの墓",
     "onomatopoeia": "ブブ",
     "duration_sec": "1.0",
@@ -1666,7 +1666,7 @@
   {
     "file": "buhii.wav",
     "category": "鳴き声・人の声",
-    "description": "ブヒー。高めの打撃的に減衰する単発の音（約1.0秒）で、鳴き声・声の演出に。",
+    "description": "ブヒー、高め。鳴き声・声演出。",
     "tags": "鳴き声・人の声",
     "onomatopoeia": "ブヒー",
     "duration_sec": "1.0",
@@ -1698,7 +1698,7 @@
   {
     "file": "bui.wav",
     "category": "決定音",
-    "description": "ブイッ。短い単発の音で、決定・選択のUI音に。",
+    "description": "ブイッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ブイッ",
     "duration_sec": "0.19",
@@ -1730,7 +1730,7 @@
   {
     "file": "buire.wav",
     "category": "決定音",
-    "description": "ブイッ（リバーブ付き）の音。短い単発の音で、決定・選択のUI音に。",
+    "description": "ブイッ（リバーブ付き）。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ブイッ",
     "duration_sec": "0.19",
@@ -1762,7 +1762,7 @@
   {
     "file": "bupyo.wav",
     "category": "決定音",
-    "description": "ブピョ。ごく短いノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "ブピョ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ブピョ",
     "duration_sec": "0.1",
@@ -1794,7 +1794,7 @@
   {
     "file": "bupyo2.wav",
     "category": "決定音",
-    "description": "ブピョ。ごく短いノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "ブピョ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ブピョ",
     "duration_sec": "0.1",
@@ -1826,7 +1826,7 @@
   {
     "file": "buuu.wav",
     "category": "決定音",
-    "description": "ブー。低めの打撃的に減衰する単発の音（約0.7秒）で、不正解・失敗の演出に。",
+    "description": "ブー、低め。不正解・失敗演出。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ブー",
     "duration_sec": "0.747",
@@ -1858,7 +1858,7 @@
   {
     "file": "buuu_2.wav",
     "category": "決定音",
-    "description": "ブー。短い低めの単発の音で、不正解・失敗の演出に。",
+    "description": "ブー、低め。不正解・失敗演出。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ブー",
     "duration_sec": "0.3",
@@ -1890,7 +1890,7 @@
   {
     "file": "buuu_3.wav",
     "category": "決定音",
-    "description": "ブー。短い低めの単発の音で、不正解・失敗の演出に。",
+    "description": "ブー、低め。不正解・失敗演出。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ブー",
     "duration_sec": "0.3",
@@ -1922,7 +1922,7 @@
   {
     "file": "buyobuyo.wav",
     "category": "決定音",
-    "description": "ブヨブヨの音。短いノイズっぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ブヨブヨ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.373",
@@ -1954,7 +1954,7 @@
   {
     "file": "buzz_tone_high.wav",
     "category": "楽器",
-    "description": "ピッという高めの電子音っぽい打撃的に減衰する単発の音（約0.5秒）。楽器・ジングルの素材に。",
+    "description": "高め電子音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.455",
@@ -1986,7 +1986,7 @@
   {
     "file": "byke.wav",
     "category": "その他",
-    "description": "バイクのような持続。ノイズっぽい持続する音（約6.0秒）で、環境音ループに。",
+    "description": "バイクのような持続。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "6.0",
@@ -2018,7 +2018,7 @@
   {
     "file": "bright_tone_ch.wav",
     "category": "楽器",
-    "description": "ピッという短い高めの電子音っぽい打撃的に減衰する単発の音。楽器・ジングルの素材に。",
+    "description": "高め電子音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.25",
@@ -2050,7 +2050,7 @@
   {
     "file": "cha.wav",
     "category": "決定音",
-    "description": "チャッ。ごく短い低めの打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "チャッ、低め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "チャッ",
     "duration_sec": "0.071",
@@ -2082,7 +2082,7 @@
   {
     "file": "cha2.wav",
     "category": "決定音",
-    "description": "チャッ。ごく短い単発の音で、決定・選択のUI音に。",
+    "description": "チャッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "チャッ",
     "duration_sec": "0.039",
@@ -2114,7 +2114,7 @@
   {
     "file": "chime_bell.wav",
     "category": "楽器",
-    "description": "チャイムの音。音程のある数回鳴る音（約5.0秒）で、通知・ベルの演出に。",
+    "description": "チャイム。通知・ベル演出。",
     "tags": "楽器",
     "onomatopoeia": "リーン",
     "duration_sec": "5.0",
@@ -2146,7 +2146,7 @@
   {
     "file": "chime_bell_long.wav",
     "category": "楽器",
-    "description": "チャイムの音。電子音っぽい繰り返し持続する音（約9.8秒）で、通知・ベルの演出に。",
+    "description": "チャイム。通知・ベル演出。",
     "tags": "楽器",
     "onomatopoeia": "リーン",
     "duration_sec": "9.798",
@@ -2178,7 +2178,7 @@
   {
     "file": "cho.wav",
     "category": "決定音",
-    "description": "チョッ。ごく短い音程のある打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "チョッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "チョッ",
     "duration_sec": "0.07",
@@ -2210,7 +2210,7 @@
   {
     "file": "chu.wav",
     "category": "鳴き声・人の声",
-    "description": "チュッ。短いノイズっぽい単発の音で、鳴き声・声の演出に。",
+    "description": "チュッ。鳴き声・声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "チュッ",
     "duration_sec": "0.157",
@@ -2242,7 +2242,7 @@
   {
     "file": "chu1.wav",
     "category": "決定音",
-    "description": "チュッ。ごく短い電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "チュッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "チュッ",
     "duration_sec": "0.102",
@@ -2274,7 +2274,7 @@
   {
     "file": "chu2.wav",
     "category": "鳴き声・人の声",
-    "description": "チュッ。短い低めの単発の音で、鳴き声・声の演出に。",
+    "description": "チュッ、低め。鳴き声・声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "チュッ",
     "duration_sec": "0.315",
@@ -2306,7 +2306,7 @@
   {
     "file": "chui.wav",
     "category": "鳴き声・人の声",
-    "description": "チュイ。ごく短いノイズっぽい単発の音で、鳴き声・声の演出に。",
+    "description": "チュイ。鳴き声・声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "チュイ",
     "duration_sec": "0.113",
@@ -2338,7 +2338,7 @@
   {
     "file": "chumimin.wav",
     "category": "機械音・発射音",
-    "description": "注射器で薬液を吸う感じ",
+    "description": "注射器で吸い上げるような音。機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "1.386",
@@ -2370,7 +2370,7 @@
   {
     "file": "clack.wav",
     "category": "その他",
-    "description": "カチッという打撃の音。ごく短いノイズっぽい打撃的に減衰する単発の音で、単発のアクセントに。",
+    "description": "カチッという打撃。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.126",
@@ -2402,7 +2402,7 @@
   {
     "file": "hand_clap.wav",
     "category": "楽器",
-    "description": "手拍子（クラップ）の音。短いノイズっぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "手拍子（クラップ）。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "パチパチ",
     "duration_sec": "0.289",
@@ -2434,7 +2434,7 @@
   {
     "file": "dadada.wav",
     "category": "その他",
-    "description": "ダダダ。短いノイズっぽい数回鳴る音で、汎用の効果音に。",
+    "description": "ダダダ。汎用効果音。",
     "tags": "ショート;フリーサウンドの墓",
     "onomatopoeia": "ダダダ",
     "duration_sec": "0.306",
@@ -2466,7 +2466,7 @@
   {
     "file": "dageki1.wav",
     "category": "攻撃音・破壊音",
-    "description": "打撃の音。短い低めの数回鳴る音で、攻撃・破壊の演出に。",
+    "description": "打撃、低め。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "ドン",
     "duration_sec": "0.407",
@@ -2498,7 +2498,7 @@
   {
     "file": "dan.wav",
     "category": "決定音",
-    "description": "ドンッ。ごく短いノイズっぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ドンッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ドン",
     "duration_sec": "0.094",
@@ -2530,7 +2530,7 @@
   {
     "file": "ui_decide_low_short.wav",
     "category": "決定音",
-    "description": "ドンというごく短い低くこもった打撃的に減衰する単発の音。決定・選択のUI音に。",
+    "description": "低くこもった音。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ドン",
     "duration_sec": "0.086",
@@ -2562,7 +2562,7 @@
   {
     "file": "denki.wav",
     "category": "攻撃音・破壊音",
-    "description": "電気の音（ザー）。明るいノイズっぽい繰り返し持続する音（約1.5秒）で、攻撃・破壊の演出に。",
+    "description": "電気の音（ザー）。攻撃・破壊演出。",
     "tags": "攻撃音・破壊音",
     "onomatopoeia": "ザー",
     "duration_sec": "1.488",
@@ -2594,7 +2594,7 @@
   {
     "file": "denki_2.wav",
     "category": "攻撃音・破壊音",
-    "description": "電気の音。明るいノイズっぽい数回鳴る音（約0.5秒）で、攻撃・破壊の演出に。",
+    "description": "電気、明るい。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "",
     "duration_sec": "0.5",
@@ -2626,7 +2626,7 @@
   {
     "file": "densha.wav",
     "category": "機械音・発射音",
-    "description": "電車の音。低くこもった繰り返し持続する音（約6.6秒）で、発射・機械の演出に。",
+    "description": "電車。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "6.643",
@@ -2658,7 +2658,7 @@
   {
     "file": "densha2.wav",
     "category": "機械音・発射音",
-    "description": "電車の音。低くこもった繰り返し持続する音（約6.4秒）で、発射・機械の演出に。",
+    "description": "電車。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "6.399",
@@ -2690,7 +2690,7 @@
   {
     "file": "denwa.wav",
     "category": "機械音・発射音",
-    "description": "プルルルという電話の着信音。電話・着信の演出に。",
+    "description": "プルルルという電話の着信音。電話・着信演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "プルルル",
     "duration_sec": "0.032",
@@ -2722,7 +2722,7 @@
   {
     "file": "ui_decide_low_repeat.wav",
     "category": "決定音",
-    "description": "ノイズっぽい数回鳴る音（約1.6秒）。決定・選択のUI音に。",
+    "description": "ノイズ音。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "",
     "duration_sec": "1.639",
@@ -2754,7 +2754,7 @@
   {
     "file": "ui_decide_low_repeat_short.wav",
     "category": "決定音",
-    "description": "ドンというノイズっぽい数回鳴る音（約0.6秒）。決定・選択のUI音に。",
+    "description": "ノイズ音。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ドン",
     "duration_sec": "0.639",
@@ -2786,7 +2786,7 @@
   {
     "file": "doeu.wav",
     "category": "決定音",
-    "description": "決定音。短いノイズっぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "決定音。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ドン",
     "duration_sec": "0.225",
@@ -2818,7 +2818,7 @@
   {
     "file": "dogu.wav",
     "category": "その他",
-    "description": "道具っぽい音。短いノイズっぽい数回鳴る音で、汎用の効果音に。",
+    "description": "道具のような音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.274",
@@ -2850,7 +2850,7 @@
   {
     "file": "doku.wav",
     "category": "その他",
-    "description": "毒の音。短い低めの単発の音で、汎用の効果音に。",
+    "description": "毒、低め。汎用効果音。",
     "tags": "ショート;フリーサウンドの墓",
     "onomatopoeia": "",
     "duration_sec": "0.189",
@@ -2882,7 +2882,7 @@
   {
     "file": "engine.wav",
     "category": "その他",
-    "description": "エンジンの音。低めの繰り返し持続する音（約3.6秒）で、環境音ループに。",
+    "description": "エンジン、低め。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "3.6",
@@ -2914,7 +2914,7 @@
   {
     "file": "fa.wav",
     "category": "決定音",
-    "description": "決定音。短い音程のある単発の音で、決定・選択のUI音に。",
+    "description": "決定音。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.244",
@@ -2946,7 +2946,7 @@
   {
     "file": "fan1.wav",
     "category": "その他",
-    "description": "ファンのような音。数回鳴る音（約2.1秒）で、汎用の効果音に。",
+    "description": "ファンのような音。汎用効果音。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "2.093",
@@ -2978,7 +2978,7 @@
   {
     "file": "fau.wav",
     "category": "決定音",
-    "description": "ファウ。短い電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "ファウ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ファウ",
     "duration_sec": "0.179",
@@ -3010,7 +3010,7 @@
   {
     "file": "fau2.wav",
     "category": "その他",
-    "description": "ファウの音。低めの繰り返し持続する音（約2.9秒）で、環境音ループに。",
+    "description": "ファウ、低め。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "2.856",
@@ -3042,7 +3042,7 @@
   {
     "file": "faufau.wav",
     "category": "決定音",
-    "description": "ファウファウの音。低めの打撃的に減衰する単発の音（約1.6秒）で、決定・選択のUI音に。",
+    "description": "ファウファウ、低め。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "",
     "duration_sec": "1.592",
@@ -3074,7 +3074,7 @@
   {
     "file": "faufau_2.wav",
     "category": "決定音",
-    "description": "ファウファウの音。低めの打撃的に減衰する単発の音（約0.6秒）で、決定・選択のUI音に。",
+    "description": "ファウファウ、低め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ドン",
     "duration_sec": "0.592",
@@ -3106,7 +3106,7 @@
   {
     "file": "fi.wav",
     "category": "決定音",
-    "description": "フィッ。短い電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "フィッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "フィッ",
     "duration_sec": "0.19",
@@ -3138,7 +3138,7 @@
   {
     "file": "fin.wav",
     "category": "攻撃音・破壊音",
-    "description": "フィンッ。ごく短い打撃的に減衰する単発の音で、攻撃・破壊の演出に。",
+    "description": "フィンッ。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "",
     "duration_sec": "0.1",
@@ -3170,7 +3170,7 @@
   {
     "file": "gao1.wav",
     "category": "その他",
-    "description": "ガオッ。数回鳴る音（約0.5秒）で、汎用の効果音に。",
+    "description": "ガオッ。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.528",
@@ -3202,7 +3202,7 @@
   {
     "file": "garagara.wav",
     "category": "その他",
-    "description": "ガラガラの音。電子音っぽい数回鳴る音（約2.0秒）で、演出のアクセントに。",
+    "description": "ガラガラ。演出のアクセント。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "1.977",
@@ -3234,7 +3234,7 @@
   {
     "file": "gasa.wav",
     "category": "決定音",
-    "description": "ガサッ。ごく短いノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "ガサッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ガサッ",
     "duration_sec": "0.115",
@@ -3266,7 +3266,7 @@
   {
     "file": "gasha.wav",
     "category": "その他",
-    "description": "ガシャッ。短い電子音っぽい単発の音で、汎用の効果音に。",
+    "description": "ガシャッ。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.407",
@@ -3298,7 +3298,7 @@
   {
     "file": "gashaaa.wav",
     "category": "その他",
-    "description": "ガシャー。短いノイズっぽい単発の音で、汎用の効果音に。",
+    "description": "ガシャー。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.229",
@@ -3330,7 +3330,7 @@
   {
     "file": "gashu.wav",
     "category": "決定音",
-    "description": "ガシュッ。ごく短いノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "ガシュッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ガシュッ",
     "duration_sec": "0.08",
@@ -3362,7 +3362,7 @@
   {
     "file": "gatu.wav",
     "category": "決定音",
-    "description": "ガッ。ごく短い打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ガッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ガッ",
     "duration_sec": "0.116",
@@ -3394,7 +3394,7 @@
   {
     "file": "gon.wav",
     "category": "その他",
-    "description": "ゴンッ。短い低めの打撃的に減衰する単発の音で、単発のアクセントに。",
+    "description": "ゴンッ、低め。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "ドン",
     "duration_sec": "0.338",
@@ -3426,7 +3426,7 @@
   {
     "file": "ambient_roar_loop_29s.wav",
     "category": "環境音",
-    "description": "ゴーッ。ノイズっぽい持続する音（約29秒）で、環境音ループに。",
+    "description": "ゴーッ。環境音ループ。",
     "tags": "ロング;環境音",
     "onomatopoeia": "",
     "duration_sec": "28.577",
@@ -3458,7 +3458,7 @@
   {
     "file": "ambient_roar_loop_29s_2.wav",
     "category": "環境音",
-    "description": "ゴーッ。ノイズっぽい持続する音（約29秒）で、環境音ループに。",
+    "description": "ゴーッ。環境音ループ。",
     "tags": "ロング;環境音",
     "onomatopoeia": "",
     "duration_sec": "28.577",
@@ -3490,7 +3490,7 @@
   {
     "file": "gubo.wav",
     "category": "鳴き声・人の声",
-    "description": "グボ。短い低めの単発の音で、鳴き声・声の演出に。",
+    "description": "グボ、低め。鳴き声・声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "グボ",
     "duration_sec": "0.237",
@@ -3522,7 +3522,7 @@
   {
     "file": "gun.wav",
     "category": "機械音・発射音",
-    "description": "銃の発射音 / 銃 / シューティングのザコ敵倒したときなど。",
+    "description": "銃の発射音。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "シューティング",
     "duration_sec": "0.402",
@@ -3554,7 +3554,7 @@
   {
     "file": "gun_2.wav",
     "category": "機械音・発射音",
-    "description": "銃の発射音 / 銃 / シューティングのザコ敵倒したときなど。",
+    "description": "銃の発射音。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "シューティング",
     "duration_sec": "0.473",
@@ -3586,7 +3586,7 @@
   {
     "file": "gun_3.wav",
     "category": "機械音・発射音",
-    "description": "銃の発射音 / 銃 / シューティングのザコ敵倒したときなど。",
+    "description": "銃の発射音。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "シューティング",
     "duration_sec": "0.534",
@@ -3618,7 +3618,7 @@
   {
     "file": "gun2.wav",
     "category": "機械音・発射音",
-    "description": "銃の発射音（ステレオ）",
+    "description": "銃の発射音（ステレオ）。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ステレオ",
     "duration_sec": "0.402",
@@ -3650,7 +3650,7 @@
   {
     "file": "gun2_2.wav",
     "category": "機械音・発射音",
-    "description": "銃の発射音（ステレオ）",
+    "description": "銃の発射音（ステレオ）。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ステレオ",
     "duration_sec": "0.527",
@@ -3682,7 +3682,7 @@
   {
     "file": "gun2_3.wav",
     "category": "機械音・発射音",
-    "description": "銃の発射音（ステレオ）",
+    "description": "銃の発射音（ステレオ）。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ステレオ",
     "duration_sec": "0.267",
@@ -3714,7 +3714,7 @@
   {
     "file": "guns2.wav",
     "category": "機械音・発射音",
-    "description": "銃の連射の音。数回鳴る音（約3.2秒）で、発射・機械の演出に。",
+    "description": "銃の連射。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "3.181",
@@ -3746,7 +3746,7 @@
   {
     "file": "guuu.wav",
     "category": "その他",
-    "description": "グーッ。低くこもった数回鳴る音（約3.0秒）で、汎用の効果音に。",
+    "description": "グーッ。汎用効果音。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "3.0",
@@ -3778,7 +3778,7 @@
   {
     "file": "guwa.wav",
     "category": "その他",
-    "description": "グワッ。短いノイズっぽい打撃的に減衰する単発の音で、単発のアクセントに。",
+    "description": "グワッ。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.266",
@@ -3810,7 +3810,7 @@
   {
     "file": "guzuguzu.wav",
     "category": "その他",
-    "description": "グズグズの音。数回鳴る音（約4.1秒）で、汎用の効果音に。",
+    "description": "グズグズ。汎用効果音。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "4.087",
@@ -3842,7 +3842,7 @@
   {
     "file": "gya2.wav",
     "category": "決定音",
-    "description": "ギャー。ごく短い単発の音で、決定・選択のUI音に。",
+    "description": "ギャー。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ギャー",
     "duration_sec": "0.067",
@@ -3874,7 +3874,7 @@
   {
     "file": "haetataki.wav",
     "category": "その他",
-    "description": "ハエたたきの音。ごく短いノイズっぽい打撃的に減衰する単発の音で、単発のアクセントに。",
+    "description": "ハエたたき。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.134",
@@ -3906,7 +3906,7 @@
   {
     "file": "hagaru.wav",
     "category": "その他",
-    "description": "剥がれるような音。持続する音（約1.5秒）で、演出のアクセントに。",
+    "description": "剥がれるような音。演出のアクセント。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "1.5",
@@ -3938,7 +3938,7 @@
   {
     "file": "hanabi_ambient_loop_29s.wav",
     "category": "環境音",
-    "description": "花火の音。低めの繰り返す音（約29秒）で、環境音ループに。",
+    "description": "花火、低め。環境音ループ。",
     "tags": "ロング;環境音",
     "onomatopoeia": "",
     "duration_sec": "28.577",
@@ -3970,7 +3970,7 @@
   {
     "file": "heart.wav",
     "category": "その他",
-    "description": "心臓の鼓動の音。低くこもった数回鳴る音（約15.5秒）で、緊張感のある場面に。",
+    "description": "心拍音。緊張感のある場面に。",
     "tags": "その他;ロング",
     "onomatopoeia": "ドクン",
     "duration_sec": "15.5",
@@ -4002,7 +4002,7 @@
   {
     "file": "heri.wav",
     "category": "その他",
-    "description": "ヘリコプター。電子音っぽい繰り返す音（約2.0秒）で、汎用の効果音に。",
+    "description": "ヘリコプター風の音。汎用効果音。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "2.0",
@@ -4034,7 +4034,7 @@
   {
     "file": "hihat_closed_03f.wav",
     "category": "楽器",
-    "description": "ハイハット（クローズ）っぽい音。短い高めの電子音っぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "ハイハット（クローズ）風。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.257",
@@ -4066,7 +4066,7 @@
   {
     "file": "hihat_closed_15b.wav",
     "category": "楽器",
-    "description": "ハイハット（クローズ）っぽい音。ごく短い明るいノイズっぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "ハイハット（クローズ）風。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.098",
@@ -4098,7 +4098,7 @@
   {
     "file": "hihat_open_03j.wav",
     "category": "楽器",
-    "description": "ハイハット（オープン）っぽい音。短い明るいノイズっぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "ハイハット（オープン）風。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.386",
@@ -4130,7 +4130,7 @@
   {
     "file": "hihat_open_06b.wav",
     "category": "楽器",
-    "description": "ハイハット（オープン）っぽい音。明るいノイズっぽい打撃的に減衰する単発の音（約0.5秒）で、楽器・ジングルの素材に。",
+    "description": "ハイハット（オープン）風。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.473",
@@ -4162,7 +4162,7 @@
   {
     "file": "hihat_open_09g.wav",
     "category": "楽器",
-    "description": "ハイハット（オープン）っぽい音。短い明るいノイズっぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "ハイハット（オープン）風。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.165",
@@ -4194,7 +4194,7 @@
   {
     "file": "hihat_open_12a.wav",
     "category": "楽器",
-    "description": "ハイハット（オープン）っぽい音。短い明るいノイズっぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "ハイハット（オープン）風。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.291",
@@ -4226,7 +4226,7 @@
   {
     "file": "hihat_open_15j.wav",
     "category": "楽器",
-    "description": "ハイハット（オープン）っぽい音。短い明るいノイズっぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "ハイハット（オープン）風。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.363",
@@ -4258,7 +4258,7 @@
   {
     "file": "hiko.wav",
     "category": "鳴き声・人の声",
-    "description": "ヒコ。短い高めの数回鳴る音で、鳴き声・声の演出に。",
+    "description": "ヒコ、高め。鳴き声・声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "ヒコ",
     "duration_sec": "0.305",
@@ -4290,7 +4290,7 @@
   {
     "file": "hikouki.wav",
     "category": "機械音・発射音",
-    "description": "飛行機の音。低めの持続する音（約3.2秒）で、乗り物の演出に。",
+    "description": "飛行機、低め。乗り物演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "3.25",
@@ -4322,7 +4322,7 @@
   {
     "file": "himei_f.wav",
     "category": "鳴き声・人の声",
-    "description": "悲鳴の音。音程のある単発の音（約1.0秒）で、鳴き声・声の演出に。",
+    "description": "悲鳴。鳴き声・声演出。",
     "tags": "鳴き声・人の声",
     "onomatopoeia": "キーン",
     "duration_sec": "1.0",
@@ -4354,7 +4354,7 @@
   {
     "file": "hoi.wav",
     "category": "決定音",
-    "description": "ほい。ごく短いノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "ほい。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.096",
@@ -4386,7 +4386,7 @@
   {
     "file": "honou.wav",
     "category": "機械音・発射音",
-    "description": "炎の音。低めの繰り返し持続する音（約2.0秒）で、炎の演出に。",
+    "description": "炎、低め。炎演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "2.0",
@@ -4418,7 +4418,7 @@
   {
     "file": "honou2.wav",
     "category": "機械音・発射音",
-    "description": "炎の音。低くこもった繰り返し持続する音（約2.0秒）で、炎の演出に。",
+    "description": "炎。炎演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "2.0",
@@ -4450,7 +4450,7 @@
   {
     "file": "honou3.wav",
     "category": "機械音・発射音",
-    "description": "炎の音。低めの繰り返し持続する音（約2.0秒）で、炎の演出に。",
+    "description": "炎、低め。炎演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "2.0",
@@ -4482,7 +4482,7 @@
   {
     "file": "hoyo.wav",
     "category": "その他",
-    "description": "ホヨッ。低めの数回鳴る音（約0.6秒）で、汎用の効果音に。",
+    "description": "ホヨッ、低め。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.61",
@@ -4514,7 +4514,7 @@
   {
     "file": "hyupa.wav",
     "category": "決定音",
-    "description": "ヒュパッ。短い低めの数回鳴る音で、決定・選択のUI音に。",
+    "description": "ヒュパッ、低め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ヒュパッ",
     "duration_sec": "0.2",
@@ -4546,7 +4546,7 @@
   {
     "file": "hyupa2.wav",
     "category": "機械音・発射音",
-    "description": "ヒュパ。ごく短い低くこもった単発の音で、発射・機械の演出に。",
+    "description": "ヒュパ。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ヒュパ",
     "duration_sec": "0.071",
@@ -4578,7 +4578,7 @@
   {
     "file": "ambient_noise_loop_29s_2.wav",
     "category": "環境音",
-    "description": "ノイズっぽい繰り返し持続する音（約29秒）。環境音ループに。",
+    "description": "ノイズ音。環境音ループ。",
     "tags": "ロング;環境音",
     "onomatopoeia": "",
     "duration_sec": "28.577",
@@ -4610,7 +4610,7 @@
   {
     "file": "ambient_noise_loop_28s.wav",
     "category": "環境音",
-    "description": "ノイズっぽい繰り返し持続する音（約28秒）。環境音ループに。",
+    "description": "ノイズ音。環境音ループ。",
     "tags": "ロング;環境音",
     "onomatopoeia": "",
     "duration_sec": "28.298",
@@ -4642,7 +4642,7 @@
   {
     "file": "ii.wav",
     "category": "鳴き声・人の声",
-    "description": "イー。短いノイズっぽい打撃的に減衰する単発の音で、鳴き声・声の演出に。",
+    "description": "イー。鳴き声・声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "イー",
     "duration_sec": "0.373",
@@ -4674,7 +4674,7 @@
   {
     "file": "inago.wav",
     "category": "その他",
-    "description": "イナゴの音。ノイズっぽい繰り返し持続する音（約1.0秒）で、演出のアクセントに。",
+    "description": "イナゴ。演出のアクセント。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "1.0",
@@ -4706,7 +4706,7 @@
   {
     "file": "electronic_tone_iwiw.wav",
     "category": "その他",
-    "description": "ごく短い電子音っぽい単発の音。汎用の効果音に。",
+    "description": "電子音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.125",
@@ -4738,7 +4738,7 @@
   {
     "file": "ja.wav",
     "category": "決定音",
-    "description": "ジャッ。ごく短い電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "ジャッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ジャッ",
     "duration_sec": "0.126",
@@ -4770,7 +4770,7 @@
   {
     "file": "jakupan.wav",
     "category": "攻撃音・破壊音",
-    "description": "弱いパンチの音。ごく短い音程のある打撃的に減衰する単発の音で、攻撃・破壊の演出に。",
+    "description": "弱いパンチ。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "",
     "duration_sec": "0.081",
@@ -4802,7 +4802,7 @@
   {
     "file": "ambient_low_loop_29s.wav",
     "category": "環境音",
-    "description": "低くこもった繰り返し持続する音（約29秒）。環境音ループに。",
+    "description": "低くこもった音。環境音ループ。",
     "tags": "ロング;環境音",
     "onomatopoeia": "",
     "duration_sec": "28.577",
@@ -4834,7 +4834,7 @@
   {
     "file": "jururu.wav",
     "category": "その他",
-    "description": "ジュルルの音。ノイズっぽい単発の音（約0.5秒）で、汎用の効果音に。",
+    "description": "ジュルル。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.528",
@@ -4866,7 +4866,7 @@
   {
     "file": "hit_noise_short.wav",
     "category": "その他",
-    "description": "短いノイズっぽい打撃的に減衰する単発の音。単発のアクセントに。",
+    "description": "ノイズ音。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.168",
@@ -4898,7 +4898,7 @@
   {
     "file": "kaeru.wav",
     "category": "自然音",
-    "description": "カエル。短い数回鳴る音で、自然・環境音に。",
+    "description": "カエル。自然・環境音。",
     "tags": "ショート;自然音",
     "onomatopoeia": "カエル",
     "duration_sec": "0.332",
@@ -4930,7 +4930,7 @@
   {
     "file": "kaichou.wav",
     "category": "鳴き声・人の声",
-    "description": "怪鳥の音。短い音程のある単発の音で、鳴き声・声の演出に。",
+    "description": "鳥の鳴き声風。鳴き声・声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "",
     "duration_sec": "0.285",
@@ -4962,7 +4962,7 @@
   {
     "file": "kaichou2.wav",
     "category": "鳴き声・人の声",
-    "description": "怪鳥の音。短い音程のある単発の音で、鳴き声・声の演出に。",
+    "description": "鳥の鳴き声風。鳴き声・声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "",
     "duration_sec": "0.285",
@@ -4993,8 +4993,8 @@
   },
   {
     "file": "kamera.wav",
-    "category": "自然音",
-    "description": "カメラっぽい音。ごく短いノイズっぽい単発の音で、撮影・カメラの演出に。",
+    "category": "その他",
+    "description": "カメラのシャッター風。撮影演出。",
     "tags": "ショート;自然音",
     "onomatopoeia": "",
     "duration_sec": "0.091",
@@ -5026,7 +5026,7 @@
   {
     "file": "kaminari.wav",
     "category": "自然音",
-    "description": "ゴロゴロ。雷の音で、低めの打撃的に減衰する単発の音（約1.0秒）。雷の演出に。",
+    "description": "ゴロゴロ、低め。雷演出。",
     "tags": "自然音",
     "onomatopoeia": "ゴロゴロ",
     "duration_sec": "1.005",
@@ -5058,7 +5058,7 @@
   {
     "file": "kan.wav",
     "category": "その他",
-    "description": "カンッ。ごく短いノイズっぽい打撃的に減衰する単発の音で、単発のアクセントに。",
+    "description": "カンッ。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.085",
@@ -5090,7 +5090,7 @@
   {
     "file": "kansei.wav",
     "category": "その他",
-    "description": "歓声の音。ノイズっぽい持続する音（約3.7秒）で、環境音ループに。",
+    "description": "歓声。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "3.744",
@@ -5122,7 +5122,7 @@
   {
     "file": "kaze.wav",
     "category": "攻撃音・破壊音",
-    "description": "風 / 剣が風を切る音",
+    "description": "剣が風を切る音。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "ヒューヒュー",
     "duration_sec": "0.136",
@@ -5154,7 +5154,7 @@
   {
     "file": "kaze2.wav",
     "category": "自然音",
-    "description": "風２の音（ヒューヒュー）。数回鳴る音（約3.0秒）で、風の環境音に。",
+    "description": "風２の音（ヒューヒュー）。風の環境音。",
     "tags": "自然音",
     "onomatopoeia": "ヒューヒュー",
     "duration_sec": "3.01",
@@ -5186,7 +5186,7 @@
   {
     "file": "ketai.wav",
     "category": "機械音・発射音",
-    "description": "携帯の着信音風。低くこもった数回鳴る音（約3.0秒）で、発射・機械の演出に。",
+    "description": "着信音風の電子音。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "3.0",
@@ -5218,7 +5218,7 @@
   {
     "file": "ki_doar.wav",
     "category": "その他",
-    "description": "木のドアっぽい音。ノイズっぽい繰り返し持続する音（約2.0秒）で、環境音ループに。",
+    "description": "木のドア風。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "2.0",
@@ -5250,7 +5250,7 @@
   {
     "file": "kick_05f.wav",
     "category": "楽器",
-    "description": "キックドラムっぽい低音。短い低くこもった打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "短い音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ドン",
     "duration_sec": "0.318",
@@ -5282,7 +5282,7 @@
   {
     "file": "kick_11c.wav",
     "category": "楽器",
-    "description": "キックドラムっぽい低音。短い低くこもった打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "短い音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ドン",
     "duration_sec": "0.302",
@@ -5314,7 +5314,7 @@
   {
     "file": "kick_11d.wav",
     "category": "楽器",
-    "description": "キックドラムっぽい低音。短い低くこもった単発の音で、楽器・ジングルの素材に。",
+    "description": "短い音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.383",
@@ -5346,7 +5346,7 @@
   {
     "file": "kick_11g.wav",
     "category": "楽器",
-    "description": "キックドラムっぽい低音。短い低くこもった打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "短い音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ドン",
     "duration_sec": "0.252",
@@ -5378,7 +5378,7 @@
   {
     "file": "kick_14g.wav",
     "category": "楽器",
-    "description": "キックドラムっぽい低音。ごく短い低くこもった単発の音で、楽器・ジングルの素材に。",
+    "description": "短い音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.129",
@@ -5410,7 +5410,7 @@
   {
     "file": "kick_14j.wav",
     "category": "楽器",
-    "description": "キックドラムっぽい低音。短い低くこもった打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "短い音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ドン",
     "duration_sec": "0.253",
@@ -5442,7 +5442,7 @@
   {
     "file": "kick_23k.wav",
     "category": "楽器",
-    "description": "キックドラムっぽい低音。短い低くこもった数回鳴る音で、楽器・ジングルの素材に。",
+    "description": "短い音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ドン",
     "duration_sec": "0.344",
@@ -5474,7 +5474,7 @@
   {
     "file": "kiiin.wav",
     "category": "機械音・発射音",
-    "description": "キーン。明るいノイズっぽい持続する音（約2.0秒）で、発射・機械の演出に。",
+    "description": "キーン、明るい。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "キーン",
     "duration_sec": "2.0",
@@ -5506,7 +5506,7 @@
   {
     "file": "kiiin2.wav",
     "category": "機械音・発射音",
-    "description": "キーン。明るいノイズっぽい持続する音（約2.0秒）で、発射・機械の演出に。",
+    "description": "キーン、明るい。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "キーン",
     "duration_sec": "2.0",
@@ -5538,7 +5538,7 @@
   {
     "file": "kikai.wav",
     "category": "決定音",
-    "description": "機械の音。ごく短い明るいノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "機械、明るい。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.094",
@@ -5570,7 +5570,7 @@
   {
     "file": "kikai2.wav",
     "category": "その他",
-    "description": "機械の音。高めの電子音っぽい繰り返す音（約0.7秒）で、汎用の効果音に。",
+    "description": "機械、高め。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "キーン",
     "duration_sec": "0.679",
@@ -5602,7 +5602,7 @@
   {
     "file": "kikaiashi.wav",
     "category": "足音",
-    "description": "機械の足音。ノイズっぽい持続する音（約2.3秒）で、環境音ループに。",
+    "description": "機械の足音。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "ザー",
     "duration_sec": "2.293",
@@ -5634,7 +5634,7 @@
   {
     "file": "kin.wav",
     "category": "機械音・発射音",
-    "description": "キーン。火打石を叩いたような音",
+    "description": "キーン。火打石を叩いたような音。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "キーン",
     "duration_sec": "0.386",
@@ -5666,7 +5666,7 @@
   {
     "file": "kin_2.wav",
     "category": "機械音・発射音",
-    "description": "キーン。火打石を叩いたような音",
+    "description": "キーン。火打石を叩いたような音。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "キーン",
     "duration_sec": "0.072",
@@ -5698,7 +5698,7 @@
   {
     "file": "hit_noise_short_2.wav",
     "category": "その他",
-    "description": "短いノイズっぽい打撃的に減衰する単発の音。単発のアクセントに。",
+    "description": "ノイズ音。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.306",
@@ -5730,7 +5730,7 @@
   {
     "file": "hit_noise_short_3.wav",
     "category": "その他",
-    "description": "短いノイズっぽい打撃的に減衰する単発の音。単発のアクセントに。",
+    "description": "ノイズ音。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.337",
@@ -5762,7 +5762,7 @@
   {
     "file": "hit_noise_short_4.wav",
     "category": "その他",
-    "description": "短いノイズっぽい打撃的に減衰する単発の音。単発のアクセントに。",
+    "description": "ノイズ音。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.343",
@@ -5794,7 +5794,7 @@
   {
     "file": "koke.wav",
     "category": "鳴き声・人の声",
-    "description": "コケッ。高めの数回鳴る音（約2.0秒）で、鳴き声・声の演出に。",
+    "description": "コケッ、高め。鳴き声・声演出。",
     "tags": "鳴き声・人の声",
     "onomatopoeia": "コケッ",
     "duration_sec": "2.0",
@@ -5826,7 +5826,7 @@
   {
     "file": "kon.wav",
     "category": "その他",
-    "description": "コンッ。ごく短い電子音っぽい打撃的に減衰する単発の音で、単発のアクセントに。",
+    "description": "コンッ。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.141",
@@ -5858,7 +5858,7 @@
   {
     "file": "ui_decide_low_kon1.wav",
     "category": "決定音",
-    "description": "低くこもった打撃的に減衰する単発の音（約1.1秒）。決定・選択のUI音に。",
+    "description": "低くこもった音。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "",
     "duration_sec": "1.094",
@@ -5890,7 +5890,7 @@
   {
     "file": "ui_decide_low_kon1_short.wav",
     "category": "決定音",
-    "description": "ごく短い低くこもった打撃的に減衰する単発の音。決定・選択のUI音に。",
+    "description": "低くこもった音。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.094",
@@ -5922,7 +5922,7 @@
   {
     "file": "kougekipoi.wav",
     "category": "その他",
-    "description": "攻撃っぽい音。明るいノイズっぽい単発の音（約0.5秒）で、汎用の効果音に。",
+    "description": "攻撃風、明るい。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.468",
@@ -5954,7 +5954,7 @@
   {
     "file": "koumori.wav",
     "category": "鳴き声・人の声",
-    "description": "コウモリ。短いノイズっぽい数回鳴る音で、鳴き声・声の演出に。",
+    "description": "コウモリ。鳴き声・声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "コウモリ",
     "duration_sec": "0.213",
@@ -5986,7 +5986,7 @@
   {
     "file": "kubo.wav",
     "category": "その他",
-    "description": "クボッ。ごく短い単発の音で、汎用の効果音に。",
+    "description": "クボッ。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.035",
@@ -6018,7 +6018,7 @@
   {
     "file": "kya.wav",
     "category": "決定音",
-    "description": "キャッ。ごく短いノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "キャッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "キャッ",
     "duration_sec": "0.044",
@@ -6050,7 +6050,7 @@
   {
     "file": "ui_decide_kyo2.wav",
     "category": "決定音",
-    "description": "キョッ。電子音っぽい打撃的に減衰する単発の音（約1.1秒）で、決定・選択のUI音に。",
+    "description": "キョッ。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "",
     "duration_sec": "1.067",
@@ -6082,7 +6082,7 @@
   {
     "file": "ui_decide_kyo2_short.wav",
     "category": "決定音",
-    "description": "キョッ。ごく短い電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "キョッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.067",
@@ -6114,7 +6114,7 @@
   {
     "file": "ui_decide_kyop.wav",
     "category": "決定音",
-    "description": "キョプッ。高めの電子音っぽい打撃的に減衰する単発の音（約1.2秒）で、決定・選択のUI音に。",
+    "description": "キョプッ、高め。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "",
     "duration_sec": "1.212",
@@ -6146,7 +6146,7 @@
   {
     "file": "ui_decide_kyop_short.wav",
     "category": "決定音",
-    "description": "キョプッ。短い高めの電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "キョプッ、高め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.212",
@@ -6178,7 +6178,7 @@
   {
     "file": "kyu.wav",
     "category": "決定音",
-    "description": "キュッ。ごく短い単発の音で、決定・選択のUI音に。",
+    "description": "キュッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "キュッ",
     "duration_sec": "0.088",
@@ -6210,7 +6210,7 @@
   {
     "file": "kyu1.wav",
     "category": "決定音",
-    "description": "キュッ。高めの打撃的に減衰する単発の音（約1.1秒）で、決定・選択のUI音に。",
+    "description": "キュッ、高め。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "キュッ",
     "duration_sec": "1.103",
@@ -6242,7 +6242,7 @@
   {
     "file": "kyu1_2.wav",
     "category": "決定音",
-    "description": "キュッ。ごく短いノイズっぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "キュッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "キュッ",
     "duration_sec": "0.103",
@@ -6274,7 +6274,7 @@
   {
     "file": "kyu2.wav",
     "category": "決定音",
-    "description": "キュッ。高めの電子音っぽい打撃的に減衰する単発の音（約1.1秒）で、決定・選択のUI音に。",
+    "description": "キュッ、高め。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "キュッ",
     "duration_sec": "1.085",
@@ -6306,7 +6306,7 @@
   {
     "file": "kyu2_2.wav",
     "category": "決定音",
-    "description": "キュッ。ごく短い高めの電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "キュッ、高め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "キュッ",
     "duration_sec": "0.085",
@@ -6338,7 +6338,7 @@
   {
     "file": "ui_decide_kyuko.wav",
     "category": "決定音",
-    "description": "キュコッ。音程のある単発の音（約1.2秒）で、決定・選択のUI音に。",
+    "description": "キュコッ。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "",
     "duration_sec": "1.234",
@@ -6370,7 +6370,7 @@
   {
     "file": "ui_decide_kyuko_short.wav",
     "category": "決定音",
-    "description": "キュコッ。短い音程のある単発の音で、決定・選択のUI音に。",
+    "description": "キュコッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.234",
@@ -6402,7 +6402,7 @@
   {
     "file": "kyupa.wav",
     "category": "決定音",
-    "description": "キュパ。ごく短いノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "キュパ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "キュパ",
     "duration_sec": "0.107",
@@ -6434,7 +6434,7 @@
   {
     "file": "lighter.wav",
     "category": "その他",
-    "description": "ライター。ごく短い明るいノイズっぽい単発の音で、汎用の効果音に。",
+    "description": "ライター、明るい。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.103",
@@ -6466,7 +6466,7 @@
   {
     "file": "machine_gun.wav",
     "category": "機械音・発射音",
-    "description": "マシンガン。電子音っぽい繰り返し持続する音（約2.0秒）で、発射・機械の演出に。",
+    "description": "マシンガン。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "マシンガン",
     "duration_sec": "2.0",
@@ -6498,7 +6498,7 @@
   {
     "file": "machine_gun2.wav",
     "category": "機械音・発射音",
-    "description": "マシンガン。低めの数回鳴る音（約1.0秒）で、発射・機械の演出に。",
+    "description": "マシンガン、低め。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "マシンガン",
     "duration_sec": "1.0",
@@ -6530,7 +6530,7 @@
   {
     "file": "merimeri.wav",
     "category": "その他",
-    "description": "メリメリの音。ノイズっぽい数回鳴る音（約0.7秒）で、汎用の効果音に。",
+    "description": "メリメリ。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.657",
@@ -6562,7 +6562,7 @@
   {
     "file": "mezamasi.wav",
     "category": "機械音・発射音",
-    "description": "目覚し時計の音（キーン）。高めの電子音っぽい繰り返し持続する音（約5.0秒）で、発射・機械の演出に。",
+    "description": "目覚し時計の音（キーン）。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "キーン",
     "duration_sec": "5.0",
@@ -6594,7 +6594,7 @@
   {
     "file": "mi.wav",
     "category": "鳴き声・人の声",
-    "description": "ミー。ノイズっぽい単発の音（約0.6秒）で、鳴き声・声の演出に。",
+    "description": "ミー。鳴き声・声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "ミー",
     "duration_sec": "0.565",
@@ -6626,7 +6626,7 @@
   {
     "file": "long_mix_1m16s.mp3",
     "category": "その他",
-    "description": "約1分16秒の長いミックス音。繰り返す音が続くロング素材で、演出や環境音の土台に。",
+    "description": "長いミックス音。演出や環境音の土台。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "",
@@ -6658,7 +6658,7 @@
   {
     "file": "ui_decide_low_mo1.wav",
     "category": "決定音",
-    "description": "低くこもった打撃的に減衰する単発の音（約1.1秒）。決定・選択のUI音に。",
+    "description": "低くこもった音。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "",
     "duration_sec": "1.079",
@@ -6690,7 +6690,7 @@
   {
     "file": "ui_decide_low_mo1_short.wav",
     "category": "決定音",
-    "description": "ごく短い低くこもった打撃的に減衰する単発の音。決定・選択のUI音に。",
+    "description": "低くこもった音。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.079",
@@ -6722,7 +6722,7 @@
   {
     "file": "instrument_tone_module6_12.wav",
     "category": "楽器",
-    "description": "電子音っぽい打撃的に減衰する単発の音（約3.1秒）。楽器・ジングルの素材に。",
+    "description": "電子音。楽器・ジングル素材。",
     "tags": "楽器",
     "onomatopoeia": "",
     "duration_sec": "3.135",
@@ -6754,7 +6754,7 @@
   {
     "file": "mokin.wav",
     "category": "決定音",
-    "description": "木琴の音（ピッ）。ごく短い高めの電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "木琴風の電子音。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.027",
@@ -6786,7 +6786,7 @@
   {
     "file": "mokkin.wav",
     "category": "決定音",
-    "description": "木琴の音。ごく短い高めの電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "木琴風の電子音。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.048",
@@ -6818,7 +6818,7 @@
   {
     "file": "mokkkin.wav",
     "category": "決定音",
-    "description": "木琴の音。ごく短い電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "木琴風の電子音。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.084",
@@ -6850,7 +6850,7 @@
   {
     "file": "muchi.wav",
     "category": "その他",
-    "description": "鞭の音。短い明るいノイズっぽい単発の音で、汎用の効果音に。",
+    "description": "鞭、明るい。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.34",
@@ -6882,7 +6882,7 @@
   {
     "file": "muchi2.wav",
     "category": "その他",
-    "description": "鞭の音。ごく短い単発の音で、汎用の効果音に。",
+    "description": "鞭。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.144",
@@ -6914,7 +6914,7 @@
   {
     "file": "myu.wav",
     "category": "その他",
-    "description": "ミュッ。ごく短い明るいノイズっぽい打撃的に減衰する単発の音で、単発のアクセントに。",
+    "description": "ミュッ、明るい。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.058",
@@ -6946,7 +6946,7 @@
   {
     "file": "myui.wav",
     "category": "決定音",
-    "description": "ミュイ。ごく短い明るいノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "ミュイ、明るい。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ミュイ",
     "duration_sec": "0.142",
@@ -6978,7 +6978,7 @@
   {
     "file": "nagarebosi.wav",
     "category": "その他",
-    "description": "流れ星の音。高めの電子音っぽい繰り返し持続する音（約2.5秒）で、流れ星の演出に。",
+    "description": "流れ星、高め。流れ星演出。",
     "tags": "その他",
     "onomatopoeia": "ザー",
     "duration_sec": "2.5",
@@ -7010,7 +7010,7 @@
   {
     "file": "nami.wav",
     "category": "その他",
-    "description": "波の音。明るいノイズっぽい持続する音（約6.0秒）で、波の環境音に。",
+    "description": "波の音。波の環境音。",
     "tags": "その他",
     "onomatopoeia": "ザザーン",
     "duration_sec": "6.0",
@@ -7042,7 +7042,7 @@
   {
     "file": "nami2.wav",
     "category": "その他",
-    "description": "波の音。明るいノイズっぽい持続する音（約3.0秒）で、波の環境音に。",
+    "description": "波の音。波の環境音。",
     "tags": "その他",
     "onomatopoeia": "ザザーン",
     "duration_sec": "3.0",
@@ -7074,7 +7074,7 @@
   {
     "file": "nami4.wav",
     "category": "その他",
-    "description": "波の音。明るいノイズっぽい持続する音（約6.0秒）で、波の環境音に。",
+    "description": "波の音。波の環境音。",
     "tags": "その他",
     "onomatopoeia": "ザザーン",
     "duration_sec": "6.0",
@@ -7106,7 +7106,7 @@
   {
     "file": "neko.wav",
     "category": "鳴き声・人の声",
-    "description": "猫の音（ニャー）。高めの持続する音（約2.0秒）で、猫の鳴き声の演出に。",
+    "description": "猫の音（ニャー）。猫の鳴き声演出。",
     "tags": "鳴き声・人の声",
     "onomatopoeia": "ニャー",
     "duration_sec": "2.0",
@@ -7138,7 +7138,7 @@
   {
     "file": "nezumi.wav",
     "category": "鳴き声・人の声",
-    "description": "ネズミ。音程のある繰り返す音（約1.0秒）で、鳴き声・声の演出に。",
+    "description": "ネズミ。鳴き声・声演出。",
     "tags": "鳴き声・人の声",
     "onomatopoeia": "ネズミ",
     "duration_sec": "1.0",
@@ -7170,7 +7170,7 @@
   {
     "file": "nihonkaihuyu.wav",
     "category": "その他",
-    "description": "日本海の冬の風と波の音。電子音っぽい持続する音（約5.0秒）で、環境音ループに。",
+    "description": "日本海の冬の風と波の音。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "5.0",
@@ -7202,7 +7202,7 @@
   {
     "file": "nya.wav",
     "category": "鳴き声・人の声",
-    "description": "ニャー。単発の音（約0.5秒）で、鳴き声・声の演出に。",
+    "description": "ニャー。鳴き声・声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "ニャー",
     "duration_sec": "0.521",
@@ -7234,7 +7234,7 @@
   {
     "file": "nyo.wav",
     "category": "その他",
-    "description": "ニョッ。電子音っぽい数回鳴る音（約1.3秒）で、汎用の効果音に。",
+    "description": "ニョッ。汎用効果音。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "1.347",
@@ -7266,7 +7266,7 @@
   {
     "file": "slashed_voice.wav",
     "category": "その他",
-    "description": "斬られたときの声。うぉぅ",
+    "description": "斬られたときの声。うぉぅ。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.312",
@@ -7298,7 +7298,7 @@
   {
     "file": "open_hihat_25.wav",
     "category": "楽器",
-    "description": "オープンハイハットっぽい音。短い高めの電子音っぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "オープンハイハット風。高め。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.25",
@@ -7330,7 +7330,7 @@
   {
     "file": "machine_tone_short.wav",
     "category": "機械音・発射音",
-    "description": "ピッというごく短い電子音っぽい打撃的に減衰する単発の音。発射・機械の演出に。",
+    "description": "ピッ。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.127",
@@ -7362,7 +7362,7 @@
   {
     "file": "crowd_shout.wav",
     "category": "その他",
-    "description": "大勢が一斉に声をあげる",
+    "description": "大勢の歓声。汎用効果音。",
     "tags": "その他",
     "onomatopoeia": "クイズ",
     "duration_sec": "1.102",
@@ -7394,7 +7394,7 @@
   {
     "file": "otoge.wav",
     "category": "決定音",
-    "description": "ゲームの決定音風。ごく短い数回鳴る音で、決定・選択のUI音に。",
+    "description": "ゲームの決定音風。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ゲーム",
     "duration_sec": "0.142",
@@ -7426,7 +7426,7 @@
   {
     "file": "pop_noise_short.wav",
     "category": "その他",
-    "description": "ごく短いノイズっぽい打撃的に減衰する単発の音。単発のアクセントに。",
+    "description": "ノイズ音。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.132",
@@ -7458,7 +7458,7 @@
   {
     "file": "pachi.wav",
     "category": "その他",
-    "description": "パチッ。ごく短いノイズっぽい打撃的に減衰する単発の音で、単発のアクセントに。",
+    "description": "パチッ。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.113",
@@ -7490,7 +7490,7 @@
   {
     "file": "pan.wav",
     "category": "機械音・発射音",
-    "description": "パン。電子音っぽい打撃的に減衰する単発の音（約0.6秒）で、発射・機械の演出に。",
+    "description": "パン。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "パン",
     "duration_sec": "0.572",
@@ -7522,7 +7522,7 @@
   {
     "file": "pan2.wav",
     "category": "機械音・発射音",
-    "description": "パン。打撃的に減衰する単発の音（約0.5秒）で、発射・機械の演出に。",
+    "description": "パン。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "パン",
     "duration_sec": "0.527",
@@ -7554,7 +7554,7 @@
   {
     "file": "pan3.wav",
     "category": "機械音・発射音",
-    "description": "パーン。打撃的に減衰する単発の音（約0.5秒）で、発射・機械の演出に。",
+    "description": "パーン。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "パーン",
     "duration_sec": "0.527",
@@ -7586,7 +7586,7 @@
   {
     "file": "patapata.wav",
     "category": "その他",
-    "description": "パタパタの音。ノイズっぽい繰り返す音（約1.5秒）で、汎用の効果音に。",
+    "description": "パタパタ。汎用効果音。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "1.504",
@@ -7618,7 +7618,7 @@
   {
     "file": "patu.wav",
     "category": "決定音",
-    "description": "パッ。短いノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "パッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "パッ",
     "duration_sec": "0.267",
@@ -7650,7 +7650,7 @@
   {
     "file": "pi.wav",
     "category": "決定音",
-    "description": "ピッ。高めの電子音っぽい打撃的に減衰する単発の音（約1.1秒）で、決定・選択のUI音に。",
+    "description": "ピッ、高め。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "ピッ",
     "duration_sec": "1.061",
@@ -7682,7 +7682,7 @@
   {
     "file": "pi_2.wav",
     "category": "決定音",
-    "description": "ピッ。ごく短い高めの電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ピッ、高め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.061",
@@ -7714,7 +7714,7 @@
   {
     "file": "pi_3.wav",
     "category": "決定音",
-    "description": "ピッ。ごく短い電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "ピッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.079",
@@ -7746,7 +7746,7 @@
   {
     "file": "pi_4.wav",
     "category": "決定音",
-    "description": "ピッ。ごく短い電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ピッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.1",
@@ -7778,7 +7778,7 @@
   {
     "file": "pikabu.wav",
     "category": "決定音",
-    "description": "ピカブ。短い音程のある単発の音で、決定・選択のUI音に。",
+    "description": "ピカブ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ピカブ",
     "duration_sec": "0.192",
@@ -7810,7 +7810,7 @@
   {
     "file": "piko.wav",
     "category": "決定音",
-    "description": "ビコン / ピコッ。ごく短い電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "ビコン / ピコッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ビコン",
     "duration_sec": "0.138",
@@ -7842,7 +7842,7 @@
   {
     "file": "piko_2.wav",
     "category": "決定音",
-    "description": "ビコン / ピコッ。短い電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ビコン / ピコッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ビコン",
     "duration_sec": "0.152",
@@ -7874,7 +7874,7 @@
   {
     "file": "pikoon.wav",
     "category": "決定音",
-    "description": "正解音。ピコーン。短い電子音っぽい単発の音で、正解・成功の演出に。",
+    "description": "正解音。ピコーン。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ピコーン",
     "duration_sec": "0.3",
@@ -7906,7 +7906,7 @@
   {
     "file": "pikoon2.wav",
     "category": "決定音",
-    "description": "ピコーン。短い電子音っぽい単発の音で、正解・成功の演出に。",
+    "description": "ピコーン。正解・成功演出。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ピコーン",
     "duration_sec": "0.3",
@@ -7938,7 +7938,7 @@
   {
     "file": "pikopiko.wav",
     "category": "機械音・発射音",
-    "description": "ピコピコ。ごく短い低めの打撃的に減衰する単発の音で、発射・機械の演出に。",
+    "description": "ピコピコ、低め。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ピコピコ",
     "duration_sec": "0.086",
@@ -7970,7 +7970,7 @@
   {
     "file": "pikopiko_2.wav",
     "category": "機械音・発射音",
-    "description": "ピコピコ。低めの持続する音（約1.0秒）で、発射・機械の演出に。",
+    "description": "ピコピコ、低め。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "ピコピコ",
     "duration_sec": "1.0",
@@ -8002,7 +8002,7 @@
   {
     "file": "pingpong.wav",
     "category": "決定音",
-    "description": "ピンポンの音。短い打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ピンポン。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.163",
@@ -8034,7 +8034,7 @@
   {
     "file": "pishun.wav",
     "category": "機械音・発射音",
-    "description": "ピシュン。短いノイズっぽい単発の音で、発射・機械の演出に。",
+    "description": "ピシュン。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ピシュン",
     "duration_sec": "0.202",
@@ -8066,7 +8066,7 @@
   {
     "file": "pisi.wav",
     "category": "決定音",
-    "description": "ぴしっ。ごく短い明るいノイズっぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ぴしっ、明るい。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.093",
@@ -8098,7 +8098,7 @@
   {
     "file": "po.wav",
     "category": "決定音",
-    "description": "ポッ。ごく短い電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ポッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ポッ",
     "duration_sec": "0.1",
@@ -8130,7 +8130,7 @@
   {
     "file": "po1.wav",
     "category": "決定音",
-    "description": "ポッ。音程のある打撃的に減衰する単発の音（約1.1秒）で、決定・選択のUI音に。",
+    "description": "ポッ。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "ポッ",
     "duration_sec": "1.073",
@@ -8162,7 +8162,7 @@
   {
     "file": "po1_2.wav",
     "category": "決定音",
-    "description": "ポッ。ごく短い音程のある打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ポッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ポッ",
     "duration_sec": "0.073",
@@ -8194,7 +8194,7 @@
   {
     "file": "po2.wav",
     "category": "決定音",
-    "description": "ポ。ごく短い電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ポ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.045",
@@ -8226,7 +8226,7 @@
   {
     "file": "ui_decide_poa1.wav",
     "category": "決定音",
-    "description": "音程のある打撃的に減衰する単発の音（約1.1秒）。決定・選択のUI音に。",
+    "description": "音程のある音。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "",
     "duration_sec": "1.078",
@@ -8258,7 +8258,7 @@
   {
     "file": "ui_decide_poa1_short.wav",
     "category": "決定音",
-    "description": "ごく短い音程のある打撃的に減衰する単発の音。決定・選択のUI音に。",
+    "description": "音程のある音。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.078",
@@ -8290,7 +8290,7 @@
   {
     "file": "poi.wav",
     "category": "決定音",
-    "description": "ポイッ。ごく短い高めの電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ポイッ、高め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ポイッ",
     "duration_sec": "0.101",
@@ -8322,7 +8322,7 @@
   {
     "file": "poi2.wav",
     "category": "決定音",
-    "description": "ポイッ。短い電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "ポイッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ポイッ",
     "duration_sec": "0.19",
@@ -8354,7 +8354,7 @@
   {
     "file": "poi2re.wav",
     "category": "決定音",
-    "description": "ポイッ２（リバーブ付き）の音。短い電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "ポイッ２（リバーブ付き）。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ポイッ",
     "duration_sec": "0.19",
@@ -8386,7 +8386,7 @@
   {
     "file": "poire.wav",
     "category": "決定音",
-    "description": "ポイッ（リバーブ付き）の音。ごく短い高めの電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "ポイッ（リバーブ付き）。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ポイッ",
     "duration_sec": "0.101",
@@ -8418,7 +8418,7 @@
   {
     "file": "poka.wav",
     "category": "決定音",
-    "description": "ぽかっ。短い音程のある打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ぽかっ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ぽかっ",
     "duration_sec": "0.152",
@@ -8450,7 +8450,7 @@
   {
     "file": "poka1.wav",
     "category": "決定音",
-    "description": "ぽかっ。ごく短い音程のある単発の音で、決定・選択のUI音に。",
+    "description": "ぽかっ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ぽかっ",
     "duration_sec": "0.149",
@@ -8482,7 +8482,7 @@
   {
     "file": "poka2.wav",
     "category": "決定音",
-    "description": "ぽかっ。ごく短い単発の音で、決定・選択のUI音に。",
+    "description": "ぽかっ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ぽかっ",
     "duration_sec": "0.073",
@@ -8514,7 +8514,7 @@
   {
     "file": "poka3.wav",
     "category": "決定音",
-    "description": "ぽかっ。ごく短いノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "ぽかっ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ぽかっ",
     "duration_sec": "0.037",
@@ -8546,7 +8546,7 @@
   {
     "file": "pokan.wav",
     "category": "決定音",
-    "description": "ぽかんの音。ごく短い電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ぽかん。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.063",
@@ -8578,7 +8578,7 @@
   {
     "file": "poko.wav",
     "category": "決定音",
-    "description": "ぽこっ。ごく短い音程のある打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ぽこっ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "",
     "duration_sec": "0.131",
@@ -8610,7 +8610,7 @@
   {
     "file": "pon.wav",
     "category": "決定音",
-    "description": "ポンッ。ごく短い電子音っぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ポンッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ポンッ",
     "duration_sec": "0.07",
@@ -8642,7 +8642,7 @@
   {
     "file": "pon2.wav",
     "category": "決定音",
-    "description": "ポンッ。短い電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "ポンッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ポンッ",
     "duration_sec": "0.157",
@@ -8674,7 +8674,7 @@
   {
     "file": "pow_up.wav",
     "category": "その他",
-    "description": "パワーアップの音。電子音っぽい持続する音（約1.0秒）で、演出のアクセントに。",
+    "description": "パワーアップ。演出のアクセント。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "1.0",
@@ -8706,7 +8706,7 @@
   {
     "file": "poyon2.wav",
     "category": "その他",
-    "description": "ポヨンの音。ごく短いノイズっぽい単発の音で、汎用の効果音に。",
+    "description": "ポヨン。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.021",
@@ -8738,7 +8738,7 @@
   {
     "file": "pop_noise_short_2.wav",
     "category": "その他",
-    "description": "短いノイズっぽい打撃的に減衰する単発の音。単発のアクセントに。",
+    "description": "ノイズ音。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.282",
@@ -8770,7 +8770,7 @@
   {
     "file": "pop_noise_short_3.wav",
     "category": "その他",
-    "description": "短いノイズっぽい打撃的に減衰する単発の音。単発のアクセントに。",
+    "description": "ノイズ音。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.261",
@@ -8802,7 +8802,7 @@
   {
     "file": "pop_noise_short_4.wav",
     "category": "その他",
-    "description": "短いノイズっぽい打撃的に減衰する単発の音。単発のアクセントに。",
+    "description": "ノイズ音。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.259",
@@ -8834,7 +8834,7 @@
   {
     "file": "pop_noise_short_5.wav",
     "category": "その他",
-    "description": "短いノイズっぽい打撃的に減衰する単発の音。単発のアクセントに。",
+    "description": "ノイズ音。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.259",
@@ -8866,7 +8866,7 @@
   {
     "file": "pui.wav",
     "category": "決定音",
-    "description": "プイッ。ごく短い高めの打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "プイッ、高め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "プイッ",
     "duration_sec": "0.1",
@@ -8898,7 +8898,7 @@
   {
     "file": "puni.wav",
     "category": "決定音",
-    "description": "プニッ。ごく短い高めの打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "プニッ、高め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "プニッ",
     "duration_sec": "0.1",
@@ -8930,7 +8930,7 @@
   {
     "file": "ratman.wav",
     "category": "その他",
-    "description": "ラットマンっぽい音。短いノイズっぽい単発の音で、汎用の効果音に。",
+    "description": "低めの短いノイズ音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.402",
@@ -8962,7 +8962,7 @@
   {
     "file": "reji.wav",
     "category": "その他",
-    "description": "レジ。ごく短いノイズっぽい単発の音で、購入・入手の演出に。",
+    "description": "レジ。購入・入手演出。",
     "tags": "その他;ショート",
     "onomatopoeia": "チャリン",
     "duration_sec": "0.033",
@@ -8994,7 +8994,7 @@
   {
     "file": "rimshot_10v.wav",
     "category": "楽器",
-    "description": "リムショットっぽい音。短い電子音っぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "リムショット風。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.285",
@@ -9026,7 +9026,7 @@
   {
     "file": "rimshot_21d.wav",
     "category": "楽器",
-    "description": "リムショットっぽい音。ごく短いノイズっぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "リムショット風。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.094",
@@ -9058,7 +9058,7 @@
   {
     "file": "robo200.wav",
     "category": "その他",
-    "description": "ロボットの音。繰り返す音（約1.0秒）で、機械の演出に。",
+    "description": "ロボット。機械演出。",
     "tags": "その他;ショート",
     "onomatopoeia": "ウィーン",
     "duration_sec": "0.965",
@@ -9090,7 +9090,7 @@
   {
     "file": "robo300.wav",
     "category": "その他",
-    "description": "ロボットの音。繰り返す音（約1.0秒）で、機械の演出に。",
+    "description": "ロボット。機械演出。",
     "tags": "その他;ショート",
     "onomatopoeia": "ウィーン",
     "duration_sec": "0.965",
@@ -9122,7 +9122,7 @@
   {
     "file": "robo400.wav",
     "category": "その他",
-    "description": "ロボットの音。繰り返す音（約1.0秒）で、機械の演出に。",
+    "description": "ロボット。機械演出。",
     "tags": "その他;ショート",
     "onomatopoeia": "ウィーン",
     "duration_sec": "0.965",
@@ -9154,7 +9154,7 @@
   {
     "file": "robo500.wav",
     "category": "その他",
-    "description": "ロボットの音。繰り返す音（約1.0秒）で、機械の演出に。",
+    "description": "ロボット。機械演出。",
     "tags": "その他;ショート",
     "onomatopoeia": "ウィーン",
     "duration_sec": "0.965",
@@ -9186,7 +9186,7 @@
   {
     "file": "robo600.wav",
     "category": "その他",
-    "description": "ロボットの音。低めの繰り返す音（約1.0秒）で、機械の演出に。",
+    "description": "ロボット、低め。機械演出。",
     "tags": "その他;ショート",
     "onomatopoeia": "ウィーン",
     "duration_sec": "0.965",
@@ -9218,7 +9218,7 @@
   {
     "file": "robo700.wav",
     "category": "その他",
-    "description": "ロボットの音。繰り返す音（約1.0秒）で、機械の演出に。",
+    "description": "ロボット。機械演出。",
     "tags": "その他;ショート",
     "onomatopoeia": "ウィーン",
     "duration_sec": "0.965",
@@ -9250,7 +9250,7 @@
   {
     "file": "robo800.wav",
     "category": "その他",
-    "description": "ロボットの音。繰り返す音（約1.0秒）で、機械の演出に。",
+    "description": "ロボット。機械演出。",
     "tags": "その他;ショート",
     "onomatopoeia": "ウィーン",
     "duration_sec": "0.965",
@@ -9282,7 +9282,7 @@
   {
     "file": "robo900.wav",
     "category": "その他",
-    "description": "ロボットの音。繰り返す音（約1.0秒）で、機械の演出に。",
+    "description": "ロボット。機械演出。",
     "tags": "その他;ショート",
     "onomatopoeia": "ウィーン",
     "duration_sec": "0.965",
@@ -9314,7 +9314,7 @@
   {
     "file": "robotto.wav",
     "category": "その他",
-    "description": "ロボットの音。繰り返す音（約1.0秒）で、汎用の効果音に。",
+    "description": "ロボット。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.965",
@@ -9346,7 +9346,7 @@
   {
     "file": "short_high_tone.wav",
     "category": "その他",
-    "description": "ピッというごく短い高めの電子音っぽい単発の音。汎用の効果音に。",
+    "description": "高め電子音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.027",
@@ -9378,7 +9378,7 @@
   {
     "file": "short_noise_high.wav",
     "category": "その他",
-    "description": "ごく短いノイズっぽい単発の音。汎用の効果音に。",
+    "description": "ノイズ音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.129",
@@ -9410,7 +9410,7 @@
   {
     "file": "short_hit_high.wav",
     "category": "その他",
-    "description": "ピッというごく短いノイズっぽい打撃的に減衰する単発の音。単発のアクセントに。",
+    "description": "ノイズ音。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.093",
@@ -9442,7 +9442,7 @@
   {
     "file": "sairen1.wav",
     "category": "その他",
-    "description": "サイレンの音。電子音っぽい繰り返し持続する音（約9.5秒）で、環境音ループに。",
+    "description": "サイレン。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "9.5",
@@ -9474,7 +9474,7 @@
   {
     "file": "sairen2.wav",
     "category": "その他",
-    "description": "サイレンの音。数回鳴る音（約15.6秒）で、環境音ループに。",
+    "description": "サイレン。環境音ループ。",
     "tags": "その他;ロング",
     "onomatopoeia": "",
     "duration_sec": "15.6",
@@ -9506,7 +9506,7 @@
   {
     "file": "scratch1_5.wav",
     "category": "その他",
-    "description": "引っかく音。短い単発の音で、汎用の効果音に。",
+    "description": "引っかく音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.206",
@@ -9538,7 +9538,7 @@
   {
     "file": "scratch1.wav",
     "category": "その他",
-    "description": "引っかく音。ごく短い電子音っぽい単発の音で、汎用の効果音に。",
+    "description": "引っかく音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.101",
@@ -9570,7 +9570,7 @@
   {
     "file": "scratch2_5.wav",
     "category": "その他",
-    "description": "引っかく音。短いノイズっぽい単発の音で、汎用の効果音に。",
+    "description": "引っかく音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.209",
@@ -9602,7 +9602,7 @@
   {
     "file": "scratch2.wav",
     "category": "その他",
-    "description": "引っかく音。ごく短い高めの電子音っぽい単発の音で、汎用の効果音に。",
+    "description": "引っかく音、高め。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.109",
@@ -9634,7 +9634,7 @@
   {
     "file": "scratch3.wav",
     "category": "その他",
-    "description": "引っかく音。ごく短い高めの電子音っぽい単発の音で、汎用の効果音に。",
+    "description": "引っかく音、高め。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.105",
@@ -9666,7 +9666,7 @@
   {
     "file": "scratch4.wav",
     "category": "その他",
-    "description": "引っかく音。短い単発の音で、汎用の効果音に。",
+    "description": "引っかく音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.206",
@@ -9698,7 +9698,7 @@
   {
     "file": "scratch5.wav",
     "category": "その他",
-    "description": "引っかく音。短いノイズっぽい単発の音で、汎用の効果音に。",
+    "description": "引っかく音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.202",
@@ -9730,7 +9730,7 @@
   {
     "file": "scratch_long.wav",
     "category": "その他",
-    "description": "引っかく音。ノイズっぽい繰り返し持続する音（約5.5秒）で、環境音ループに。",
+    "description": "引っかく音。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "5.515",
@@ -9762,7 +9762,7 @@
   {
     "file": "snare_drum_5010.wav",
     "category": "楽器",
-    "description": "スネアドラムっぽい音。明るいノイズっぽい打撃的に減衰する単発の音（約0.5秒）で、楽器・ジングルの素材に。",
+    "description": "スネアドラム風、明るい。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ドン",
     "duration_sec": "0.5",
@@ -9794,7 +9794,7 @@
   {
     "file": "shi.wav",
     "category": "決定音",
-    "description": "シャッ。ごく短いノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "シャッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "シャッ",
     "duration_sec": "0.08",
@@ -9826,7 +9826,7 @@
   {
     "file": "shu.wav",
     "category": "決定音",
-    "description": "シュッ。短いノイズっぽい打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "シュッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "シュッ",
     "duration_sec": "0.209",
@@ -9858,7 +9858,7 @@
   {
     "file": "shu_2.wav",
     "category": "決定音",
-    "description": "シュッ。ごく短い低めの単発の音で、決定・選択のUI音に。",
+    "description": "シュッ、低め。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "シュッ",
     "duration_sec": "0.088",
@@ -9890,7 +9890,7 @@
   {
     "file": "shu2.wav",
     "category": "その他",
-    "description": "シュッ。数回鳴る音（約0.5秒）で、汎用の効果音に。",
+    "description": "シュッ。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "シュッ",
     "duration_sec": "0.521",
@@ -9922,7 +9922,7 @@
   {
     "file": "shu3.wav",
     "category": "その他",
-    "description": "シュッ。音程のある繰り返す音（約1.0秒）で、汎用の効果音に。",
+    "description": "シュッ。汎用効果音。",
     "tags": "その他",
     "onomatopoeia": "シュッ",
     "duration_sec": "1.042",
@@ -9954,7 +9954,7 @@
   {
     "file": "sinpi.wav",
     "category": "その他",
-    "description": "キラーンという高めの電子音っぽい持続する音（約2.5秒）。魔法・神秘的な演出に。",
+    "description": "高め電子音。魔法・神秘的な演出。",
     "tags": "その他",
     "onomatopoeia": "キラーン",
     "duration_sec": "2.503",
@@ -9986,7 +9986,7 @@
   {
     "file": "sinpi2.wav",
     "category": "決定音",
-    "description": "キラーンというごく短いノイズっぽい単発の音。魔法・神秘的な演出に。",
+    "description": "ノイズ音。魔法・神秘的な演出。",
     "tags": "ショート;決定音",
     "onomatopoeia": "キラーン",
     "duration_sec": "0.034",
@@ -10018,7 +10018,7 @@
   {
     "file": "sinpi3.wav",
     "category": "機械音・発射音",
-    "description": "キラーンというごく短い高めの電子音っぽい単発の音。魔法・神秘的な演出に。",
+    "description": "高め電子音。魔法・神秘的な演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "キラーン",
     "duration_sec": "0.139",
@@ -10050,7 +10050,7 @@
   {
     "file": "sinpi4.wav",
     "category": "その他",
-    "description": "神秘的な音。ノイズっぽい単発の音（約0.6秒）で、魔法・神秘的な演出に。",
+    "description": "神秘的な音。魔法・神秘的な演出。",
     "tags": "その他;ショート",
     "onomatopoeia": "キラーン",
     "duration_sec": "0.625",
@@ -10082,7 +10082,7 @@
   {
     "file": "sinpi5.wav",
     "category": "その他",
-    "description": "神秘的な音。ノイズっぽい単発の音（約0.6秒）で、魔法・神秘的な演出に。",
+    "description": "神秘的な音。魔法・神秘的な演出。",
     "tags": "その他;ショート",
     "onomatopoeia": "キラーン",
     "duration_sec": "0.625",
@@ -10114,7 +10114,7 @@
   {
     "file": "snare_13d.wav",
     "category": "楽器",
-    "description": "スネアっぽい音。ごく短い電子音っぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "スネア風。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ドン",
     "duration_sec": "0.111",
@@ -10146,7 +10146,7 @@
   {
     "file": "snare_16n.wav",
     "category": "楽器",
-    "description": "スネアっぽい音。短い電子音っぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "スネア風。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.322",
@@ -10178,7 +10178,7 @@
   {
     "file": "snare_22a.wav",
     "category": "楽器",
-    "description": "スネアっぽい音。短い明るいノイズっぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "スネア風、明るい。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.251",
@@ -10210,7 +10210,7 @@
   {
     "file": "snare_ord_r38.wav",
     "category": "楽器",
-    "description": "スネアっぽい音。電子音っぽい繰り返す音（約1.4秒）で、楽器・ジングルの素材に。",
+    "description": "スネア風。楽器・ジングル素材。",
     "tags": "楽器",
     "onomatopoeia": "",
     "duration_sec": "1.425",
@@ -10242,7 +10242,7 @@
   {
     "file": "snare_prs_l28.wav",
     "category": "楽器",
-    "description": "スネアっぽい音。ノイズっぽい繰り返す音（約1.3秒）で、楽器・ジングルの素材に。",
+    "description": "スネア風。楽器・ジングル素材。",
     "tags": "楽器",
     "onomatopoeia": "",
     "duration_sec": "1.27",
@@ -10274,7 +10274,7 @@
   {
     "file": "sprinkler.wav",
     "category": "その他",
-    "description": "スプリンクラー。明るいノイズっぽい持続する音（約7.0秒）で、環境音ループに。",
+    "description": "スプリンクラー、明るい。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "ザー",
     "duration_sec": "7.0",
@@ -10306,7 +10306,7 @@
   {
     "file": "short_noise_high_2.wav",
     "category": "その他",
-    "description": "短いノイズっぽい単発の音。汎用の効果音に。",
+    "description": "ノイズ音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.259",
@@ -10338,7 +10338,7 @@
   {
     "file": "suiteki.wav",
     "category": "その他",
-    "description": "水滴の音。短いノイズっぽい数回鳴る音で、単発のアクセントに。",
+    "description": "水滴。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.174",
@@ -10370,7 +10370,7 @@
   {
     "file": "suiteki2.wav",
     "category": "決定音",
-    "description": "水滴のようなポチャン。短い高めの電子音っぽい数回鳴る音で、決定・選択のUI音に。",
+    "description": "水滴のようなポチャン。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ポチャン",
     "duration_sec": "0.19",
@@ -10402,7 +10402,7 @@
   {
     "file": "suiteki3.wav",
     "category": "決定音",
-    "description": "水滴のようなポチャッ。短い高めの電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "水滴のようなポチャッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ポチャッ",
     "duration_sec": "0.217",
@@ -10434,7 +10434,7 @@
   {
     "file": "sutesaza.wav",
     "category": "その他",
-    "description": "ステサザの音。数回鳴る音（約4.1秒）で、汎用の効果音に。",
+    "description": "数回鳴る音。汎用効果音。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "4.087",
@@ -10466,7 +10466,7 @@
   {
     "file": "suzume.wav",
     "category": "鳴き声・人の声",
-    "description": "スズメの鳴き声風。ノイズっぽい繰り返し持続する音（約2.0秒）で、鳥の鳴き声の演出に。",
+    "description": "スズメの鳴き声風。鳥の鳴き声演出。",
     "tags": "鳴き声・人の声",
     "onomatopoeia": "スズメ",
     "duration_sec": "2.0",
@@ -10498,7 +10498,7 @@
   {
     "file": "suzume_2.wav",
     "category": "鳴き声・人の声",
-    "description": "スズメの鳴き声風。ごく短い明るいノイズっぽい単発の音で、鳥の鳴き声の演出に。",
+    "description": "スズメの鳴き声風。鳥の鳴き声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "スズメ",
     "duration_sec": "0.129",
@@ -10530,7 +10530,7 @@
   {
     "file": "suzumusi.wav",
     "category": "自然音",
-    "description": "鈴虫の音（リンリン）。高めの単発の音（約0.9秒）で、虫の鳴き声の演出に。",
+    "description": "鈴虫の音（リンリン）。虫の鳴き声演出。",
     "tags": "ショート;自然音",
     "onomatopoeia": "リンリン",
     "duration_sec": "0.859",
@@ -10562,7 +10562,7 @@
   {
     "file": "suzumusi_2.wav",
     "category": "自然音",
-    "description": "鈴虫の音（リーン）。音程のある繰り返し持続する音（約3.0秒）で、虫の鳴き声の演出に。",
+    "description": "鈴虫の音（リーン）。虫の鳴き声演出。",
     "tags": "自然音",
     "onomatopoeia": "リーン",
     "duration_sec": "3.0",
@@ -10594,7 +10594,7 @@
   {
     "file": "switch.wav",
     "category": "決定音",
-    "description": "スイッチ。ごく短いノイズっぽい単発の音で、決定・選択のUI音に。",
+    "description": "スイッチ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "スイッチ",
     "duration_sec": "0.014",
@@ -10626,7 +10626,7 @@
   {
     "file": "taihou.wav",
     "category": "機械音・発射音",
-    "description": "大砲の音。数回鳴る音（約0.6秒）で、発射・機械の演出に。",
+    "description": "大砲。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "0.566",
@@ -10658,7 +10658,7 @@
   {
     "file": "taki.wav",
     "category": "その他",
-    "description": "滝の音。明るいノイズっぽい持続する音（約5.0秒）で、環境音ループに。",
+    "description": "滝、明るい。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "5.0",
@@ -10690,7 +10690,7 @@
   {
     "file": "taki2.wav",
     "category": "その他",
-    "description": "滝の音。ノイズっぽい持続する音（約3.0秒）で、環境音ループに。",
+    "description": "滝。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "3.0",
@@ -10722,7 +10722,7 @@
   {
     "file": "tambourine_31a.wav",
     "category": "楽器",
-    "description": "タンバリンっぽい音。ごく短い高めの電子音っぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "タンバリン風、高め。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.146",
@@ -10754,7 +10754,7 @@
   {
     "file": "tambourine_31b.wav",
     "category": "楽器",
-    "description": "タンバリンっぽい音。ごく短い高めの電子音っぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "タンバリン風、高め。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.045",
@@ -10786,7 +10786,7 @@
   {
     "file": "tenteki.wav",
     "category": "決定音",
-    "description": "点滴のようなポトッ。ごく短い音程のある単発の音で、決定・選択のUI音に。",
+    "description": "水滴のようなポトッ。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "ポトッ",
     "duration_sec": "0.054",
@@ -10818,7 +10818,7 @@
   {
     "file": "tesi.wav",
     "category": "その他",
-    "description": "テシッ。ごく短いノイズっぽい単発の音で、汎用の効果音に。",
+    "description": "テシッ。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.03",
@@ -10850,7 +10850,7 @@
   {
     "file": "tori.wav",
     "category": "自然音",
-    "description": "鳥の音（チュンチュン）。音程のある持続する音（約1.0秒）で、鳥の鳴き声の演出に。",
+    "description": "鳥の音（チュンチュン）。鳥の鳴き声演出。",
     "tags": "自然音",
     "onomatopoeia": "チュンチュン",
     "duration_sec": "1.0",
@@ -10882,7 +10882,7 @@
   {
     "file": "tramp.wav",
     "category": "その他",
-    "description": "トランプをめくる音",
+    "description": "トランプをめくる音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "トランプ",
     "duration_sec": "0.042",
@@ -10914,7 +10914,7 @@
   {
     "file": "tramp_2.wav",
     "category": "その他",
-    "description": "トランプをめくる音",
+    "description": "トランプをめくる音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "トランプ",
     "duration_sec": "0.1",
@@ -10946,7 +10946,7 @@
   {
     "file": "tubamego.wav",
     "category": "鳴き声・人の声",
-    "description": "ツバメの子の音。ノイズっぽい単発の音（約0.5秒）で、鳴き声・声の演出に。",
+    "description": "小鳥の鳴き声風。鳴き声・声演出。",
     "tags": "ショート;鳴き声・人の声",
     "onomatopoeia": "ツバメ",
     "duration_sec": "0.5",
@@ -10978,7 +10978,7 @@
   {
     "file": "tukutaku.wav",
     "category": "その他",
-    "description": "ツクタクの音。ノイズっぽい数回鳴る音（約0.8秒）で、汎用の効果音に。",
+    "description": "高めの短いノイズ音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.787",
@@ -11010,7 +11010,7 @@
   {
     "file": "utujin.wav",
     "category": "鳴き声・人の声",
-    "description": "宇宙人の音。ノイズっぽい繰り返し持続する音（約1.0秒）で、鳴き声・声の演出に。",
+    "description": "宇宙人風の電子音。鳴き声・声演出。",
     "tags": "鳴き声・人の声",
     "onomatopoeia": "",
     "duration_sec": "1.003",
@@ -11042,7 +11042,7 @@
   {
     "file": "electronic_tone_wiwi.wav",
     "category": "その他",
-    "description": "ごく短い電子音っぽい打撃的に減衰する単発の音。単発のアクセントに。",
+    "description": "電子音。単発アクセント。",
     "tags": "その他;ショート",
     "onomatopoeia": "",
     "duration_sec": "0.118",
@@ -11074,7 +11074,7 @@
   {
     "file": "woob_low_tone.wav",
     "category": "楽器",
-    "description": "ウーブっぽい低音。短い低くこもった単発の音で、楽器・ジングルの素材に。",
+    "description": "短い音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.188",
@@ -11106,7 +11106,7 @@
   {
     "file": "xmas.wav",
     "category": "その他",
-    "description": "クリスマスっぽい音。高めの数回鳴る音（約3.2秒）で、環境音ループに。",
+    "description": "クリスマス風、高め。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "3.181",
@@ -11138,7 +11138,7 @@
   {
     "file": "xmas2.wav",
     "category": "その他",
-    "description": "クリスマスっぽい音。電子音っぽい数回鳴る音（約3.2秒）で、環境音ループに。",
+    "description": "クリスマス風。環境音ループ。",
     "tags": "その他",
     "onomatopoeia": "",
     "duration_sec": "3.181",
@@ -11170,7 +11170,7 @@
   {
     "file": "zasi.wav",
     "category": "攻撃音・破壊音",
-    "description": "ザシッ。ごく短いノイズっぽい単発の音で、攻撃・破壊の演出に。",
+    "description": "ザシッ。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "",
     "duration_sec": "0.12",
@@ -11202,7 +11202,7 @@
   {
     "file": "zasizasi.wav",
     "category": "機械音・発射音",
-    "description": "ザシザシ。ノイズっぽい数回鳴る音（約1.0秒）で、発射・機械の演出に。",
+    "description": "ザシザシ。発射・機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "ザシザシ",
     "duration_sec": "1.0",
@@ -11234,7 +11234,7 @@
   {
     "file": "uchoichoi2.wav",
     "category": "楽器",
-    "description": "うちょいちょいの音。ごく短い打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "短い打撃音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.043",
@@ -11266,7 +11266,7 @@
   {
     "file": "koorogi.wav",
     "category": "鳴き声・人の声",
-    "description": "こおろぎの音。高めの単発の音（約2.0秒）で、虫の鳴き声の演出に。",
+    "description": "こおろぎ、高め。虫の鳴き声演出。",
     "tags": "こおろぎ;鳴き声・人の声",
     "onomatopoeia": "リーン",
     "duration_sec": "1.953",
@@ -11298,7 +11298,7 @@
   {
     "file": "koorogi2.wav",
     "category": "鳴き声・人の声",
-    "description": "こおろぎの音。高めの単発の音（約2.0秒）で、虫の鳴き声の演出に。",
+    "description": "こおろぎ、高め。虫の鳴き声演出。",
     "tags": "こおろぎ;鳴き声・人の声",
     "onomatopoeia": "リーン",
     "duration_sec": "1.953",
@@ -11330,7 +11330,7 @@
   {
     "file": "torotto_mizu_kougeki.wav",
     "category": "攻撃音・破壊音",
-    "description": "とろっとした水の攻撃の音",
+    "description": "水の攻撃音。攻撃・破壊演出。",
     "tags": "ショート;攻撃;攻撃音・破壊音;水",
     "onomatopoeia": "ポチャン",
     "duration_sec": "0.891",
@@ -11362,7 +11362,7 @@
   {
     "file": "nikutarashii_bass_drum.wav",
     "category": "楽器",
-    "description": "にくたらしいベースドラムの音",
+    "description": "ベースドラム。楽器・ジングル素材。",
     "tags": "ショート;ドラム;ベース;楽器",
     "onomatopoeia": "ベースドラム",
     "duration_sec": "0.882",
@@ -11394,7 +11394,7 @@
   {
     "file": "hyuun.wav",
     "category": "機械音・発射音",
-    "description": "ひゅーんの音。明るいノイズっぽい打撃的に減衰する単発の音（約0.6秒）で、発射・機械の演出に。",
+    "description": "ひゅーん、明るい。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "0.61",
@@ -11426,7 +11426,7 @@
   {
     "file": "piroriro_rp.wav",
     "category": "楽器",
-    "description": "ぴろりろｒｐの音。短いノイズっぽい数回鳴る音で、楽器・ジングルの素材に。",
+    "description": "短いノイズ音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.329",
@@ -11458,7 +11458,7 @@
   {
     "file": "piroriro_rp2.wav",
     "category": "楽器",
-    "description": "ぴろりろｒｐの音。短い高めの電子音っぽい数回鳴る音で、楽器・ジングルの素材に。",
+    "description": "高めの短い電子音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.329",
@@ -11490,7 +11490,7 @@
   {
     "file": "aa.wav",
     "category": "楽器",
-    "description": "アーの音。短い音程のある単発の音で、楽器・ジングルの素材に。",
+    "description": "アー。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "アー",
     "duration_sec": "0.279",
@@ -11522,7 +11522,7 @@
   {
     "file": "u_voice_tone.wav",
     "category": "楽器",
-    "description": "ウの音。ごく短い音程のある単発の音で、楽器・ジングルの素材に。",
+    "description": "ウ。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.066",
@@ -11554,7 +11554,7 @@
   {
     "file": "u_choichoi.wav",
     "category": "楽器",
-    "description": "ウちょいちょいの音。ごく短い打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "短い打撃音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.043",
@@ -11586,7 +11586,7 @@
   {
     "file": "u_takai.wav",
     "category": "楽器",
-    "description": "ウ高いの音。ごく短い音程のある打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "高めの短い音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "",
     "duration_sec": "0.043",
@@ -11618,7 +11618,7 @@
   {
     "file": "gashiin.wav",
     "category": "攻撃音・破壊音",
-    "description": "ガシーン！の音。明るいノイズっぽい単発の音（約0.6秒）で、攻撃・破壊の演出に。",
+    "description": "ガシーン！、明るい。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "ガシーン",
     "duration_sec": "0.61",
@@ -11650,7 +11650,7 @@
   {
     "file": "goki.wav",
     "category": "鳴き声・人の声",
-    "description": "ゴキの音。明るいノイズっぽい繰り返し持続する音（約1.5秒）で、鳴き声・声の演出に。",
+    "description": "明るいノイズの持続音。鳴き声・声演出。",
     "tags": "ゴキ;鳴き声・人の声",
     "onomatopoeia": "ゴキ",
     "duration_sec": "1.488",
@@ -11682,7 +11682,7 @@
   {
     "file": "sutangan.wav",
     "category": "攻撃音・破壊音",
-    "description": "スタンガンの音。短い明るいノイズっぽい数回鳴る音で、攻撃・破壊の演出に。",
+    "description": "スタンガン、明るい。攻撃・破壊演出。",
     "tags": "ショート;スタンガン;攻撃音・破壊音",
     "onomatopoeia": "スタンガン",
     "duration_sec": "0.36",
@@ -11714,7 +11714,7 @@
   {
     "file": "sutangan_2.wav",
     "category": "攻撃音・破壊音",
-    "description": "スタンガンの音。短い明るいノイズっぽい数回鳴る音で、攻撃・破壊の演出に。",
+    "description": "スタンガン、明るい。攻撃・破壊演出。",
     "tags": "ショート;スタンガン;攻撃音・破壊音",
     "onomatopoeia": "スタンガン",
     "duration_sec": "0.379",
@@ -11746,7 +11746,7 @@
   {
     "file": "status_shou_kaifuku.wav",
     "category": "決定音",
-    "description": "ステータス小回復の音",
+    "description": "ステータス小回復。決定・選択のUI音。",
     "tags": "ショート;回復;決定音",
     "onomatopoeia": "ステータス",
     "duration_sec": "0.673",
@@ -11778,7 +11778,7 @@
   {
     "file": "status_shou_kaifuku2.wav",
     "category": "決定音",
-    "description": "ステータス小回復２の音",
+    "description": "ステータス小回復2。決定・選択のUI音。",
     "tags": "ショート;回復;決定音",
     "onomatopoeia": "ステータス",
     "duration_sec": "0.673",
@@ -11810,7 +11810,7 @@
   {
     "file": "status_shou_kaifuku3.wav",
     "category": "決定音",
-    "description": "ステータス小回復３の音",
+    "description": "ステータス小回復3。決定・選択のUI音。",
     "tags": "ショート;回復;決定音",
     "onomatopoeia": "ステータス",
     "duration_sec": "0.713",
@@ -11842,7 +11842,7 @@
   {
     "file": "status_shou_kaifuku4.wav",
     "category": "決定音",
-    "description": "ステータス小回復４の音",
+    "description": "ステータス小回復4。決定・選択のUI音。",
     "tags": "ショート;回復;決定音",
     "onomatopoeia": "ステータス",
     "duration_sec": "0.713",
@@ -11874,7 +11874,7 @@
   {
     "file": "status_shou_kaifuku5.wav",
     "category": "決定音",
-    "description": "ステータス小回復５の音",
+    "description": "ステータス小回復5。決定・選択のUI音。",
     "tags": "ショート;回復;決定音",
     "onomatopoeia": "ステータス",
     "duration_sec": "0.713",
@@ -11906,7 +11906,7 @@
   {
     "file": "status_chou_kaifuku.wav",
     "category": "決定音",
-    "description": "ステータス超回復の音",
+    "description": "ステータス超回復。決定・選択のUI音。",
     "tags": "ショート;回復;決定音",
     "onomatopoeia": "ステータス",
     "duration_sec": "0.961",
@@ -11938,7 +11938,7 @@
   {
     "file": "deden.wav",
     "category": "楽器",
-    "description": "デデンの音。低くこもった数回鳴る音（約1.0秒）で、楽器・ジングルの素材に。",
+    "description": "デデン。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "デデン",
     "duration_sec": "0.978",
@@ -11970,7 +11970,7 @@
   {
     "file": "ban1.wav",
     "category": "楽器",
-    "description": "バンの音。ごく短い低めの単発の音で、楽器・ジングルの素材に。",
+    "description": "バン、低め。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "バン",
     "duration_sec": "0.102",
@@ -12002,7 +12002,7 @@
   {
     "file": "ban2.wav",
     "category": "楽器",
-    "description": "バンの音。短い低めの数回鳴る音で、楽器・ジングルの素材に。",
+    "description": "バン、低め。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "バン",
     "duration_sec": "0.334",
@@ -12034,7 +12034,7 @@
   {
     "file": "ban3.wav",
     "category": "楽器",
-    "description": "バンの音。短い低めの数回鳴る音で、楽器・ジングルの素材に。",
+    "description": "バン、低め。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "バン",
     "duration_sec": "0.218",
@@ -12066,7 +12066,7 @@
   {
     "file": "pan_ja.wav",
     "category": "楽器",
-    "description": "パンの音。ごく短い明るいノイズっぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "パン、明るい。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "パン",
     "duration_sec": "0.073",
@@ -12098,7 +12098,7 @@
   {
     "file": "pikopiko_ja.wav",
     "category": "決定音",
-    "description": "ピコピコの音。短い低くこもった数回鳴る音で、決定・選択のUI音に。",
+    "description": "ピコピコ。決定・選択のUI音。",
     "tags": "ショート;ピコ;決定音",
     "onomatopoeia": "ピコピコ",
     "duration_sec": "0.423",
@@ -12130,7 +12130,7 @@
   {
     "file": "pikopiko_ja2.wav",
     "category": "決定音",
-    "description": "ピコピコの音。短い低くこもった数回鳴る音で、決定・選択のUI音に。",
+    "description": "ピコピコ。決定・選択のUI音。",
     "tags": "ショート;ピコ;決定音",
     "onomatopoeia": "ピコピコ",
     "duration_sec": "0.324",
@@ -12162,7 +12162,7 @@
   {
     "file": "pipi.wav",
     "category": "機械音・発射音",
-    "description": "ピピッの音。ごく短い電子音っぽい単発の音で、発射・機械の演出に。",
+    "description": "ピピッ。発射・機械演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ピピッ",
     "duration_sec": "0.127",
@@ -12194,7 +12194,7 @@
   {
     "file": "pipin.wav",
     "category": "楽器",
-    "description": "ピピンの音。低くこもった数回鳴る音（約0.8秒）で、楽器・ジングルの素材に。",
+    "description": "ピピン。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピピン",
     "duration_sec": "0.76",
@@ -12226,7 +12226,7 @@
   {
     "file": "pipin2.wav",
     "category": "楽器",
-    "description": "ピピンの音。低くこもった単発の音（約0.8秒）で、楽器・ジングルの素材に。",
+    "description": "ピピン。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピピン",
     "duration_sec": "0.801",
@@ -12258,7 +12258,7 @@
   {
     "file": "buu_long.wav",
     "category": "機械音・発射音",
-    "description": "ブーの音。短い電子音っぽい単発の音で、不正解・失敗の演出に。",
+    "description": "ブー。不正解・失敗演出。",
     "tags": "ショート;機械音・発射音",
     "onomatopoeia": "ブー",
     "duration_sec": "0.245",
@@ -12290,7 +12290,7 @@
   {
     "file": "bass_techno.wav",
     "category": "楽器",
-    "description": "ベース（テクノな感じ）の音",
+    "description": "テクノ風ベース音。楽器・ジングル素材。",
     "tags": "ショート;ベース;楽器",
     "onomatopoeia": "ベース",
     "duration_sec": "0.448",
@@ -12322,7 +12322,7 @@
   {
     "file": "bass_techno_normal.wav",
     "category": "楽器",
-    "description": "ベース（テクノノーマル）の音",
+    "description": "テクノ風ベース音。楽器・ジングル素材。",
     "tags": "ショート;ベース;楽器",
     "onomatopoeia": "ベース",
     "duration_sec": "0.384",
@@ -12354,7 +12354,7 @@
   {
     "file": "horror.wav",
     "category": "その他",
-    "description": "ホラーの音。音程のある繰り返す音（約3.8秒）で、魔法・神秘的な演出に。",
+    "description": "ホラー。魔法・神秘的な演出。",
     "tags": "その他",
     "onomatopoeia": "ホラー",
     "duration_sec": "3.843",
@@ -12386,7 +12386,7 @@
   {
     "file": "game_jump.wav",
     "category": "決定音",
-    "description": "跳ねるようなゲームのジャンプ音。電子音っぽい打撃的に減衰する単発の音（約1.0秒）で、決定・選択のUI音に。",
+    "description": "跳ねるようなゲームのジャンプ音。決定・選択のUI音。",
     "tags": "決定音",
     "onomatopoeia": "マリオ",
     "duration_sec": "1.031",
@@ -12418,7 +12418,7 @@
   {
     "file": "game_jump_2.wav",
     "category": "決定音",
-    "description": "跳ねるようなゲームのジャンプ音。ごく短い電子音っぽい単発の音で、決定・選択のUI音に。",
+    "description": "跳ねるようなゲームのジャンプ音。決定・選択のUI音。",
     "tags": "ショート;決定音",
     "onomatopoeia": "マリオ",
     "duration_sec": "0.031",
@@ -12450,7 +12450,7 @@
   {
     "file": "misairu.wav",
     "category": "攻撃音・破壊音",
-    "description": "ミサイル音。短い低めの数回鳴る音で、攻撃・破壊の演出に。",
+    "description": "ミサイル音、低め。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "ミサイル",
     "duration_sec": "0.43",
@@ -12482,7 +12482,7 @@
   {
     "file": "radar_shougai.wav",
     "category": "機械音・発射音",
-    "description": "レーダー障害の音。低めの数回鳴る音（約3.4秒）で、発射・機械の演出に。",
+    "description": "レーダーの電子音。機械演出。",
     "tags": "レーダー;機械音・発射音",
     "onomatopoeia": "レーダー",
     "duration_sec": "3.437",
@@ -12514,7 +12514,7 @@
   {
     "file": "radar_tansaku.wav",
     "category": "機械音・発射音",
-    "description": "レーダー音探索系な感じ",
+    "description": "レーダー探索風の電子音。機械演出。",
     "tags": "ショート;レーダー;機械音・発射音",
     "onomatopoeia": "レーダー",
     "duration_sec": "0.588",
@@ -12546,7 +12546,7 @@
   {
     "file": "robo_asioto.wav",
     "category": "足音",
-    "description": "ロボットの足音。短い低めの数回鳴る音で、機械の歩行演出に。",
+    "description": "ロボットの足音、低め。機械の歩行演出。",
     "tags": "ショート;足音",
     "onomatopoeia": "ロボ",
     "duration_sec": "0.306",
@@ -12578,7 +12578,7 @@
   {
     "file": "waiiu.wav",
     "category": "楽器",
-    "description": "ワイーウの音。高めの電子音っぽい数回鳴る音（約0.9秒）で、楽器・ジングルの素材に。",
+    "description": "ワイーウ、高め。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ワイーウ",
     "duration_sec": "0.906",
@@ -12610,7 +12610,7 @@
   {
     "file": "hikui_rara.wav",
     "category": "楽器",
-    "description": "低いララの音。短い数回鳴る音で、楽器・ジングルの素材に。",
+    "description": "低いララ。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ララ",
     "duration_sec": "0.329",
@@ -12642,7 +12642,7 @@
   {
     "file": "hikui_rara2.wav",
     "category": "楽器",
-    "description": "低いララの音。短い音程のある数回鳴る音で、楽器・ジングルの素材に。",
+    "description": "低いララ。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ララ",
     "duration_sec": "0.329",
@@ -12674,7 +12674,7 @@
   {
     "file": "taihou_on.wav",
     "category": "機械音・発射音",
-    "description": "大砲音。低めの繰り返す音（約1.0秒）で、発射・機械の演出に。",
+    "description": "大砲音、低め。発射・機械演出。",
     "tags": "ショート;大砲;機械音・発射音",
     "onomatopoeia": "ドン",
     "duration_sec": "0.975",
@@ -12706,7 +12706,7 @@
   {
     "file": "taihou_ja2.wav",
     "category": "機械音・発射音",
-    "description": "大砲の音。低めの繰り返す音（約1.0秒）で、発射・機械の演出に。",
+    "description": "大砲、低め。発射・機械演出。",
     "tags": "ショート;大砲;機械音・発射音",
     "onomatopoeia": "ドン",
     "duration_sec": "0.975",
@@ -12738,7 +12738,7 @@
   {
     "file": "uchuuteki.wav",
     "category": "その他",
-    "description": "宇宙的な感じ。繰り返し持続する音（約7.2秒）で、魔法・神秘的な演出に。",
+    "description": "宇宙を思わせる持続音。魔法・神秘演出。",
     "tags": "その他",
     "onomatopoeia": "キラーン",
     "duration_sec": "7.175",
@@ -12770,7 +12770,7 @@
   {
     "file": "teki_bakuhatsu_mae.wav",
     "category": "攻撃音・破壊音",
-    "description": "敵が爆発する前の音",
+    "description": "爆発直前の音。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音;爆発",
     "onomatopoeia": "ドカーン",
     "duration_sec": "0.61",
@@ -12802,7 +12802,7 @@
   {
     "file": "teki_bakuhatsu_mae2.wav",
     "category": "攻撃音・破壊音",
-    "description": "敵が爆発する前２の音",
+    "description": "爆発直前の音。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音;爆発",
     "onomatopoeia": "ドカーン",
     "duration_sec": "0.61",
@@ -12834,7 +12834,7 @@
   {
     "file": "teki_lockon.wav",
     "category": "楽器",
-    "description": "敵ロックオン音。ごく短い高めの電子音っぽい単発の音で、ロックオンの演出に。",
+    "description": "敵ロックオン音、高め。ロックオン演出。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ロックオン",
     "duration_sec": "0.075",
@@ -12866,7 +12866,7 @@
   {
     "file": "mukashi_type.wav",
     "category": "その他",
-    "description": "昔のタイプの音。明るいノイズっぽい数回鳴る音（約0.8秒）で、汎用の効果音に。",
+    "description": "明るいノイズ音。汎用効果音。",
     "tags": "その他;ショート",
     "onomatopoeia": "タイプ",
     "duration_sec": "0.821",
@@ -12898,7 +12898,7 @@
   {
     "file": "kikai_kaiseki.wav",
     "category": "機械音・発射音",
-    "description": "機械の解析音。短い高めの電子音っぽい単発の音で、発射・機械の演出に。",
+    "description": "機械の解析音、高め。発射・機械演出。",
     "tags": "ショート;機械;機械音・発射音",
     "onomatopoeia": "ウィーン",
     "duration_sec": "0.245",
@@ -12930,7 +12930,7 @@
   {
     "file": "kettei.wav",
     "category": "決定音",
-    "description": "決定音。低めの打撃的に減衰する単発の音（約1.2秒）で、決定・選択のUI音に。",
+    "description": "決定音、低め。決定・選択のUI音。",
     "tags": "決定;決定音",
     "onomatopoeia": "ピッ",
     "duration_sec": "1.205",
@@ -12962,7 +12962,7 @@
   {
     "file": "kettei_2.wav",
     "category": "決定音",
-    "description": "決定音。短い低めの単発の音で、決定・選択のUI音に。",
+    "description": "決定音、低め。決定・選択のUI音。",
     "tags": "ショート;決定;決定音",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.205",
@@ -12994,7 +12994,7 @@
   {
     "file": "hikei_radar_shougai.wav",
     "category": "機械音・発射音",
-    "description": "波形が綺麗。低いレーダー音障害系な感じ",
+    "description": "低くこもったレーダー風の持続音。機械演出。",
     "tags": "レーダー;機械音・発射音;波",
     "onomatopoeia": "レーダー",
     "duration_sec": "9.405",
@@ -13026,7 +13026,7 @@
   {
     "file": "hiuchishikei.wav",
     "category": "楽器",
-    "description": "火打石系な感じ。ごく短い高めの電子音っぽい単発の音で、炎の演出に。",
+    "description": "火打石のような高めの音。炎演出。",
     "tags": "ショート;楽器",
     "onomatopoeia": "メラメラ",
     "duration_sec": "0.036",
@@ -13058,7 +13058,7 @@
   {
     "file": "hiuchishikei_2.wav",
     "category": "楽器",
-    "description": "火打石系な感じ。ごく短い高めの電子音っぽい単発の音で、炎の演出に。",
+    "description": "火打石のような高めの音。炎演出。",
     "tags": "ショート;楽器",
     "onomatopoeia": "メラメラ",
     "duration_sec": "0.036",
@@ -13090,7 +13090,7 @@
   {
     "file": "kaen_houshaki.wav",
     "category": "攻撃音・破壊音",
-    "description": "火炎放射器の音。繰り返し持続する音（約7.8秒）で、炎の演出に。",
+    "description": "火炎放射器。炎演出。",
     "tags": "攻撃音・破壊音;火炎;炎",
     "onomatopoeia": "メラメラ",
     "duration_sec": "7.756",
@@ -13122,7 +13122,7 @@
   {
     "file": "muon.wav",
     "category": "楽器",
-    "description": "無音。短いノイズっぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "ほぼ無音の短い音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ドン",
     "duration_sec": "0.181",
@@ -13154,7 +13154,7 @@
   {
     "file": "tamago_pon.wav",
     "category": "決定音",
-    "description": "玉子がポンの音。短い低くこもった打撃的に減衰する単発の音で、決定・選択のUI音に。",
+    "description": "ポンッ。低めの決定・選択のUI音。",
     "tags": "ショート;ポン;決定音",
     "onomatopoeia": "ポン",
     "duration_sec": "0.237",
@@ -13186,7 +13186,7 @@
   {
     "file": "seiri_kyoufu.wav",
     "category": "機械音・発射音",
-    "description": "生理的な恐怖の音。音程のある繰り返し持続する音（約9.4秒）で、発射・機械の演出に。",
+    "description": "不気味な持続音。機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "9.405",
@@ -13218,7 +13218,7 @@
   {
     "file": "ikuukan.wav",
     "category": "機械音・発射音",
-    "description": "異空間の音。低くこもった繰り返し持続する音（約9.4秒）で、発射・機械の演出に。",
+    "description": "不思議な持続音。機械演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "",
     "duration_sec": "9.405",
@@ -13250,7 +13250,7 @@
   {
     "file": "hassha.wav",
     "category": "機械音・発射音",
-    "description": "発射のようなの音。繰り返す音（約3.2秒）で、攻撃・破壊の演出に。",
+    "description": "発射のような。攻撃・破壊演出。",
     "tags": "機械音・発射音;発射",
     "onomatopoeia": "ドン",
     "duration_sec": "3.185",
@@ -13282,7 +13282,7 @@
   {
     "file": "piroriro_hikui.wav",
     "category": "楽器",
-    "description": "相違ピロリロ低いよの音",
+    "description": "低めの短い電子音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピロリロ",
     "duration_sec": "0.329",
@@ -13314,7 +13314,7 @@
   {
     "file": "piroriro_takai.wav",
     "category": "楽器",
-    "description": "相違ピロリロ高いよの音",
+    "description": "高めの短い電子音。楽器・ジングル素材。",
     "tags": "ショート;楽器",
     "onomatopoeia": "ピロリロ",
     "duration_sec": "0.329",
@@ -13346,7 +13346,7 @@
   {
     "file": "hakai.wav",
     "category": "攻撃音・破壊音",
-    "description": "破壊音。ノイズっぽい数回鳴る音（約0.6秒）で、攻撃・破壊の演出に。",
+    "description": "破壊音。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音;破壊",
     "onomatopoeia": "",
     "duration_sec": "0.61",
@@ -13378,7 +13378,7 @@
   {
     "file": "noise_doshasaigai.wav",
     "category": "機械音・発射音",
-    "description": "耳障りなノイズ土砂災害の音",
+    "description": "土砂災害を思わせる低めのノイズ。機械演出。",
     "tags": "ノイズ;機械音・発射音",
     "onomatopoeia": "ノイズ",
     "duration_sec": "7.756",
@@ -13410,7 +13410,7 @@
   {
     "file": "noise_jishin.wav",
     "category": "機械音・発射音",
-    "description": "耳障りなノイズ地震の音",
+    "description": "地震を思わせる低めのノイズ。機械演出。",
     "tags": "ノイズ;機械音・発射音",
     "onomatopoeia": "ノイズ",
     "duration_sec": "7.756",
@@ -13442,7 +13442,7 @@
   {
     "file": "noise_taikion.wav",
     "category": "機械音・発射音",
-    "description": "耳障りなノイズ大気音",
+    "description": "大気を思わせる低めのノイズ。機械演出。",
     "tags": "ノイズ;機械音・発射音",
     "onomatopoeia": "ノイズ",
     "duration_sec": "7.756",
@@ -13474,7 +13474,7 @@
   {
     "file": "noise1.wav",
     "category": "機械音・発射音",
-    "description": "耳障りなノイズ１の音",
+    "description": "明るいノイズ音1。機械演出。",
     "tags": "ノイズ;機械音・発射音",
     "onomatopoeia": "ノイズ",
     "duration_sec": "7.756",
@@ -13506,7 +13506,7 @@
   {
     "file": "noise2.wav",
     "category": "機械音・発射音",
-    "description": "耳障りなノイズ２の音",
+    "description": "明るいノイズ音2。機械演出。",
     "tags": "ノイズ;機械音・発射音",
     "onomatopoeia": "ノイズ",
     "duration_sec": "7.756",
@@ -13538,7 +13538,7 @@
   {
     "file": "noise3.wav",
     "category": "機械音・発射音",
-    "description": "耳障りなノイズ３の音",
+    "description": "明るいノイズ音3。機械演出。",
     "tags": "ノイズ;機械音・発射音",
     "onomatopoeia": "ノイズ",
     "duration_sec": "7.756",
@@ -13570,7 +13570,7 @@
   {
     "file": "noise4.wav",
     "category": "機械音・発射音",
-    "description": "耳障りなノイズ４の音",
+    "description": "明るいノイズ音4。機械演出。",
     "tags": "ノイズ;機械音・発射音",
     "onomatopoeia": "ノイズ",
     "duration_sec": "7.756",
@@ -13602,7 +13602,7 @@
   {
     "file": "soubi.wav",
     "category": "攻撃音・破壊音",
-    "description": "装備音。短い明るいノイズっぽい数回鳴る音で、攻撃・破壊の演出に。",
+    "description": "装備音、明るい。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "",
     "duration_sec": "0.192",
@@ -13634,7 +13634,7 @@
   {
     "file": "karui_juusei.wav",
     "category": "機械音・発射音",
-    "description": "軽い銃声の音。短いノイズっぽい打撃的に減衰する単発の音で、攻撃・破壊の演出に。",
+    "description": "軽い銃声。攻撃・破壊演出。",
     "tags": "ショート;声;機械音・発射音;銃",
     "onomatopoeia": "ドン",
     "duration_sec": "0.237",
@@ -13666,7 +13666,7 @@
   {
     "file": "sokuhou.wav",
     "category": "その他",
-    "description": "速報の音。音程のある繰り返し持続する音（約2.0秒）で、速報・警報の演出に。",
+    "description": "速報。速報・警報演出。",
     "tags": "その他",
     "onomatopoeia": "ピピピッ",
     "duration_sec": "1.964",
@@ -13698,7 +13698,7 @@
   {
     "file": "rensha_gun.wav",
     "category": "攻撃音・破壊音",
-    "description": "連射ガンの音。電子音っぽい繰り返す音（約0.8秒）で、攻撃・破壊の演出に。",
+    "description": "連射ガン。攻撃・破壊演出。",
     "tags": "ショート;攻撃音・破壊音",
     "onomatopoeia": "ガン",
     "duration_sec": "0.778",
@@ -13730,7 +13730,7 @@
   {
     "file": "omoi_bass.wav",
     "category": "楽器",
-    "description": "重いベース音。低くこもった繰り返す音（約0.9秒）で、楽器・ジングルの素材に。",
+    "description": "重いベース音。楽器・ジングル素材。",
     "tags": "ショート;ベース;楽器",
     "onomatopoeia": "ベース",
     "duration_sec": "0.929",
@@ -13762,7 +13762,7 @@
   {
     "file": "kinzoku_kezuru.wav",
     "category": "機械音・発射音",
-    "description": "金属を削る音。高めの電子音っぽい数回鳴る音（約1.0秒）で、金属の演出に。",
+    "description": "金属を削る音、高め。金属演出。",
     "tags": "機械音・発射音",
     "onomatopoeia": "キーン",
     "duration_sec": "1.001",
@@ -13794,7 +13794,7 @@
   {
     "file": "suzu.wav",
     "category": "楽器",
-    "description": "鈴の音。ごく短い高めの電子音っぽい打撃的に減衰する単発の音で、楽器・ジングルの素材に。",
+    "description": "鈴、高め。楽器・ジングル素材。",
     "tags": "ショート;楽器;鈴",
     "onomatopoeia": "ピッ",
     "duration_sec": "0.062",
@@ -13826,7 +13826,7 @@
   {
     "file": "kaminari_ja.wav",
     "category": "自然音",
-    "description": "雷の音。数回鳴る音（約3.2秒）で、雷の演出に。",
+    "description": "雷。雷演出。",
     "tags": "自然音;雷",
     "onomatopoeia": "ゴロゴロ",
     "duration_sec": "3.185",
@@ -13858,7 +13858,7 @@
   {
     "file": "fax_musen_noise.wav",
     "category": "機械音・発射音",
-    "description": "FAXや無線交信などの電磁ノイズ音。高めの電子音っぽい数回鳴る音（約1.1秒）で、通信ノイズの演出に。",
+    "description": "通信ノイズ風の電子音。通信ノイズ演出。",
     "tags": "ノイズ;機械音・発射音",
     "onomatopoeia": "ノイズ",
     "duration_sec": "1.132",

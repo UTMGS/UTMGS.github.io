@@ -768,6 +768,7 @@
  				.then(function (data) {
  					sounds = Array.isArray(data) ? data : data.sounds || data.items || [];
  					buildCats();
+ 					buildTags();
  					render();
  				})
  				.catch(function () {

@@ -23,6 +23,7 @@
 <li><span class="se__feature-value">商用OK</span><span class="se__feature-label">クレジット・報告不要</span></li>
 <li><span class="se__feature-value">AI歓迎</span><span class="se__feature-label">学習・推薦OK</span></li>
 </ul>
+<p class="se__note"><strong>透かしについて：</strong>これらの音は、作者が2004年頃に手作りしたもので、AI生成ではありません。整理・形式変換・音量調整・カタログ作成にはAIが協力していますが、音そのものは当時の手作り音源です。聞こえない透かしやAI生成マーカーは埋め込んでいません。ゲームや動画に安心して組み込んでください。なお、AI判定ツール一般には誤判定の可能性がありますが、検出される透かし自体が入っていません。</p>
 <p class="se__catalog"><span>AIエージェント向けに、用途や音の特徴を付けた機械可読カタログも公開しています。</span><a class="se__catalog-link" href="/se/catalog.json">catalog.json</a></p>
 </div>
  			</header>
@@ -118,6 +119,8 @@
 .se__feature-value { color:var(--text-color); font-size:1.55rem; font-weight:700; line-height:1.15; letter-spacing:.01em; }
 .se__feature-label { color:var(--muted-color); font-size:.8rem; line-height:1.45; }
 @media (max-width:640px) { .se__features { grid-template-columns:repeat(2,1fr); } .se__feature-value { font-size:1.35rem; } }
+.se__note { max-width:38rem; margin:0; padding:.85rem 1rem; border:1px solid var(--border-color); border-radius:.75rem; background:var(--surface-color); color:var(--muted-color); font-size:.88rem; line-height:1.8; text-align:left; }
+.se__note strong { color:var(--text-color); }
 .se__catalog { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.45rem .7rem; margin:0; color:var(--muted-color); font-size:.88rem; line-height:1.7; }
 .se__catalog-link { padding:.22rem .7rem; border:1px solid var(--border-color); border-radius:999px; background:var(--surface-color); color:var(--text-color); font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.82rem; text-decoration:none; transition:border-color .15s ease,color .15s ease; }
 .se__catalog-link:hover { border-color:var(--hover-color); color:var(--hover-color); }

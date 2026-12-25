@@ -292,6 +292,8 @@
  		list-style: none;
  	}
  	.se__card {
+		cursor: default;
+		-webkit-tap-highlight-color: transparent;
  		display: flex;
  		align-items: flex-start;
  		gap: 0.9rem;
@@ -299,12 +301,7 @@
  		border: 1px solid var(--border-color);
  		background: var(--surface-color);
  	}
- 	.se__card:hover {
- 		border-color: var(--hover-color);
- 	}
- 	.se__card.is-playing {
- 		border-color: var(--hover-color);
- 	}
+
  	.se__play {
  		flex: 0 0 auto;
  		width: 2.75rem;
@@ -435,16 +432,11 @@
  		.se__controls {
  			padding: 0.65rem;
  		}
- 		/* モバイルではカテゴリは1行横スクロール */
- 		.se__cats {
- 			flex-wrap: nowrap;
- 			overflow-x: auto;
- 			padding-bottom: 0.25rem;
- 			-webkit-overflow-scrolling: touch;
- 		}
- 		.se__cat {
- 			flex: 0 0 auto;
- 		}
+ 		/* モバイルでもカテゴリは折り返して羅列 */
+		.se__cats {
+			flex-wrap: wrap;
+			overflow-x: visible;
+		}
  	}
  	@media (prefers-reduced-motion: reduce) {
  		.se__header {

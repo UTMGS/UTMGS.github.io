@@ -5,7 +5,7 @@ const root = process.cwd();
 const catalogPath = path.join(root, 'src', 'data', 'catalog.json');
 const wavDir = path.join(root, 'public', 'se', 'wav');
 const outputPath = path.join(root, 'public', 'se', 'waveforms.json');
-const binCount = 64;
+const binCount = 256;
 
 function readWav(filePath) {
   const buf = fs.readFileSync(filePath);
@@ -74,8 +74,7 @@ function generatePeaks(wavPath) {
     peaks[bin] = peak;
   }
 
-  const max = Math.max(...peaks, 0.001);
-  return peaks.map((peak) => Math.round((peak / max) * 1000) / 1000);
+  return peaks.map((peak) => Math.round(peak * 10000) / 10000);
 }
 
 const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));

@@ -355,20 +355,20 @@
       ],
       "sound_features": [
         "中程度の長さ",
-        "約3.2秒",
+        "約3.0秒",
         "連続・繰り返し",
         "持続する",
         "低い音",
         "モノラル"
       ],
-      "duration_sec": 3.158,
+      "duration_sec": 3.018,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
       "is_8bit": true,
       "loopable": true,
       "loop_confidence": "medium",
-      "ai_description": "中程度の長さの持続する連続する音（約3.2秒）。ファイル名からは用途不明で、解析上は環境音ループの候補。ループ候補。",
+      "ai_description": "中程度の長さの持続する連続する音（約3.0秒）。ファイル名からは用途不明で、解析上は環境音ループの候補。ループ候補。",
       "metadata_confidence": "low",
       "downloads": {
         "wav": "https://utmgs.com/se/wav/aranami.wav",
@@ -967,20 +967,20 @@
       ],
       "sound_features": [
         "非常に短い",
-        "約0.04秒",
+        "約0.02秒",
         "単発",
         "鋭い立ち上がり",
         "高い音",
         "モノラル"
       ],
-      "duration_sec": 0.041,
+      "duration_sec": 0.018,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
-      "ai_description": "非常に短い単発の音（約0.0秒）。UI決定音・選択音向き。",
+      "ai_description": "非常に短い単発の音（約0.02秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
         "wav": "https://utmgs.com/se/wav/bachi.wav",
@@ -1494,21 +1494,21 @@
       ],
       "sound_features": [
         "非常に短い",
-        "約0.09秒",
+        "約0.07秒",
         "単発",
         "鋭い立ち上がり",
         "音程のある音",
         "低い音",
         "モノラル"
       ],
-      "duration_sec": 0.088,
+      "duration_sec": 0.0768,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
-      "ai_description": "非常に短い単発の音程のある音（約0.1秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
+      "ai_description": "非常に短い単発の音程のある音（約0.07秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
       "metadata_confidence": "low",
       "downloads": {
         "wav": "https://utmgs.com/se/wav/bogo.wav",
@@ -1663,7 +1663,7 @@
         "ゆっくりした立ち上がり",
         "モノラル"
       ],
-      "duration_sec": 1.741,
+      "duration_sec": 1.507,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -1708,7 +1708,7 @@
         "低い音",
         "モノラル"
       ],
-      "duration_sec": 0.644,
+      "duration_sec": 0.63,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -1836,7 +1836,7 @@
         "モノラル",
         "無音部分多め"
       ],
-      "duration_sec": 0.809,
+      "duration_sec": 0.664,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -2030,7 +2030,7 @@
         "打撃的で減衰する",
         "モノラル"
       ],
-      "duration_sec": 0.534,
+      "duration_sec": 0.499,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -2926,7 +2926,7 @@
         "ノイズ的",
         "モノラル"
       ],
-      "duration_sec": 0.113,
+      "duration_sec": 0.093,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -3701,7 +3701,7 @@
         "モノラル",
         "無音部分多め"
       ],
-      "duration_sec": 0.244,
+      "duration_sec": 0.179,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -4490,7 +4490,7 @@
         "モノラル",
         "無音部分多め"
       ],
-      "duration_sec": 0.473,
+      "duration_sec": 0.408,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -9187,7 +9187,7 @@
         "低い音",
         "モノラル"
       ],
-      "duration_sec": 0.312,
+      "duration_sec": 0.197,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -9592,7 +9592,7 @@
         "モノラル",
         "無音部分多め"
       ],
-      "duration_sec": 1.504,
+      "duration_sec": 1.185,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -9632,7 +9632,7 @@
         "ノイズ的",
         "モノラル"
       ],
-      "duration_sec": 0.267,
+      "duration_sec": 0.207,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -9844,7 +9844,7 @@
         "音程のある音",
         "モノラル"
       ],
-      "duration_sec": 0.192,
+      "duration_sec": 0.167,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -9928,7 +9928,7 @@
         "電子音的",
         "モノラル"
       ],
-      "duration_sec": 0.152,
+      "duration_sec": 0.147,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -10134,7 +10134,7 @@
         "モノラル",
         "無音部分多め"
       ],
-      "duration_sec": 0.163,
+      "duration_sec": 0.138,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -10671,7 +10671,7 @@
         "音程のある音",
         "モノラル"
       ],
-      "duration_sec": 0.152,
+      "duration_sec": 0.147,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -10881,7 +10881,7 @@
         "モノラル",
         "無音部分多め"
       ],
-      "duration_sec": 0.131,
+      "duration_sec": 0.116,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -12385,7 +12385,7 @@
         "高い音",
         "モノラル"
       ],
-      "duration_sec": 0.08,
+      "duration_sec": 0.065,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -12425,7 +12425,7 @@
         "ノイズ的",
         "モノラル"
       ],
-      "duration_sec": 0.209,
+      "duration_sec": 0.169,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -12465,7 +12465,7 @@
         "低い音",
         "モノラル"
       ],
-      "duration_sec": 0.088,
+      "duration_sec": 0.083,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -13779,7 +13779,7 @@
         "ノイズ的",
         "モノラル"
       ],
-      "duration_sec": 0.042,
+      "duration_sec": 0.037,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,

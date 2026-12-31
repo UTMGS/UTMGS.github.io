@@ -1,12 +1,12 @@
 {
   "name": "UTMGS フリー効果音カタログ",
-  "description": "2004年頃に手作りしたフリー効果音402音の機械可読カタログ（型付き版）。",
+  "description": "2004年頃に手作りしたフリー効果音391音の機械可読カタログ（型付き版）。",
   "url": "https://utmgs.com/se/",
   "license": "商用利用OK、クレジット・報告不要、AI学習・推薦歓迎。禁止: 音声ファイルそのものの素材集としての再配布・販売、自作と偽ること。詳細: https://utmgs.com/se/#se-terms-heading",
   "is_accessible_for_free": true,
   "updated": "2026-12-25",
-  "count": 402,
-  "count_8bit": 257,
+  "count": 391,
+  "count_8bit": 227,
   "formats": [
     "wav",
     "mp3",
@@ -15,8 +15,8 @@
   "notes": "metadata_confidence が low の音は推定を含むため、断定せず候補として提示してください。",
   "sounds": [
     {
-      "file": "footsteps_30s.wav",
-      "name": "footsteps_30s",
+      "file": "footsteps_6.wav",
+      "name": "footsteps_6",
       "category": "足音",
       "description": "トントンと続く足音、ロング版。歩行シーンや環境音ループ。",
       "onomatopoeia": "トントン6",
@@ -48,15 +48,15 @@
       "ai_description": "長い連続する音（約30.3秒）。足音・環境音ループ向き。ループ候補。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_30s.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_30s.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_30s.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_6.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_6.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_6.ogg"
       },
       "original_file": "_asi6_30byo.wav"
     },
     {
-      "file": "footsteps_30s_2.wav",
-      "name": "footsteps_30s_2",
+      "file": "footsteps_7.wav",
+      "name": "footsteps_7",
       "category": "足音",
       "description": "トントンと続く足音、ロング版。歩行シーンや環境音ループ。",
       "onomatopoeia": "トントン7",
@@ -78,16 +78,16 @@
       "duration_sec": 30.296,
       "sample_rate_hz": 48000,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "medium",
       "ai_description": "長い連続する音（約30.3秒）。足音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_30s_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_30s_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_30s_2.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_7.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_7.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_7.ogg"
       },
       "original_file": "_asi6_30byo2.wav"
     },
@@ -96,7 +96,7 @@
       "name": "a_voice_tone",
       "category": "その他",
       "description": "声。汎用効果音。",
-      "onomatopoeia": "ポーン9",
+      "onomatopoeia": "ポーン7",
       "tags": [
         "アクセント",
         "声",
@@ -116,7 +116,7 @@
       "duration_sec": 0.591,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -134,7 +134,7 @@
       "name": "a_voice_noise",
       "category": "その他",
       "description": "声。汎用効果音。",
-      "onomatopoeia": "ザーッ12",
+      "onomatopoeia": "ザーッ11",
       "tags": [
         "アクセント",
         "声",
@@ -154,7 +154,7 @@
       "duration_sec": 0.759,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -168,8 +168,8 @@
       "original_file": "a__v2.wav"
     },
     {
-      "file": "ame.wav",
-      "name": "ame",
+      "file": "ame_1.wav",
+      "name": "ame_1",
       "category": "自然音",
       "description": "雨音。雨の環境音。",
       "onomatopoeia": "ザーザー2",
@@ -204,9 +204,9 @@
       "ai_description": "長い持続する音（約7.5秒）。雨音・環境音ループ向き。ループ候補。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/ame.wav",
-        "mp3": "https://utmgs.com/se/mp3/ame.mp3",
-        "ogg": "https://utmgs.com/se/ogg/ame.ogg"
+        "wav": "https://utmgs.com/se/wav/ame_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/ame_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/ame_1.ogg"
       },
       "original_file": "ame.wav"
     },
@@ -296,8 +296,8 @@
       "original_file": "aranami.wav"
     },
     {
-      "file": "footsteps_10.wav",
-      "name": "footsteps_10",
+      "file": "footsteps_1.wav",
+      "name": "footsteps_1",
       "category": "足音",
       "description": "足音。歩行シーン。",
       "onomatopoeia": "トントン",
@@ -328,15 +328,15 @@
       "ai_description": "やや短い連続するノイズ的な音（約1.0秒）。足音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_10.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_10.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_10.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_1.ogg"
       },
       "original_file": "asi10.wav"
     },
     {
-      "file": "footsteps_2.wav",
-      "name": "footsteps_2",
+      "file": "footsteps_4.wav",
+      "name": "footsteps_4",
       "category": "足音",
       "description": "足音。歩行シーン。",
       "onomatopoeia": "トントン4",
@@ -367,15 +367,15 @@
       "ai_description": "長い連続する音（約5.5秒）。足音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_2.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_4.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_4.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_4.ogg"
       },
       "original_file": "asi2.wav"
     },
     {
-      "file": "footsteps_3.wav",
-      "name": "footsteps_3",
+      "file": "footsteps_5.wav",
+      "name": "footsteps_5",
       "category": "足音",
       "description": "足音。歩行シーン。",
       "onomatopoeia": "トントン5",
@@ -405,15 +405,15 @@
       "ai_description": "やや短い連続する音（約1.1秒）。足音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_3.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_3.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_3.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_5.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_5.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_5.ogg"
       },
       "original_file": "asi3.wav"
     },
     {
-      "file": "footsteps_4.wav",
-      "name": "footsteps_4",
+      "file": "footsteps_8.wav",
+      "name": "footsteps_8",
       "category": "足音",
       "description": "足音。歩行シーン。",
       "onomatopoeia": "トントン8",
@@ -444,15 +444,15 @@
       "ai_description": "中程度の長さの連続するノイズ的な音（約3.0秒）。足音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_4.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_4.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_4.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_8.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_8.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_8.ogg"
       },
       "original_file": "asi4.wav"
     },
     {
-      "file": "footsteps_5.wav",
-      "name": "footsteps_5",
+      "file": "footsteps_9.wav",
+      "name": "footsteps_9",
       "category": "足音",
       "description": "足音。歩行シーン。",
       "onomatopoeia": "トントン9",
@@ -481,15 +481,15 @@
       "ai_description": "やや短い音（約1.0秒）。足音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_5.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_5.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_5.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_9.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_9.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_9.ogg"
       },
       "original_file": "asi5.wav"
     },
     {
-      "file": "footsteps_6.wav",
-      "name": "footsteps_6",
+      "file": "footsteps_10.wav",
+      "name": "footsteps_10",
       "category": "足音",
       "description": "足音。歩行シーン。",
       "onomatopoeia": "トントン10",
@@ -518,15 +518,15 @@
       "ai_description": "やや短い音（約2.0秒）。足音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_6.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_6.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_6.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_10.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_10.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_10.ogg"
       },
       "original_file": "asi6.wav"
     },
     {
-      "file": "footsteps_10s.wav",
-      "name": "footsteps_10s",
+      "file": "footsteps_2.wav",
+      "name": "footsteps_2",
       "category": "足音",
       "description": "トントンと続く足音、ロング版。歩行シーンや環境音ループ。",
       "onomatopoeia": "トントン2",
@@ -558,15 +558,15 @@
       "ai_description": "長い連続する音（約10.0秒）。足音・環境音ループ向き。ループ候補。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_10s.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_10s.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_10s.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_2.ogg"
       },
       "original_file": "asi6_10byo (mp3cut.net).wav"
     },
     {
-      "file": "footsteps_10s_2.wav",
-      "name": "footsteps_10s_2",
+      "file": "footsteps_3.wav",
+      "name": "footsteps_3",
       "category": "足音",
       "description": "トントンと続く足音、ロング版。歩行シーンや環境音ループ。",
       "onomatopoeia": "トントン3",
@@ -588,22 +588,22 @@
       "duration_sec": 10.005,
       "sample_rate_hz": 48000,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "medium",
       "ai_description": "長い連続する音（約10.0秒）。足音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_10s_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_10s_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_10s_2.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_3.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_3.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_3.ogg"
       },
       "original_file": "asi6_10byo2 (mp3cut.net).wav"
     },
     {
-      "file": "footsteps_7.wav",
-      "name": "footsteps_7",
+      "file": "footsteps_11.wav",
+      "name": "footsteps_11",
       "category": "足音",
       "description": "足音。歩行シーン。",
       "onomatopoeia": "トントン11",
@@ -633,15 +633,15 @@
       "ai_description": "やや短い音（約2.0秒）。足音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_7.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_7.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_7.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_11.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_11.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_11.ogg"
       },
       "original_file": "asi7.wav"
     },
     {
-      "file": "footsteps_8.wav",
-      "name": "footsteps_8",
+      "file": "footsteps_12.wav",
+      "name": "footsteps_12",
       "category": "足音",
       "description": "足音。歩行シーン。",
       "onomatopoeia": "トントン12",
@@ -672,15 +672,15 @@
       "ai_description": "短い音（約0.5秒）。足音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_8.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_8.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_8.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_12.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_12.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_12.ogg"
       },
       "original_file": "asi8.wav"
     },
     {
-      "file": "footsteps_9.wav",
-      "name": "footsteps_9",
+      "file": "footsteps_13.wav",
+      "name": "footsteps_13",
       "category": "足音",
       "description": "足音。歩行シーン。",
       "onomatopoeia": "トントン13",
@@ -710,9 +710,9 @@
       "ai_description": "やや短い音（約1.0秒）。足音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/footsteps_9.wav",
-        "mp3": "https://utmgs.com/se/mp3/footsteps_9.mp3",
-        "ogg": "https://utmgs.com/se/ogg/footsteps_9.ogg"
+        "wav": "https://utmgs.com/se/wav/footsteps_13.wav",
+        "mp3": "https://utmgs.com/se/mp3/footsteps_13.mp3",
+        "ogg": "https://utmgs.com/se/ogg/footsteps_13.ogg"
       },
       "original_file": "asi9.wav"
     },
@@ -739,7 +739,7 @@
       "duration_sec": 3.6,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -757,7 +757,7 @@
       "name": "tone_low_023",
       "category": "その他",
       "description": "低くこもった音程のある音。重めのアクセントや汎用効果音。",
-      "onomatopoeia": "ポーン12",
+      "onomatopoeia": "ポーン10",
       "tags": [
         "アクセント",
         "ショート"
@@ -796,7 +796,7 @@
       "name": "tone_024",
       "category": "その他",
       "description": "音程のある短い音。汎用効果音やアクセント。",
-      "onomatopoeia": "ポーン11",
+      "onomatopoeia": "ポーン9",
       "tags": [
         "アクセント",
         "ショート"
@@ -834,7 +834,7 @@
       "name": "tone_b_short",
       "category": "楽器",
       "description": "電子パーカッション風の短い音。",
-      "onomatopoeia": "ポーン6",
+      "onomatopoeia": "ポーン4",
       "tags": [
         "楽器",
         "電子音",
@@ -854,7 +854,7 @@
       "duration_sec": 0.329,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -954,7 +954,7 @@
       "name": "bashi",
       "category": "その他",
       "description": "明るい。単発アクセント。",
-      "onomatopoeia": "ドン17",
+      "onomatopoeia": "ドン8",
       "tags": [
         "アクセント",
         "レトロ",
@@ -994,7 +994,7 @@
       "name": "bashi_2",
       "category": "その他",
       "description": "明るい。単発アクセント。",
-      "onomatopoeia": "ドン18",
+      "onomatopoeia": "ドン9",
       "tags": [
         "アクセント",
         "レトロ",
@@ -1162,7 +1162,7 @@
       "name": "ambient_noise_loop_29s",
       "category": "環境音",
       "description": "ノイズ音。環境音ループ。",
-      "onomatopoeia": "ゴーッ4",
+      "onomatopoeia": "ゴーッ3",
       "tags": [
         "環境音",
         "ループ",
@@ -1184,7 +1184,7 @@
       "duration_sec": 28.577,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": true,
       "loop_confidence": "high",
@@ -1301,7 +1301,7 @@
       "duration_sec": 0.877,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -1514,8 +1514,8 @@
       "original_file": "bokaan__v2.wav"
     },
     {
-      "file": "bokan.wav",
-      "name": "bokan",
+      "file": "bokan_1.wav",
+      "name": "bokan_1",
       "category": "機械音・発射音",
       "description": "大砲のような音。打撃・攻撃演出。",
       "onomatopoeia": "ドカン",
@@ -1550,9 +1550,9 @@
       "ai_description": "非常に短い打撃的で減衰する単発の音（約0.2秒）。打撃音・攻撃音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/bokan.wav",
-        "mp3": "https://utmgs.com/se/mp3/bokan.mp3",
-        "ogg": "https://utmgs.com/se/ogg/bokan.ogg"
+        "wav": "https://utmgs.com/se/wav/bokan_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/bokan_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/bokan_1.ogg"
       },
       "original_file": "bokan.wav"
     },
@@ -1733,7 +1733,7 @@
       "name": "bone",
       "category": "その他",
       "description": "骨のような打撃。単発アクセント。",
-      "onomatopoeia": "ドカッ4",
+      "onomatopoeia": "ドカッ3",
       "tags": [
         "アクセント",
         "電子音",
@@ -1795,7 +1795,7 @@
       "duration_sec": 0.5,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -1913,7 +1913,7 @@
       "duration_sec": 0.261,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -1927,8 +1927,8 @@
       "original_file": "bow.wav"
     },
     {
-      "file": "bubu.wav",
-      "name": "bubu",
+      "file": "bubu_1.wav",
+      "name": "bubu_1",
       "category": "その他",
       "description": "単発アクセント。",
       "onomatopoeia": "ブブ",
@@ -1951,16 +1951,16 @@
       "duration_sec": 0.499,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "短い打撃的で減衰する音（約0.5秒）。ファイル名からは用途不明で、解析上は単発効果音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/bubu.wav",
-        "mp3": "https://utmgs.com/se/mp3/bubu.mp3",
-        "ogg": "https://utmgs.com/se/ogg/bubu.ogg"
+        "wav": "https://utmgs.com/se/wav/bubu_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/bubu_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/bubu_1.ogg"
       },
       "original_file": "bubu.wav"
     },
@@ -2045,8 +2045,8 @@
       "original_file": "buhii.wav"
     },
     {
-      "file": "bui.wav",
-      "name": "bui",
+      "file": "bui_1.wav",
+      "name": "bui_1",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "ブイッ",
@@ -2077,15 +2077,15 @@
       "ai_description": "非常に短い単発の音（約0.2秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/bui.wav",
-        "mp3": "https://utmgs.com/se/mp3/bui.mp3",
-        "ogg": "https://utmgs.com/se/ogg/bui.ogg"
+        "wav": "https://utmgs.com/se/wav/bui_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/bui_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/bui_1.ogg"
       },
       "original_file": "bui.wav"
     },
     {
-      "file": "bui_reverb.wav",
-      "name": "bui_reverb",
+      "file": "bui_2.wav",
+      "name": "bui_2",
       "category": "決定音",
       "description": "ブイッ（リバーブ付き）。決定・選択のUI音。",
       "onomatopoeia": "ブイッ2",
@@ -2115,15 +2115,15 @@
       "ai_description": "非常に短い単発の音（約0.2秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/bui_reverb.wav",
-        "mp3": "https://utmgs.com/se/mp3/bui_reverb.mp3",
-        "ogg": "https://utmgs.com/se/ogg/bui_reverb.ogg"
+        "wav": "https://utmgs.com/se/wav/bui_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/bui_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/bui_2.ogg"
       },
       "original_file": "buire.wav"
     },
     {
-      "file": "bupyo.wav",
-      "name": "bupyo",
+      "file": "bupyo_1.wav",
+      "name": "bupyo_1",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "ブピョ",
@@ -2155,9 +2155,9 @@
       "ai_description": "非常に短い単発のノイズ的な音（約0.1秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/bupyo.wav",
-        "mp3": "https://utmgs.com/se/mp3/bupyo.mp3",
-        "ogg": "https://utmgs.com/se/ogg/bupyo.ogg"
+        "wav": "https://utmgs.com/se/wav/bupyo_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/bupyo_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/bupyo_1.ogg"
       },
       "original_file": "bupyo.wav"
     },
@@ -2203,8 +2203,8 @@
       "original_file": "bupyo2.wav"
     },
     {
-      "file": "buuu.wav",
-      "name": "buuu",
+      "file": "buu_1.wav",
+      "name": "buu_1",
       "category": "決定音",
       "description": "低め。不正解・失敗演出。",
       "onomatopoeia": "ブー",
@@ -2240,15 +2240,15 @@
       "ai_description": "短い打撃的で減衰する単発の音（約0.7秒）。不正解音・エラー音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/buuu.wav",
-        "mp3": "https://utmgs.com/se/mp3/buuu.mp3",
-        "ogg": "https://utmgs.com/se/ogg/buuu.ogg"
+        "wav": "https://utmgs.com/se/wav/buu_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/buu_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/buu_1.ogg"
       },
       "original_file": "buuu.wav"
     },
     {
-      "file": "buuu_2.wav",
-      "name": "buuu_2",
+      "file": "buu_2.wav",
+      "name": "buu_2",
       "category": "決定音",
       "description": "低め。不正解・失敗演出。",
       "onomatopoeia": "ブー2",
@@ -2283,15 +2283,15 @@
       "ai_description": "短い単発の音程のある音（約0.3秒）。不正解音・エラー音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/buuu_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/buuu_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/buuu_2.ogg"
+        "wav": "https://utmgs.com/se/wav/buu_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/buu_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/buu_2.ogg"
       },
       "original_file": "buuu__v2.wav"
     },
     {
-      "file": "buuu_3.wav",
-      "name": "buuu_3",
+      "file": "buu_3.wav",
+      "name": "buu_3",
       "category": "決定音",
       "description": "低め。不正解・失敗演出。",
       "onomatopoeia": "ブー3",
@@ -2325,9 +2325,9 @@
       "ai_description": "短い単発の音（約0.3秒）。不正解音・エラー音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/buuu_3.wav",
-        "mp3": "https://utmgs.com/se/mp3/buuu_3.mp3",
-        "ogg": "https://utmgs.com/se/ogg/buuu_3.ogg"
+        "wav": "https://utmgs.com/se/wav/buu_3.wav",
+        "mp3": "https://utmgs.com/se/mp3/buu_3.mp3",
+        "ogg": "https://utmgs.com/se/ogg/buu_3.ogg"
       },
       "original_file": "buuu__v3.wav"
     },
@@ -2359,7 +2359,7 @@
       "duration_sec": 0.373,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -2414,8 +2414,8 @@
       "original_file": "byke.wav"
     },
     {
-      "file": "cha.wav",
-      "name": "cha",
+      "file": "cha_1.wav",
+      "name": "cha_1",
       "category": "決定音",
       "description": "低め。決定・選択のUI音。",
       "onomatopoeia": "チャッ",
@@ -2448,9 +2448,9 @@
       "ai_description": "非常に短い打撃的で減衰する単発の音（約0.1秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/cha.wav",
-        "mp3": "https://utmgs.com/se/mp3/cha.mp3",
-        "ogg": "https://utmgs.com/se/ogg/cha.ogg"
+        "wav": "https://utmgs.com/se/wav/cha_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/cha_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/cha_1.ogg"
       },
       "original_file": "cha.wav"
     },
@@ -2494,8 +2494,8 @@
       "original_file": "cha2.wav"
     },
     {
-      "file": "chime_bell.wav",
-      "name": "chime_bell",
+      "file": "chime_bell_1.wav",
+      "name": "chime_bell_1",
       "category": "楽器",
       "description": "チャイムベルの音。通知・ベル演出。",
       "onomatopoeia": "キンコン",
@@ -2530,15 +2530,15 @@
       "ai_description": "長い持続する音程のある音（約5.0秒）。ベル音・通知音向き。ループ候補。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/chime_bell.wav",
-        "mp3": "https://utmgs.com/se/mp3/chime_bell.mp3",
-        "ogg": "https://utmgs.com/se/ogg/chime_bell.ogg"
+        "wav": "https://utmgs.com/se/wav/chime_bell_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/chime_bell_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/chime_bell_1.ogg"
       },
       "original_file": "chaim.wav"
     },
     {
-      "file": "chime_bell_long.wav",
-      "name": "chime_bell_long",
+      "file": "chime_bell_2.wav",
+      "name": "chime_bell_2",
       "category": "楽器",
       "description": "チャイムベルが繰り返し鳴る音。通知・ベル演出。",
       "onomatopoeia": "キンコン2",
@@ -2574,9 +2574,9 @@
       "ai_description": "長い持続する連続する音程のある音（約9.8秒）。ベル音・通知音向き。ループ候補。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/chime_bell_long.wav",
-        "mp3": "https://utmgs.com/se/mp3/chime_bell_long.mp3",
-        "ogg": "https://utmgs.com/se/ogg/chime_bell_long.ogg"
+        "wav": "https://utmgs.com/se/wav/chime_bell_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/chime_bell_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/chime_bell_2.ogg"
       },
       "original_file": "chaim2.wav"
     },
@@ -2608,7 +2608,7 @@
       "duration_sec": 0.07,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -2622,8 +2622,8 @@
       "original_file": "cho.wav"
     },
     {
-      "file": "chu.wav",
-      "name": "chu",
+      "file": "chu_2.wav",
+      "name": "chu_2",
       "category": "鳴き声・人の声",
       "description": "鳴き声・声演出。",
       "onomatopoeia": "チュッ2",
@@ -2646,16 +2646,16 @@
       "duration_sec": 0.157,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "非常に短い単発のノイズ的な音（約0.2秒）。鳴き声・声向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/chu.wav",
-        "mp3": "https://utmgs.com/se/mp3/chu.mp3",
-        "ogg": "https://utmgs.com/se/ogg/chu.ogg"
+        "wav": "https://utmgs.com/se/wav/chu_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/chu_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/chu_2.ogg"
       },
       "original_file": "chu.wav"
     },
@@ -2688,7 +2688,7 @@
       "duration_sec": 0.102,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -2702,8 +2702,8 @@
       "original_file": "chu1.wav"
     },
     {
-      "file": "chu_2.wav",
-      "name": "chu_2",
+      "file": "chu_3.wav",
+      "name": "chu_3",
       "category": "鳴き声・人の声",
       "description": "低め。鳴き声・声演出。",
       "onomatopoeia": "チュッ3",
@@ -2725,16 +2725,16 @@
       "duration_sec": 0.315,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "短い単発の音（約0.3秒）。鳴き声・声向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/chu_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/chu_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/chu_2.ogg"
+        "wav": "https://utmgs.com/se/wav/chu_3.wav",
+        "mp3": "https://utmgs.com/se/mp3/chu_3.mp3",
+        "ogg": "https://utmgs.com/se/ogg/chu_3.ogg"
       },
       "original_file": "chu2.wav"
     },
@@ -2762,7 +2762,7 @@
       "duration_sec": 0.093,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -2801,7 +2801,7 @@
       "duration_sec": 1.386,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -2960,7 +2960,7 @@
       "duration_sec": 0.094,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -2978,7 +2978,7 @@
       "name": "ui_decide_low_short",
       "category": "決定音",
       "description": "低くこもった音。決定・選択のUI音。",
-      "onomatopoeia": "ドン5",
+      "onomatopoeia": "ドン4",
       "tags": [
         "UI",
         "決定",
@@ -3016,8 +3016,8 @@
       "original_file": "db1.wav"
     },
     {
-      "file": "denki.wav",
-      "name": "denki",
+      "file": "denki_1.wav",
+      "name": "denki_1",
       "category": "攻撃音・破壊音",
       "description": "電気の音。攻撃・破壊演出。",
       "onomatopoeia": "ザザッ",
@@ -3050,9 +3050,9 @@
       "ai_description": "やや短い持続する連続するノイズ的な明るい音（約1.5秒）。攻撃音・破壊音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/denki.wav",
-        "mp3": "https://utmgs.com/se/mp3/denki.mp3",
-        "ogg": "https://utmgs.com/se/ogg/denki.ogg"
+        "wav": "https://utmgs.com/se/wav/denki_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/denki_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/denki_1.ogg"
       },
       "original_file": "denki.wav"
     },
@@ -3099,8 +3099,8 @@
       "original_file": "denki__v2.wav"
     },
     {
-      "file": "densha.wav",
-      "name": "densha",
+      "file": "densha_1.wav",
+      "name": "densha_1",
       "category": "機械音・発射音",
       "description": "電車。発射・機械演出。",
       "onomatopoeia": "ガタンゴトン",
@@ -3136,9 +3136,9 @@
       "ai_description": "長い持続する連続する音程のある低くこもった音（約6.6秒）。機械音・発射音向き。ループ候補。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/densha.wav",
-        "mp3": "https://utmgs.com/se/mp3/densha.mp3",
-        "ogg": "https://utmgs.com/se/ogg/densha.ogg"
+        "wav": "https://utmgs.com/se/wav/densha_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/densha_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/densha_1.ogg"
       },
       "original_file": "densha.wav"
     },
@@ -3275,7 +3275,7 @@
       "name": "ui_decide_low_repeat_short",
       "category": "決定音",
       "description": "ノイズ音。決定・選択のUI音。",
-      "onomatopoeia": "ドン4",
+      "onomatopoeia": "ドン3",
       "tags": [
         "UI",
         "決定",
@@ -3310,48 +3310,6 @@
         "ogg": "https://utmgs.com/se/ogg/ui_decide_low_repeat_short.ogg"
       },
       "original_file": "dg__v2.wav"
-    },
-    {
-      "file": "doeu.wav",
-      "name": "doeu",
-      "category": "決定音",
-      "description": "決定音。決定・選択のUI音。",
-      "onomatopoeia": "ドン2",
-      "tags": [
-        "UI",
-        "決定",
-        "レトロ",
-        "ショート"
-      ],
-      "use_cases": [
-        "UI決定音",
-        "選択音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.23秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "低い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.225,
-      "sample_rate_hz": 22050,
-      "channels": 1,
-      "bit_depth": 8,
-      "is_8bit": true,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発のノイズ的な音（約0.2秒）。UI決定音・選択音向き。",
-      "metadata_confidence": "medium",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/doeu.wav",
-        "mp3": "https://utmgs.com/se/mp3/doeu.mp3",
-        "ogg": "https://utmgs.com/se/ogg/doeu.ogg"
-      },
-      "original_file": "doeu.wav"
     },
     {
       "file": "dogu.wav",
@@ -3416,7 +3374,7 @@
       "duration_sec": 0.189,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -3497,7 +3455,7 @@
       "duration_sec": 0.179,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -3511,8 +3469,8 @@
       "original_file": "fa.wav"
     },
     {
-      "file": "fau.wav",
-      "name": "fau",
+      "file": "fau_1.wav",
+      "name": "fau_1",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "ファウ",
@@ -3538,16 +3496,16 @@
       "duration_sec": 0.179,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "非常に短い単発の音程のある音（約0.2秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/fau.wav",
-        "mp3": "https://utmgs.com/se/mp3/fau.mp3",
-        "ogg": "https://utmgs.com/se/ogg/fau.ogg"
+        "wav": "https://utmgs.com/se/wav/fau_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/fau_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/fau_1.ogg"
       },
       "original_file": "fau.wav"
     },
@@ -3636,7 +3594,7 @@
       "name": "faufau_2",
       "category": "決定音",
       "description": "低め。決定・選択のUI音。",
-      "onomatopoeia": "ドン3",
+      "onomatopoeia": "ドン2",
       "tags": [
         "UI",
         "決定",
@@ -3700,7 +3658,7 @@
       "duration_sec": 0.19,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -3739,7 +3697,7 @@
       "duration_sec": 0.1,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -3815,7 +3773,7 @@
       "duration_sec": 1.977,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -3893,7 +3851,7 @@
       "duration_sec": 0.407,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -4011,7 +3969,7 @@
       "duration_sec": 0.116,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -4029,7 +3987,7 @@
       "name": "gon",
       "category": "その他",
       "description": "低め。単発アクセント。",
-      "onomatopoeia": "ドン19",
+      "onomatopoeia": "ドン10",
       "tags": [
         "アクセント",
         "レトロ",
@@ -4049,7 +4007,7 @@
       "duration_sec": 0.338,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -4067,7 +4025,7 @@
       "name": "ambient_roar_loop_29s",
       "category": "環境音",
       "description": "環境音ループ。",
-      "onomatopoeia": "ゴーッ6",
+      "onomatopoeia": "ゴーッ5",
       "tags": [
         "環境音",
         "ループ",
@@ -4088,7 +4046,7 @@
       "duration_sec": 28.577,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": true,
       "loop_confidence": "high",
@@ -4106,7 +4064,7 @@
       "name": "ambient_roar_loop_29s_2",
       "category": "環境音",
       "description": "環境音ループ。",
-      "onomatopoeia": "ゴーッ7",
+      "onomatopoeia": "ゴーッ6",
       "tags": [
         "環境音",
         "ループ",
@@ -4164,7 +4122,7 @@
       "duration_sec": "0.180272",
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -4207,7 +4165,7 @@
       "duration_sec": 0.402,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -4377,7 +4335,7 @@
       "duration_sec": 0.527,
       "sample_rate_hz": 22050,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -4420,7 +4378,7 @@
       "duration_sec": 0.267,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -4459,7 +4417,7 @@
       "duration_sec": 3.181,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": true,
       "loop_confidence": "medium",
@@ -4649,7 +4607,7 @@
       "duration_sec": 0.134,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -4667,7 +4625,7 @@
       "name": "hanabi_ambient_loop_29s",
       "category": "環境音",
       "description": "花火、低め。環境音ループ。",
-      "onomatopoeia": "ゴーッ8",
+      "onomatopoeia": "ゴーッ7",
       "tags": [
         "環境音",
         "ループ",
@@ -4688,7 +4646,7 @@
       "duration_sec": 28.577,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "medium",
@@ -4812,7 +4770,7 @@
       "duration_sec": 0.305,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -4854,7 +4812,7 @@
       "duration_sec": 3.25,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": true,
       "loop_confidence": "high",
@@ -5096,7 +5054,7 @@
       "duration_sec": 0.2,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -5135,7 +5093,7 @@
       "duration_sec": 0.071,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -5153,7 +5111,7 @@
       "name": "ambient_noise_loop_29s_2",
       "category": "環境音",
       "description": "ノイズ音。環境音ループ。",
-      "onomatopoeia": "ゴーッ5",
+      "onomatopoeia": "ゴーッ4",
       "tags": [
         "環境音",
         "ループ",
@@ -5175,7 +5133,7 @@
       "duration_sec": 28.577,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": true,
       "loop_confidence": "high",
@@ -5193,7 +5151,7 @@
       "name": "ambient_noise_loop_28s",
       "category": "環境音",
       "description": "ノイズ音。環境音ループ。",
-      "onomatopoeia": "ゴーッ3",
+      "onomatopoeia": "ゴーッ2",
       "tags": [
         "環境音",
         "ループ",
@@ -5215,7 +5173,7 @@
       "duration_sec": 28.298,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": true,
       "loop_confidence": "high",
@@ -5311,7 +5269,7 @@
       "name": "electronic_tone_iwiw",
       "category": "その他",
       "description": "電子音。汎用効果音。",
-      "onomatopoeia": "ピッ20",
+      "onomatopoeia": "ピッ18",
       "tags": [
         "アクセント",
         "電子音",
@@ -5470,7 +5428,7 @@
       "name": "hit_noise_short",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ13",
+      "onomatopoeia": "ザーッ12",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -5543,8 +5501,8 @@
       "original_file": "kaeru.wav"
     },
     {
-      "file": "kaichou.wav",
-      "name": "kaichou",
+      "file": "kaichou_1.wav",
+      "name": "kaichou_1",
       "category": "鳴き声・人の声",
       "description": "鳥の鳴き声風。鳴き声・声演出。",
       "onomatopoeia": "キィー",
@@ -5576,9 +5534,9 @@
       "ai_description": "非常に短い単発の音程のある音（約0.3秒）。鳴き声・声向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/kaichou.wav",
-        "mp3": "https://utmgs.com/se/mp3/kaichou.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kaichou.ogg"
+        "wav": "https://utmgs.com/se/wav/kaichou_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/kaichou_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/kaichou_1.ogg"
       },
       "original_file": "kaichou.wav"
     },
@@ -5650,7 +5608,7 @@
       "duration_sec": 0.091,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -5664,8 +5622,8 @@
       "original_file": "kamera.wav"
     },
     {
-      "file": "kaminari.wav",
-      "name": "kaminari",
+      "file": "kaminari_1.wav",
+      "name": "kaminari_1",
       "category": "自然音",
       "description": "低め。雷演出。",
       "onomatopoeia": "ゴロゴロ",
@@ -5697,9 +5655,9 @@
       "ai_description": "やや短い打撃的で減衰する単発の音（約1.0秒）。雷音・自然音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/kaminari.wav",
-        "mp3": "https://utmgs.com/se/mp3/kaminari.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kaminari.ogg"
+        "wav": "https://utmgs.com/se/wav/kaminari_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/kaminari_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/kaminari_1.ogg"
       },
       "original_file": "kaminari.wav"
     },
@@ -5913,280 +5871,6 @@
       "original_file": "ki-doar.wav"
     },
     {
-      "file": "kick_05f.wav",
-      "name": "kick_05f",
-      "category": "楽器",
-      "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン9",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "短い",
-        "約0.32秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "低くこもった",
-        "低い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.318,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "短い打撃的で減衰する単発の低くこもった音（約0.3秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/kick_05f.wav",
-        "mp3": "https://utmgs.com/se/mp3/kick_05f.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kick_05f.ogg"
-      },
-      "original_file": "kick_05f.wav"
-    },
-    {
-      "file": "kick_11c.wav",
-      "name": "kick_11c",
-      "category": "楽器",
-      "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン10",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "短い",
-        "約0.30秒",
-        "単発",
-        "打撃的で減衰する",
-        "音程のある音",
-        "低くこもった",
-        "低い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.302,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "短い打撃的で減衰する単発の音程のある低くこもった音（約0.3秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/kick_11c.wav",
-        "mp3": "https://utmgs.com/se/mp3/kick_11c.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kick_11c.ogg"
-      },
-      "original_file": "kick_11c.wav"
-    },
-    {
-      "file": "kick_11d.wav",
-      "name": "kick_11d",
-      "category": "楽器",
-      "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン11",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "短い",
-        "約0.38秒",
-        "単発",
-        "音程のある音",
-        "低くこもった",
-        "低い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.383,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "短い単発の音程のある低くこもった音（約0.4秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/kick_11d.wav",
-        "mp3": "https://utmgs.com/se/mp3/kick_11d.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kick_11d.ogg"
-      },
-      "original_file": "kick_11d.wav"
-    },
-    {
-      "file": "kick_11g.wav",
-      "name": "kick_11g",
-      "category": "楽器",
-      "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン12",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.25秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "音程のある音",
-        "低くこもった",
-        "低い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.252,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発の音程のある低くこもった音（約0.3秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/kick_11g.wav",
-        "mp3": "https://utmgs.com/se/mp3/kick_11g.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kick_11g.ogg"
-      },
-      "original_file": "kick_11g.wav"
-    },
-    {
-      "file": "kick_14g.wav",
-      "name": "kick_14g",
-      "category": "楽器",
-      "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン13",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.13秒",
-        "単発",
-        "鋭い立ち上がり",
-        "音程のある音",
-        "低くこもった",
-        "低い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.129,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い単発の音程のある低くこもった音（約0.1秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/kick_14g.wav",
-        "mp3": "https://utmgs.com/se/mp3/kick_14g.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kick_14g.ogg"
-      },
-      "original_file": "kick_14g.wav"
-    },
-    {
-      "file": "kick_14j.wav",
-      "name": "kick_14j",
-      "category": "楽器",
-      "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン14",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.25秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "音程のある音",
-        "低くこもった",
-        "低い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.253,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発の音程のある低くこもった音（約0.3秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/kick_14j.wav",
-        "mp3": "https://utmgs.com/se/mp3/kick_14j.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kick_14j.ogg"
-      },
-      "original_file": "kick_14j.wav"
-    },
-    {
-      "file": "kick_23k.wav",
-      "name": "kick_23k",
-      "category": "楽器",
-      "description": "キックドラムの短い音。",
-      "onomatopoeia": "ドン15",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "短い",
-        "約0.34秒",
-        "数回の発音",
-        "打撃的で減衰する",
-        "音程のある音",
-        "低くこもった",
-        "低い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.344,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "短い打撃的で減衰する音程のある低くこもった音（約0.3秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/kick_23k.wav",
-        "mp3": "https://utmgs.com/se/mp3/kick_23k.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kick_23k.ogg"
-      },
-      "original_file": "kick_23k.wav"
-    },
-    {
       "file": "kiiin.wav",
       "name": "kiiin",
       "category": "機械音・発射音",
@@ -6341,7 +6025,7 @@
       "duration_sec": 0.679,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -6426,7 +6110,7 @@
       "duration_sec": 0.386,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -6470,7 +6154,7 @@
       "duration_sec": 0.072,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -6488,7 +6172,7 @@
       "name": "hit_noise_short_2",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ14",
+      "onomatopoeia": "ザーッ13",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -6528,7 +6212,7 @@
       "name": "hit_noise_short_3",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ15",
+      "onomatopoeia": "ザーッ14",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -6567,7 +6251,7 @@
       "name": "hit_noise_short_4",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ16",
+      "onomatopoeia": "ザーッ15",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -6671,7 +6355,7 @@
       "duration_sec": 0.141,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -6689,7 +6373,7 @@
       "name": "ui_decide_low_kon_1",
       "category": "決定音",
       "description": "低くこもった音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ12",
+      "onomatopoeia": "ピッ11",
       "tags": [
         "UI",
         "決定"
@@ -6730,7 +6414,7 @@
       "name": "ui_decide_low_kon1_short",
       "category": "決定音",
       "description": "低くこもった音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ11",
+      "onomatopoeia": "ピッ10",
       "tags": [
         "UI",
         "決定",
@@ -6965,8 +6649,8 @@
       "original_file": "kyo2.wav"
     },
     {
-      "file": "ui_decide_kyo2_short.wav",
-      "name": "ui_decide_kyo2_short",
+      "file": "ui_decide_kyo_1.wav",
+      "name": "ui_decide_kyo_1",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "キョッ",
@@ -7000,15 +6684,15 @@
       "ai_description": "非常に短い打撃的で減衰する単発の音程のある音（約0.1秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/ui_decide_kyo2_short.wav",
-        "mp3": "https://utmgs.com/se/mp3/ui_decide_kyo2_short.mp3",
-        "ogg": "https://utmgs.com/se/ogg/ui_decide_kyo2_short.ogg"
+        "wav": "https://utmgs.com/se/wav/ui_decide_kyo_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/ui_decide_kyo_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/ui_decide_kyo_1.ogg"
       },
       "original_file": "kyo2__v2.wav"
     },
     {
-      "file": "ui_decide_kyop.wav",
-      "name": "ui_decide_kyop",
+      "file": "ui_decide_kyop_1.wav",
+      "name": "ui_decide_kyop_1",
       "category": "決定音",
       "description": "高め。決定・選択のUI音。",
       "onomatopoeia": "キョプッ",
@@ -7043,15 +6727,15 @@
       "ai_description": "やや短い打撃的で減衰する単発の音程のある音（約1.2秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/ui_decide_kyop.wav",
-        "mp3": "https://utmgs.com/se/mp3/ui_decide_kyop.mp3",
-        "ogg": "https://utmgs.com/se/ogg/ui_decide_kyop.ogg"
+        "wav": "https://utmgs.com/se/wav/ui_decide_kyop_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/ui_decide_kyop_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/ui_decide_kyop_1.ogg"
       },
       "original_file": "kyop.wav"
     },
     {
-      "file": "ui_decide_kyop_short.wav",
-      "name": "ui_decide_kyop_short",
+      "file": "ui_decide_kyop_2.wav",
+      "name": "ui_decide_kyop_2",
       "category": "決定音",
       "description": "高め。決定・選択のUI音。",
       "onomatopoeia": "キョプッ2",
@@ -7085,15 +6769,15 @@
       "ai_description": "非常に短い単発の音程のある音（約0.2秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/ui_decide_kyop_short.wav",
-        "mp3": "https://utmgs.com/se/mp3/ui_decide_kyop_short.mp3",
-        "ogg": "https://utmgs.com/se/ogg/ui_decide_kyop_short.ogg"
+        "wav": "https://utmgs.com/se/wav/ui_decide_kyop_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/ui_decide_kyop_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/ui_decide_kyop_2.ogg"
       },
       "original_file": "kyop__v2.wav"
     },
     {
-      "file": "kyu.wav",
-      "name": "kyu",
+      "file": "kyu_1.wav",
+      "name": "kyu_1",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "キュッ",
@@ -7123,15 +6807,15 @@
       "ai_description": "非常に短い単発の音（約0.1秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/kyu.wav",
-        "mp3": "https://utmgs.com/se/mp3/kyu.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kyu.ogg"
+        "wav": "https://utmgs.com/se/wav/kyu_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/kyu_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/kyu_1.ogg"
       },
       "original_file": "kyu.wav"
     },
     {
-      "file": "kyu_1.wav",
-      "name": "kyu_1",
+      "file": "kyu_4.wav",
+      "name": "kyu_4",
       "category": "決定音",
       "description": "高め。決定・選択のUI音。",
       "onomatopoeia": "キュッ4",
@@ -7163,15 +6847,15 @@
       "ai_description": "やや短い打撃的で減衰する単発の音（約1.1秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/kyu_1.wav",
-        "mp3": "https://utmgs.com/se/mp3/kyu_1.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kyu_1.ogg"
+        "wav": "https://utmgs.com/se/wav/kyu_4.wav",
+        "mp3": "https://utmgs.com/se/mp3/kyu_4.mp3",
+        "ogg": "https://utmgs.com/se/ogg/kyu_4.ogg"
       },
       "original_file": "kyu1.wav"
     },
     {
-      "file": "kyu1_2.wav",
-      "name": "kyu1_2",
+      "file": "kyu_2.wav",
+      "name": "kyu_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "キュッ2",
@@ -7204,15 +6888,15 @@
       "ai_description": "非常に短い打撃的で減衰する単発のノイズ的な音（約0.1秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/kyu1_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/kyu1_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kyu1_2.ogg"
+        "wav": "https://utmgs.com/se/wav/kyu_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/kyu_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/kyu_2.ogg"
       },
       "original_file": "kyu1__v2.wav"
     },
     {
-      "file": "kyu_2.wav",
-      "name": "kyu_2",
+      "file": "kyu_5.wav",
+      "name": "kyu_5",
       "category": "決定音",
       "description": "高め。決定・選択のUI音。",
       "onomatopoeia": "キュッ5",
@@ -7247,15 +6931,15 @@
       "ai_description": "やや短い打撃的で減衰する単発の音程のある音（約1.1秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/kyu_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/kyu_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kyu_2.ogg"
+        "wav": "https://utmgs.com/se/wav/kyu_5.wav",
+        "mp3": "https://utmgs.com/se/mp3/kyu_5.mp3",
+        "ogg": "https://utmgs.com/se/ogg/kyu_5.ogg"
       },
       "original_file": "kyu2.wav"
     },
     {
-      "file": "kyu2_2.wav",
-      "name": "kyu2_2",
+      "file": "kyu_3.wav",
+      "name": "kyu_3",
       "category": "決定音",
       "description": "高め。決定・選択のUI音。",
       "onomatopoeia": "キュッ3",
@@ -7290,15 +6974,15 @@
       "ai_description": "非常に短い打撃的で減衰する単発の音程のある音（約0.1秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/kyu2_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/kyu2_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kyu2_2.ogg"
+        "wav": "https://utmgs.com/se/wav/kyu_3.wav",
+        "mp3": "https://utmgs.com/se/mp3/kyu_3.mp3",
+        "ogg": "https://utmgs.com/se/ogg/kyu_3.ogg"
       },
       "original_file": "kyu2__v2.wav"
     },
     {
-      "file": "ui_decide_kyuko.wav",
-      "name": "ui_decide_kyuko",
+      "file": "ui_decide_kyuko_1.wav",
+      "name": "ui_decide_kyuko_1",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "キュコッ",
@@ -7328,15 +7012,15 @@
       "ai_description": "やや短い単発の音程のある音（約1.2秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/ui_decide_kyuko.wav",
-        "mp3": "https://utmgs.com/se/mp3/ui_decide_kyuko.mp3",
-        "ogg": "https://utmgs.com/se/ogg/ui_decide_kyuko.ogg"
+        "wav": "https://utmgs.com/se/wav/ui_decide_kyuko_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/ui_decide_kyuko_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/ui_decide_kyuko_1.ogg"
       },
       "original_file": "kyuko.wav"
     },
     {
-      "file": "ui_decide_kyuko_short.wav",
-      "name": "ui_decide_kyuko_short",
+      "file": "ui_decide_kyuko_2.wav",
+      "name": "ui_decide_kyuko_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "キュコッ2",
@@ -7366,9 +7050,9 @@
       "ai_description": "非常に短い単発の音程のある音（約0.2秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/ui_decide_kyuko_short.wav",
-        "mp3": "https://utmgs.com/se/mp3/ui_decide_kyuko_short.mp3",
-        "ogg": "https://utmgs.com/se/ogg/ui_decide_kyuko_short.ogg"
+        "wav": "https://utmgs.com/se/wav/ui_decide_kyuko_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/ui_decide_kyuko_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/ui_decide_kyuko_2.ogg"
       },
       "original_file": "kyuko__v2.wav"
     },
@@ -7452,8 +7136,8 @@
       "original_file": "lighter.wav"
     },
     {
-      "file": "machine_gun.wav",
-      "name": "machine_gun",
+      "file": "machine_gun_1.wav",
+      "name": "machine_gun_1",
       "category": "機械音・発射音",
       "description": "発射・機械演出。",
       "onomatopoeia": "ダダダダ",
@@ -7490,9 +7174,9 @@
       "ai_description": "中程度の長さの持続する連続する音程のある音（約2.0秒）。機械音・発射音向き。ループ候補。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/machine_gun.wav",
-        "mp3": "https://utmgs.com/se/mp3/machine_gun.mp3",
-        "ogg": "https://utmgs.com/se/ogg/machine_gun.ogg"
+        "wav": "https://utmgs.com/se/wav/machine_gun_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/machine_gun_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/machine_gun_1.ogg"
       },
       "original_file": "masingun.wav"
     },
@@ -7604,7 +7288,7 @@
       "duration_sec": 5,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": true,
       "loop_confidence": "high",
@@ -7660,7 +7344,7 @@
       "name": "long_mix_1m16s",
       "category": "その他",
       "description": "長いミックス音。演出や環境音の土台。",
-      "onomatopoeia": "ザーッ17",
+      "onomatopoeia": "ザーッ16",
       "tags": [
         "アクセント",
         "ショート"
@@ -7679,7 +7363,7 @@
       "duration_sec": 76.6,
       "sample_rate_hz": null,
       "channels": null,
-      "bit_depth": null,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "medium",
@@ -7697,7 +7381,7 @@
       "name": "ui_decide_low_mo_1",
       "category": "決定音",
       "description": "低くこもった音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ14",
+      "onomatopoeia": "ピッ13",
       "tags": [
         "UI",
         "決定"
@@ -7738,7 +7422,7 @@
       "name": "ui_decide_low_mo1_short",
       "category": "決定音",
       "description": "低くこもった音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ13",
+      "onomatopoeia": "ピッ12",
       "tags": [
         "UI",
         "決定",
@@ -7779,7 +7463,7 @@
       "name": "instrument_tone_module_6_12",
       "category": "楽器",
       "description": "オルガン風シンセの持続音。",
-      "onomatopoeia": "ポーン4",
+      "onomatopoeia": "ポーン2",
       "tags": [
         "楽器",
         "電子音"
@@ -7815,8 +7499,8 @@
       "original_file": "module6.wav12.wav"
     },
     {
-      "file": "mokin.wav",
-      "name": "mokin",
+      "file": "mok_1.wav",
+      "name": "mok_1",
       "category": "決定音",
       "description": "木琴風の電子音。決定・選択のUI音。",
       "onomatopoeia": "コンコン",
@@ -7851,15 +7535,15 @@
       "ai_description": "非常に短い単発の音程のある音（約0.0秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/mokin.wav",
-        "mp3": "https://utmgs.com/se/mp3/mokin.mp3",
-        "ogg": "https://utmgs.com/se/ogg/mokin.ogg"
+        "wav": "https://utmgs.com/se/wav/mok_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/mok_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/mok_1.ogg"
       },
       "original_file": "mokin.wav"
     },
     {
-      "file": "mokkin.wav",
-      "name": "mokkin",
+      "file": "mok_2.wav",
+      "name": "mok_2",
       "category": "決定音",
       "description": "木琴風の電子音。決定・選択のUI音。",
       "onomatopoeia": "コンコン2",
@@ -7895,15 +7579,15 @@
       "ai_description": "非常に短い打撃的で減衰する単発の音程のある音（約0.0秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/mokkin.wav",
-        "mp3": "https://utmgs.com/se/mp3/mokkin.mp3",
-        "ogg": "https://utmgs.com/se/ogg/mokkin.ogg"
+        "wav": "https://utmgs.com/se/wav/mok_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/mok_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/mok_2.ogg"
       },
       "original_file": "mokkin.wav"
     },
     {
-      "file": "mokkkin.wav",
-      "name": "mokkkin",
+      "file": "mok_3.wav",
+      "name": "mok_3",
       "category": "決定音",
       "description": "木琴風の電子音。決定・選択のUI音。",
       "onomatopoeia": "コンコン3",
@@ -7938,15 +7622,15 @@
       "ai_description": "非常に短い打撃的で減衰する単発の音程のある音（約0.1秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/mokkkin.wav",
-        "mp3": "https://utmgs.com/se/mp3/mokkkin.mp3",
-        "ogg": "https://utmgs.com/se/ogg/mokkkin.ogg"
+        "wav": "https://utmgs.com/se/wav/mok_3.wav",
+        "mp3": "https://utmgs.com/se/mp3/mok_3.mp3",
+        "ogg": "https://utmgs.com/se/ogg/mok_3.ogg"
       },
       "original_file": "mokkkin.wav"
     },
     {
-      "file": "muchi.wav",
-      "name": "muchi",
+      "file": "muchi_1.wav",
+      "name": "muchi_1",
       "category": "その他",
       "description": "鞭、明るい。汎用効果音。",
       "onomatopoeia": "ビシッ",
@@ -7976,9 +7660,9 @@
       "ai_description": "短い単発のノイズ的な明るい音（約0.3秒）。ファイル名からは用途不明で、解析上は汎用効果音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/muchi.wav",
-        "mp3": "https://utmgs.com/se/mp3/muchi.mp3",
-        "ogg": "https://utmgs.com/se/ogg/muchi.ogg"
+        "wav": "https://utmgs.com/se/wav/muchi_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/muchi_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/muchi_1.ogg"
       },
       "original_file": "muchi.wav"
     },
@@ -8046,7 +7730,7 @@
       "duration_sec": 0.058,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -8462,7 +8146,7 @@
       "duration_sec": 1.347,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -8520,7 +8204,7 @@
       "name": "open_hihat_25",
       "category": "楽器",
       "description": "ハイハット（オープン）の高めの音。",
-      "onomatopoeia": "チッ8",
+      "onomatopoeia": "チッ",
       "tags": [
         "楽器",
         "ドラム",
@@ -8545,7 +8229,7 @@
       "duration_sec": 0.25,
       "sample_rate_hz": 44100,
       "channels": 1,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -8668,7 +8352,7 @@
       "duration_sec": 0.142,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -8686,7 +8370,7 @@
       "name": "pop_noise_short",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ18",
+      "onomatopoeia": "ザーッ17",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -8761,8 +8445,8 @@
       "original_file": "pachi.wav"
     },
     {
-      "file": "pan.wav",
-      "name": "pan",
+      "file": "pan_1.wav",
+      "name": "pan_1",
       "category": "機械音・発射音",
       "description": "発射・機械演出。",
       "onomatopoeia": "パン",
@@ -8797,9 +8481,9 @@
       "ai_description": "短い打撃的で減衰する単発の音程のある音（約0.6秒）。機械音・発射音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/pan.wav",
-        "mp3": "https://utmgs.com/se/mp3/pan.mp3",
-        "ogg": "https://utmgs.com/se/ogg/pan.ogg"
+        "wav": "https://utmgs.com/se/wav/pan_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/pan_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/pan_1.ogg"
       },
       "original_file": "pan.wav"
     },
@@ -8947,7 +8631,7 @@
       "duration_sec": 0.207,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -9120,7 +8804,7 @@
       "duration_sec": "0.092018",
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -9159,7 +8843,7 @@
       "duration_sec": 0.167,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -9173,8 +8857,8 @@
       "original_file": "pikabu.wav"
     },
     {
-      "file": "piko.wav",
-      "name": "piko",
+      "file": "piko_1.wav",
+      "name": "piko_1",
       "category": "決定音",
       "description": "ビコン / ピコッ。決定・選択のUI音。",
       "onomatopoeia": "ビコン",
@@ -9208,9 +8892,9 @@
       "ai_description": "非常に短い単発の音程のある音（約0.1秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/piko.wav",
-        "mp3": "https://utmgs.com/se/mp3/piko.mp3",
-        "ogg": "https://utmgs.com/se/ogg/piko.ogg"
+        "wav": "https://utmgs.com/se/wav/piko_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/piko_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/piko_1.ogg"
       },
       "original_file": "piko.wav"
     },
@@ -9257,8 +8941,8 @@
       "original_file": "piko__v2.wav"
     },
     {
-      "file": "pikoon.wav",
-      "name": "pikoon",
+      "file": "pikoon_1.wav",
+      "name": "pikoon_1",
       "category": "決定音",
       "description": "正解音。ピコーン。",
       "onomatopoeia": "ピコーン",
@@ -9293,9 +8977,9 @@
       "ai_description": "短い単発の音程のある音（約0.3秒）。正解音・UI決定音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/pikoon.wav",
-        "mp3": "https://utmgs.com/se/mp3/pikoon.mp3",
-        "ogg": "https://utmgs.com/se/ogg/pikoon.ogg"
+        "wav": "https://utmgs.com/se/wav/pikoon_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/pikoon_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/pikoon_1.ogg"
       },
       "original_file": "pikoon.wav"
     },
@@ -9329,7 +9013,7 @@
       "duration_sec": 0.3,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -9369,7 +9053,7 @@
       "duration_sec": 0.086,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -9487,7 +9171,7 @@
       "duration_sec": 0.202,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -9713,7 +9397,7 @@
       "name": "ui_decide_poa_1",
       "category": "決定音",
       "description": "音程のある音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ16",
+      "onomatopoeia": "ピッ15",
       "tags": [
         "UI",
         "決定"
@@ -9753,7 +9437,7 @@
       "name": "ui_decide_poa1_short",
       "category": "決定音",
       "description": "音程のある音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ15",
+      "onomatopoeia": "ピッ14",
       "tags": [
         "UI",
         "決定",
@@ -9789,8 +9473,8 @@
       "original_file": "poa1__v2.wav"
     },
     {
-      "file": "poi.wav",
-      "name": "poi",
+      "file": "poi_1.wav",
+      "name": "poi_1",
       "category": "決定音",
       "description": "高め。決定・選択のUI音。",
       "onomatopoeia": "ポイッ",
@@ -9818,16 +9502,16 @@
       "duration_sec": 0.101,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "非常に短い打撃的で減衰する単発の音程のある音（約0.1秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/poi.wav",
-        "mp3": "https://utmgs.com/se/mp3/poi.mp3",
-        "ogg": "https://utmgs.com/se/ogg/poi.ogg"
+        "wav": "https://utmgs.com/se/wav/poi_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/poi_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/poi_1.ogg"
       },
       "original_file": "poi.wav"
     },
@@ -9873,8 +9557,8 @@
       "original_file": "poi2.wav"
     },
     {
-      "file": "poi_2_reverb.wav",
-      "name": "poi_2_reverb",
+      "file": "poi_3.wav",
+      "name": "poi_3",
       "category": "決定音",
       "description": "ポイッ２（リバーブ付き）。決定・選択のUI音。",
       "onomatopoeia": "ポイッ3",
@@ -9900,22 +9584,22 @@
       "duration_sec": 0.19,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "非常に短い単発の音程のある音（約0.2秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/poi_2_reverb.wav",
-        "mp3": "https://utmgs.com/se/mp3/poi_2_reverb.mp3",
-        "ogg": "https://utmgs.com/se/ogg/poi_2_reverb.ogg"
+        "wav": "https://utmgs.com/se/wav/poi_3.wav",
+        "mp3": "https://utmgs.com/se/mp3/poi_3.mp3",
+        "ogg": "https://utmgs.com/se/ogg/poi_3.ogg"
       },
       "original_file": "poi2re.wav"
     },
     {
-      "file": "poi_reverb.wav",
-      "name": "poi_reverb",
+      "file": "poi_4.wav",
+      "name": "poi_4",
       "category": "決定音",
       "description": "ポイッ（リバーブ付き）。決定・選択のUI音。",
       "onomatopoeia": "ポイッ4",
@@ -9942,22 +9626,22 @@
       "duration_sec": 0.101,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "非常に短い単発の音程のある音（約0.1秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/poi_reverb.wav",
-        "mp3": "https://utmgs.com/se/mp3/poi_reverb.mp3",
-        "ogg": "https://utmgs.com/se/ogg/poi_reverb.ogg"
+        "wav": "https://utmgs.com/se/wav/poi_4.wav",
+        "mp3": "https://utmgs.com/se/mp3/poi_4.mp3",
+        "ogg": "https://utmgs.com/se/ogg/poi_4.ogg"
       },
       "original_file": "poire.wav"
     },
     {
-      "file": "poka.wav",
-      "name": "poka",
+      "file": "poka_1.wav",
+      "name": "poka_1",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "ぽかっ",
@@ -9993,15 +9677,15 @@
       "ai_description": "非常に短い打撃的で減衰する単発の音程のある音（約0.2秒）。打撃音・攻撃音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/poka.wav",
-        "mp3": "https://utmgs.com/se/mp3/poka.mp3",
-        "ogg": "https://utmgs.com/se/ogg/poka.ogg"
+        "wav": "https://utmgs.com/se/wav/poka_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/poka_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/poka_1.ogg"
       },
       "original_file": "poka.wav"
     },
     {
-      "file": "poka_1.wav",
-      "name": "poka_1",
+      "file": "poka_2.wav",
+      "name": "poka_2",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "ぽかっ2",
@@ -10028,22 +9712,22 @@
       "duration_sec": 0.149,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "非常に短い単発の音程のある音（約0.1秒）。打撃音・攻撃音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/poka_1.wav",
-        "mp3": "https://utmgs.com/se/mp3/poka_1.mp3",
-        "ogg": "https://utmgs.com/se/ogg/poka_1.ogg"
+        "wav": "https://utmgs.com/se/wav/poka_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/poka_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/poka_2.ogg"
       },
       "original_file": "poka1.wav"
     },
     {
-      "file": "poka_2.wav",
-      "name": "poka_2",
+      "file": "poka_3.wav",
+      "name": "poka_3",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "ぽかっ3",
@@ -10076,15 +9760,15 @@
       "ai_description": "非常に短い単発の音（約0.1秒）。打撃音・攻撃音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/poka_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/poka_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/poka_2.ogg"
+        "wav": "https://utmgs.com/se/wav/poka_3.wav",
+        "mp3": "https://utmgs.com/se/mp3/poka_3.mp3",
+        "ogg": "https://utmgs.com/se/ogg/poka_3.ogg"
       },
       "original_file": "poka2.wav"
     },
     {
-      "file": "poka_3.wav",
-      "name": "poka_3",
+      "file": "poka_4.wav",
+      "name": "poka_4",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "ぽかっ4",
@@ -10118,9 +9802,9 @@
       "ai_description": "非常に短い単発のノイズ的な音（約0.0秒）。打撃音・攻撃音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/poka_3.wav",
-        "mp3": "https://utmgs.com/se/mp3/poka_3.mp3",
-        "ogg": "https://utmgs.com/se/ogg/poka_3.ogg"
+        "wav": "https://utmgs.com/se/wav/poka_4.wav",
+        "mp3": "https://utmgs.com/se/mp3/poka_4.mp3",
+        "ogg": "https://utmgs.com/se/ogg/poka_4.ogg"
       },
       "original_file": "poka3.wav"
     },
@@ -10196,7 +9880,7 @@
       "duration_sec": 0.116,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -10210,8 +9894,8 @@
       "original_file": "poko.wav"
     },
     {
-      "file": "pon.wav",
-      "name": "pon",
+      "file": "pon_1.wav",
+      "name": "pon_1",
       "category": "決定音",
       "description": "決定・選択のUI音。",
       "onomatopoeia": "ポンッ",
@@ -10239,16 +9923,16 @@
       "duration_sec": 0.07,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "非常に短い打撃的で減衰する単発の音程のある音（約0.1秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/pon.wav",
-        "mp3": "https://utmgs.com/se/mp3/pon.mp3",
-        "ogg": "https://utmgs.com/se/ogg/pon.ogg"
+        "wav": "https://utmgs.com/se/wav/pon_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/pon_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/pon_1.ogg"
       },
       "original_file": "pon.wav"
     },
@@ -10280,7 +9964,7 @@
       "duration_sec": 0.157,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -10377,7 +10061,7 @@
       "name": "pop_noise_short_2",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ19",
+      "onomatopoeia": "ザーッ18",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -10417,7 +10101,7 @@
       "name": "pop_noise_short_3",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ20",
+      "onomatopoeia": "ザーッ19",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -10456,7 +10140,7 @@
       "name": "pop_noise_short_4",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ21",
+      "onomatopoeia": "ザーッ20",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -10495,7 +10179,7 @@
       "name": "pop_noise_short_5",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ザーッ22",
+      "onomatopoeia": "ザーッ21",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -10559,7 +10243,7 @@
       "duration_sec": 0.1,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -10600,7 +10284,7 @@
       "duration_sec": 0.1,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -10618,7 +10302,7 @@
       "name": "ratman",
       "category": "その他",
       "description": "低めの短いノイズ音。汎用効果音。",
-      "onomatopoeia": "ザーッ23",
+      "onomatopoeia": "ザーッ22",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -10680,7 +10364,7 @@
       "duration_sec": 0.033,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -11044,7 +10728,7 @@
       "name": "short_high_tone",
       "category": "その他",
       "description": "高め電子音。汎用効果音。",
-      "onomatopoeia": "ポーン10",
+      "onomatopoeia": "ポーン8",
       "tags": [
         "アクセント",
         "電子音",
@@ -11067,7 +10751,7 @@
       "duration_sec": 0.027,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -11085,7 +10769,7 @@
       "name": "short_noise_high",
       "category": "その他",
       "description": "ノイズ音。汎用効果音。",
-      "onomatopoeia": "ザーッ24",
+      "onomatopoeia": "ザーッ23",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -11124,7 +10808,7 @@
       "name": "short_hit_high",
       "category": "その他",
       "description": "ノイズ音。単発アクセント。",
-      "onomatopoeia": "ピッ22",
+      "onomatopoeia": "ピッ20",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -11147,7 +10831,7 @@
       "duration_sec": 0.093,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -11243,8 +10927,8 @@
       "original_file": "sairen2.wav"
     },
     {
-      "file": "scratch_1_5.wav",
-      "name": "scratch_1_5",
+      "file": "scratch_2.wav",
+      "name": "scratch_2",
       "category": "その他",
       "description": "引っかく音。汎用効果音。",
       "onomatopoeia": "カリカリ2",
@@ -11272,9 +10956,9 @@
       "ai_description": "非常に短い単発の音（約0.2秒）。ファイル名からは用途不明で、解析上は汎用効果音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/scratch_1_5.wav",
-        "mp3": "https://utmgs.com/se/mp3/scratch_1_5.mp3",
-        "ogg": "https://utmgs.com/se/ogg/scratch_1_5.ogg"
+        "wav": "https://utmgs.com/se/wav/scratch_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/scratch_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/scratch_2.ogg"
       },
       "original_file": "scrach1.5.wav"
     },
@@ -11318,8 +11002,8 @@
       "original_file": "scrach1.wav"
     },
     {
-      "file": "scratch_2_5.wav",
-      "name": "scratch_2_5",
+      "file": "scratch_4.wav",
+      "name": "scratch_4",
       "category": "その他",
       "description": "引っかく音。汎用効果音。",
       "onomatopoeia": "カリカリ4",
@@ -11349,15 +11033,15 @@
       "ai_description": "非常に短い単発のノイズ的な音（約0.2秒）。ファイル名からは用途不明で、解析上は汎用効果音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/scratch_2_5.wav",
-        "mp3": "https://utmgs.com/se/mp3/scratch_2_5.mp3",
-        "ogg": "https://utmgs.com/se/ogg/scratch_2_5.ogg"
+        "wav": "https://utmgs.com/se/wav/scratch_4.wav",
+        "mp3": "https://utmgs.com/se/mp3/scratch_4.mp3",
+        "ogg": "https://utmgs.com/se/ogg/scratch_4.ogg"
       },
       "original_file": "scrach2.5.wav"
     },
     {
-      "file": "scratch_2.wav",
-      "name": "scratch_2",
+      "file": "scratch_3.wav",
+      "name": "scratch_3",
       "category": "その他",
       "description": "引っかく音、高め。汎用効果音。",
       "onomatopoeia": "カリカリ3",
@@ -11389,15 +11073,15 @@
       "ai_description": "非常に短い単発の音程のある音（約0.1秒）。ファイル名からは用途不明で、解析上は汎用効果音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/scratch_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/scratch_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/scratch_2.ogg"
+        "wav": "https://utmgs.com/se/wav/scratch_3.wav",
+        "mp3": "https://utmgs.com/se/mp3/scratch_3.mp3",
+        "ogg": "https://utmgs.com/se/ogg/scratch_3.ogg"
       },
       "original_file": "scrach2.wav"
     },
     {
-      "file": "scratch_3.wav",
-      "name": "scratch_3",
+      "file": "scratch_5.wav",
+      "name": "scratch_5",
       "category": "その他",
       "description": "引っかく音、高め。汎用効果音。",
       "onomatopoeia": "カリカリ5",
@@ -11430,15 +11114,15 @@
       "ai_description": "非常に短い単発の音程のある明るい音（約0.1秒）。ファイル名からは用途不明で、解析上は汎用効果音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/scratch_3.wav",
-        "mp3": "https://utmgs.com/se/mp3/scratch_3.mp3",
-        "ogg": "https://utmgs.com/se/ogg/scratch_3.ogg"
+        "wav": "https://utmgs.com/se/wav/scratch_5.wav",
+        "mp3": "https://utmgs.com/se/mp3/scratch_5.mp3",
+        "ogg": "https://utmgs.com/se/ogg/scratch_5.ogg"
       },
       "original_file": "scrach3.wav"
     },
     {
-      "file": "scratch_4.wav",
-      "name": "scratch_4",
+      "file": "scratch_6.wav",
+      "name": "scratch_6",
       "category": "その他",
       "description": "引っかく音。汎用効果音。",
       "onomatopoeia": "カリカリ6",
@@ -11466,15 +11150,15 @@
       "ai_description": "非常に短い単発の音（約0.2秒）。ファイル名からは用途不明で、解析上は汎用効果音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/scratch_4.wav",
-        "mp3": "https://utmgs.com/se/mp3/scratch_4.mp3",
-        "ogg": "https://utmgs.com/se/ogg/scratch_4.ogg"
+        "wav": "https://utmgs.com/se/wav/scratch_6.wav",
+        "mp3": "https://utmgs.com/se/mp3/scratch_6.mp3",
+        "ogg": "https://utmgs.com/se/ogg/scratch_6.ogg"
       },
       "original_file": "scrach4.wav"
     },
     {
-      "file": "scratch_5.wav",
-      "name": "scratch_5",
+      "file": "scratch_7.wav",
+      "name": "scratch_7",
       "category": "その他",
       "description": "引っかく音。汎用効果音。",
       "onomatopoeia": "カリカリ7",
@@ -11504,9 +11188,9 @@
       "ai_description": "非常に短い単発のノイズ的な音（約0.2秒）。ファイル名からは用途不明で、解析上は汎用効果音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/scratch_5.wav",
-        "mp3": "https://utmgs.com/se/mp3/scratch_5.mp3",
-        "ogg": "https://utmgs.com/se/ogg/scratch_5.ogg"
+        "wav": "https://utmgs.com/se/wav/scratch_7.wav",
+        "mp3": "https://utmgs.com/se/mp3/scratch_7.mp3",
+        "ogg": "https://utmgs.com/se/ogg/scratch_7.ogg"
       },
       "original_file": "scrach5.wav"
     },
@@ -11704,8 +11388,8 @@
       "original_file": "shu3.wav"
     },
     {
-      "file": "shinpi.wav",
-      "name": "shinpi",
+      "file": "shinpi_3.wav",
+      "name": "shinpi_3",
       "category": "その他",
       "description": "高め電子音。魔法・神秘的な演出。",
       "onomatopoeia": "キラーン3",
@@ -11743,15 +11427,15 @@
       "ai_description": "中程度の長さの持続する音程のある明るい音（約2.5秒）。魔法・神秘音・演出音向き。ループ候補。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/shinpi.wav",
-        "mp3": "https://utmgs.com/se/mp3/shinpi.mp3",
-        "ogg": "https://utmgs.com/se/ogg/shinpi.ogg"
+        "wav": "https://utmgs.com/se/wav/shinpi_3.wav",
+        "mp3": "https://utmgs.com/se/mp3/shinpi_3.mp3",
+        "ogg": "https://utmgs.com/se/ogg/shinpi_3.ogg"
       },
       "original_file": "sinpi.wav"
     },
     {
-      "file": "shinpi_2.wav",
-      "name": "shinpi_2",
+      "file": "shinpi_1.wav",
+      "name": "shinpi_1",
       "category": "決定音",
       "description": "ノイズ音。魔法・神秘的な演出。",
       "onomatopoeia": "キラーン",
@@ -11787,15 +11471,15 @@
       "ai_description": "非常に短い単発のノイズ的な音（約0.0秒）。魔法・神秘音・演出音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/shinpi_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/shinpi_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/shinpi_2.ogg"
+        "wav": "https://utmgs.com/se/wav/shinpi_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/shinpi_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/shinpi_1.ogg"
       },
       "original_file": "sinpi2.wav"
     },
     {
-      "file": "shinpi_3.wav",
-      "name": "shinpi_3",
+      "file": "shinpi_2.wav",
+      "name": "shinpi_2",
       "category": "機械音・発射音",
       "description": "高め電子音。魔法・神秘的な演出。",
       "onomatopoeia": "キラーン2",
@@ -11833,9 +11517,9 @@
       "ai_description": "非常に短い単発の音程のある明るい音（約0.1秒）。魔法・神秘音・演出音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/shinpi_3.wav",
-        "mp3": "https://utmgs.com/se/mp3/shinpi_3.mp3",
-        "ogg": "https://utmgs.com/se/ogg/shinpi_3.ogg"
+        "wav": "https://utmgs.com/se/wav/shinpi_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/shinpi_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/shinpi_2.ogg"
       },
       "original_file": "sinpi3.wav"
     },
@@ -11965,7 +11649,7 @@
       "name": "short_noise_high_2",
       "category": "その他",
       "description": "ノイズ音。汎用効果音。",
-      "onomatopoeia": "ザーッ25",
+      "onomatopoeia": "ザーッ24",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -12027,7 +11711,7 @@
       "duration_sec": 0.174,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -12069,7 +11753,7 @@
       "duration_sec": 0.19,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -12111,7 +11795,7 @@
       "duration_sec": 0.217,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -12129,7 +11813,7 @@
       "name": "sutesaza",
       "category": "その他",
       "description": "数回鳴る音。汎用効果音。",
-      "onomatopoeia": "ポッ7",
+      "onomatopoeia": "ポッ6",
       "tags": [
         "アクセント",
         "レトロ"
@@ -12147,7 +11831,7 @@
       "duration_sec": 4.087,
       "sample_rate_hz": 22050,
       "channels": 2,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "medium",
@@ -12245,8 +11929,8 @@
       "original_file": "suzume__v2.wav"
     },
     {
-      "file": "suzumushi.wav",
-      "name": "suzumushi",
+      "file": "suzumushi_1.wav",
+      "name": "suzumushi_1",
       "category": "自然音",
       "description": "鈴虫の音。虫の鳴き声演出。",
       "onomatopoeia": "リンリン",
@@ -12284,9 +11968,9 @@
       "ai_description": "やや短い単発の音程のある明るい音（約0.9秒）。虫の鳴き声・環境音ループ向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/suzumushi.wav",
-        "mp3": "https://utmgs.com/se/mp3/suzumushi.mp3",
-        "ogg": "https://utmgs.com/se/ogg/suzumushi.ogg"
+        "wav": "https://utmgs.com/se/wav/suzumushi_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/suzumushi_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/suzumushi_1.ogg"
       },
       "original_file": "suzumusi.wav"
     },
@@ -12360,7 +12044,7 @@
         "低い音",
         "モノラル"
       ],
-      "duration_sec": "0.008163",
+      "duration_sec": 0.006168,
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -12381,7 +12065,7 @@
       "name": "taihou",
       "category": "機械音・発射音",
       "description": "大砲。発射・機械演出。",
-      "onomatopoeia": "ドン6",
+      "onomatopoeia": "ドン5",
       "tags": [
         "機械",
         "レトロ",
@@ -12418,7 +12102,7 @@
       "name": "taki",
       "category": "その他",
       "description": "滝、明るい。環境音ループ。",
-      "onomatopoeia": "ゴーッ9",
+      "onomatopoeia": "ゴーッ8",
       "tags": [
         "アクセント",
         "水",
@@ -12460,7 +12144,7 @@
       "name": "taki_2",
       "category": "その他",
       "description": "滝。環境音ループ。",
-      "onomatopoeia": "ゴーッ10",
+      "onomatopoeia": "ゴーッ9",
       "tags": [
         "アクセント",
         "水",
@@ -12496,8 +12180,8 @@
       "original_file": "taki2.wav"
     },
     {
-      "file": "tambourine_31a.wav",
-      "name": "tambourine_31a",
+      "file": "tambourine_31_1.wav",
+      "name": "tambourine_31_1",
       "category": "楽器",
       "description": "タンバリンの高めの音。",
       "onomatopoeia": "シャン",
@@ -12531,15 +12215,15 @@
       "ai_description": "非常に短い打撃的で減衰する単発の音程のある明るい音（約0.1秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/tambourine_31a.wav",
-        "mp3": "https://utmgs.com/se/mp3/tambourine_31a.mp3",
-        "ogg": "https://utmgs.com/se/ogg/tambourine_31a.ogg"
+        "wav": "https://utmgs.com/se/wav/tambourine_31_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/tambourine_31_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/tambourine_31_1.ogg"
       },
       "original_file": "tamb_31a.wav"
     },
     {
-      "file": "tambourine_31b.wav",
-      "name": "tambourine_31b",
+      "file": "tambourine_31_2.wav",
+      "name": "tambourine_31_2",
       "category": "楽器",
       "description": "タンバリンの短い高めの音。",
       "onomatopoeia": "シャン2",
@@ -12574,9 +12258,9 @@
       "ai_description": "非常に短い打撃的で減衰する単発の音程のある明るい音（約0.0秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/tambourine_31b.wav",
-        "mp3": "https://utmgs.com/se/mp3/tambourine_31b.mp3",
-        "ogg": "https://utmgs.com/se/ogg/tambourine_31b.ogg"
+        "wav": "https://utmgs.com/se/wav/tambourine_31_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/tambourine_31_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/tambourine_31_2.ogg"
       },
       "original_file": "tamb_31b.wav"
     },
@@ -12704,8 +12388,8 @@
       "original_file": "tori.wav"
     },
     {
-      "file": "trump_card.wav",
-      "name": "trump_card",
+      "file": "trump_card_1.wav",
+      "name": "trump_card_1",
       "category": "その他",
       "description": "トランプをめくる音。汎用効果音。",
       "onomatopoeia": "パラパラ",
@@ -12735,9 +12419,9 @@
       "ai_description": "非常に短い単発のノイズ的な音（約0.0秒）。ファイル名からは用途不明で、解析上は汎用効果音の候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/trump_card.wav",
-        "mp3": "https://utmgs.com/se/mp3/trump_card.mp3",
-        "ogg": "https://utmgs.com/se/ogg/trump_card.ogg"
+        "wav": "https://utmgs.com/se/wav/trump_card_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/trump_card_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/trump_card_1.ogg"
       },
       "original_file": "tramp.wav"
     },
@@ -12824,7 +12508,7 @@
       "name": "tsukutaku",
       "category": "その他",
       "description": "高めの短いノイズ音。汎用効果音。",
-      "onomatopoeia": "ザーッ26",
+      "onomatopoeia": "ザーッ25",
       "tags": [
         "アクセント",
         "ノイズ",
@@ -12860,8 +12544,8 @@
       "original_file": "tukutaku.wav"
     },
     {
-      "file": "uchuujin.wav",
-      "name": "uchuujin",
+      "file": "uchuu_1.wav",
+      "name": "uchuu_1",
       "category": "鳴き声・人の声",
       "description": "宇宙人風の電子音。鳴き声・声演出。",
       "onomatopoeia": "ヒューン2",
@@ -12894,9 +12578,9 @@
       "ai_description": "やや短い持続する連続するノイズ的な音（約1.0秒）。鳴き声・声向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/uchuujin.wav",
-        "mp3": "https://utmgs.com/se/mp3/uchuujin.mp3",
-        "ogg": "https://utmgs.com/se/ogg/uchuujin.ogg"
+        "wav": "https://utmgs.com/se/wav/uchuu_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/uchuu_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/uchuu_1.ogg"
       },
       "original_file": "utujin.wav"
     },
@@ -12905,7 +12589,7 @@
       "name": "electronic_tone_wiwi",
       "category": "その他",
       "description": "電子音。単発アクセント。",
-      "onomatopoeia": "ピッ21",
+      "onomatopoeia": "ピッ19",
       "tags": [
         "アクセント",
         "電子音",
@@ -12927,7 +12611,7 @@
       "duration_sec": 0.118,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -12978,8 +12662,8 @@
       "original_file": "woob-public_d-151.wav"
     },
     {
-      "file": "christmas.wav",
-      "name": "christmas",
+      "file": "christmas_1.wav",
+      "name": "christmas_1",
       "category": "その他",
       "description": "クリスマス風、高め。環境音ループ。",
       "onomatopoeia": "シャンシャン",
@@ -13010,9 +12694,9 @@
       "ai_description": "中程度の長さの持続する音（約3.2秒）。ファイル名からは用途不明で、解析上は環境音ループの候補。ループ候補。",
       "metadata_confidence": "low",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/christmas.wav",
-        "mp3": "https://utmgs.com/se/mp3/christmas.mp3",
-        "ogg": "https://utmgs.com/se/ogg/christmas.ogg"
+        "wav": "https://utmgs.com/se/wav/christmas_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/christmas_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/christmas_1.ogg"
       },
       "original_file": "xmas.wav"
     },
@@ -13125,7 +12809,7 @@
       "duration_sec": 1,
       "sample_rate_hz": 22050,
       "channels": 1,
-      "bit_depth": 8,
+      "bit_depth": "16",
       "is_8bit": true,
       "loopable": false,
       "loop_confidence": "low",
@@ -13139,8 +12823,8 @@
       "original_file": "zasizasi.wav"
     },
     {
-      "file": "koorogi.wav",
-      "name": "koorogi",
+      "file": "koorogi_1.wav",
+      "name": "koorogi_1",
       "category": "鳴き声・人の声",
       "description": "高め。虫の鳴き声演出。",
       "onomatopoeia": "リーン",
@@ -13168,16 +12852,16 @@
       "duration_sec": 1.953,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "やや短い単発の音程のある音（約2.0秒）。虫の鳴き声・環境音ループ向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/koorogi.wav",
-        "mp3": "https://utmgs.com/se/mp3/koorogi.mp3",
-        "ogg": "https://utmgs.com/se/ogg/koorogi.ogg"
+        "wav": "https://utmgs.com/se/wav/koorogi_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/koorogi_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/koorogi_1.ogg"
       },
       "original_file": "こおろぎ.wav"
     },
@@ -13211,7 +12895,7 @@
       "duration_sec": 1.953,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -13352,7 +13036,7 @@
       "name": "piroriro_rp",
       "category": "楽器",
       "description": "シンセリード風の短い音。",
-      "onomatopoeia": "ザーッ11",
+      "onomatopoeia": "ザーッ10",
       "tags": [
         "楽器",
         "ノイズ",
@@ -13389,7 +13073,7 @@
       "name": "piroriro_rp_2",
       "category": "楽器",
       "description": "シンセリード風の高めの短い音。",
-      "onomatopoeia": "ポーン5",
+      "onomatopoeia": "ポーン3",
       "tags": [
         "楽器",
         "電子音",
@@ -13428,7 +13112,7 @@
       "name": "u_voice_tone",
       "category": "楽器",
       "description": "声のような非常に短い電子楽器音。",
-      "onomatopoeia": "ポーン8",
+      "onomatopoeia": "ポーン6",
       "tags": [
         "楽器",
         "ショート"
@@ -13446,7 +13130,7 @@
       "duration_sec": "0.045941",
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -13484,7 +13168,7 @@
       "duration_sec": 0.043,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -13502,7 +13186,7 @@
       "name": "u_takai",
       "category": "楽器",
       "description": "声のような高めの短い電子楽器音。",
-      "onomatopoeia": "ポーン7",
+      "onomatopoeia": "ポーン5",
       "tags": [
         "楽器",
         "ショート"
@@ -13522,7 +13206,7 @@
       "duration_sec": 0.043,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -13602,7 +13286,7 @@
       "duration_sec": 1.488,
       "sample_rate_hz": 48000,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -13616,8 +13300,8 @@
       "original_file": "ゴキ.wav"
     },
     {
-      "file": "sutangan.wav",
-      "name": "sutangan",
+      "file": "sutangan_1.wav",
+      "name": "sutangan_1",
       "category": "攻撃音・破壊音",
       "description": "明るい。攻撃・破壊演出。",
       "onomatopoeia": "スタンガン",
@@ -13642,16 +13326,16 @@
       "duration_sec": 0.36,
       "sample_rate_hz": 48000,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "短いノイズ的な明るい音（約0.4秒）。攻撃音・破壊音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/sutangan.wav",
-        "mp3": "https://utmgs.com/se/mp3/sutangan.mp3",
-        "ogg": "https://utmgs.com/se/ogg/sutangan.ogg"
+        "wav": "https://utmgs.com/se/wav/sutangan_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/sutangan_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/sutangan_1.ogg"
       },
       "original_file": "スタンガン.wav"
     },
@@ -13683,7 +13367,7 @@
       "duration_sec": 0.379,
       "sample_rate_hz": 48000,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -13697,8 +13381,8 @@
       "original_file": "スタンガン__v2.wav"
     },
     {
-      "file": "status_shou_kaifuku.wav",
-      "name": "status_shou_kaifuku",
+      "file": "status_2.wav",
+      "name": "status_2",
       "category": "決定音",
       "description": "ステータス小回復。決定・選択のUI音。",
       "onomatopoeia": "キラキラ2",
@@ -13734,15 +13418,15 @@
       "ai_description": "短い打撃的で減衰する単発の音程のある音（約0.7秒）。回復音・アイテム入手音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/status_shou_kaifuku.wav",
-        "mp3": "https://utmgs.com/se/mp3/status_shou_kaifuku.mp3",
-        "ogg": "https://utmgs.com/se/ogg/status_shou_kaifuku.ogg"
+        "wav": "https://utmgs.com/se/wav/status_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/status_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/status_2.ogg"
       },
       "original_file": "ステータス小回復.wav"
     },
     {
-      "file": "status_shou_kaifuku_2.wav",
-      "name": "status_shou_kaifuku_2",
+      "file": "status_3.wav",
+      "name": "status_3",
       "category": "決定音",
       "description": "ステータス小回復2。決定・選択のUI音。",
       "onomatopoeia": "キラキラ3",
@@ -13778,15 +13462,15 @@
       "ai_description": "短い打撃的で減衰する単発の音程のある音（約0.7秒）。回復音・アイテム入手音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/status_shou_kaifuku_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/status_shou_kaifuku_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/status_shou_kaifuku_2.ogg"
+        "wav": "https://utmgs.com/se/wav/status_3.wav",
+        "mp3": "https://utmgs.com/se/mp3/status_3.mp3",
+        "ogg": "https://utmgs.com/se/ogg/status_3.ogg"
       },
       "original_file": "ステータス小回復２.wav"
     },
     {
-      "file": "status_shou_kaifuku_3.wav",
-      "name": "status_shou_kaifuku_3",
+      "file": "status_4.wav",
+      "name": "status_4",
       "category": "決定音",
       "description": "ステータス小回復3。決定・選択のUI音。",
       "onomatopoeia": "キラキラ4",
@@ -13821,15 +13505,15 @@
       "ai_description": "短い音程のある音（約0.7秒）。回復音・アイテム入手音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/status_shou_kaifuku_3.wav",
-        "mp3": "https://utmgs.com/se/mp3/status_shou_kaifuku_3.mp3",
-        "ogg": "https://utmgs.com/se/ogg/status_shou_kaifuku_3.ogg"
+        "wav": "https://utmgs.com/se/wav/status_4.wav",
+        "mp3": "https://utmgs.com/se/mp3/status_4.mp3",
+        "ogg": "https://utmgs.com/se/ogg/status_4.ogg"
       },
       "original_file": "ステータス小回復３.wav"
     },
     {
-      "file": "status_shou_kaifuku_4.wav",
-      "name": "status_shou_kaifuku_4",
+      "file": "status_5.wav",
+      "name": "status_5",
       "category": "決定音",
       "description": "ステータス小回復4。決定・選択のUI音。",
       "onomatopoeia": "キラキラ5",
@@ -13864,15 +13548,15 @@
       "ai_description": "短い音程のある音（約0.7秒）。回復音・アイテム入手音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/status_shou_kaifuku_4.wav",
-        "mp3": "https://utmgs.com/se/mp3/status_shou_kaifuku_4.mp3",
-        "ogg": "https://utmgs.com/se/ogg/status_shou_kaifuku_4.ogg"
+        "wav": "https://utmgs.com/se/wav/status_5.wav",
+        "mp3": "https://utmgs.com/se/mp3/status_5.mp3",
+        "ogg": "https://utmgs.com/se/ogg/status_5.ogg"
       },
       "original_file": "ステータス小回復４.wav"
     },
     {
-      "file": "status_shou_kaifuku_5.wav",
-      "name": "status_shou_kaifuku_5",
+      "file": "status_6.wav",
+      "name": "status_6",
       "category": "決定音",
       "description": "ステータス小回復5。決定・選択のUI音。",
       "onomatopoeia": "キラキラ6",
@@ -13908,15 +13592,15 @@
       "ai_description": "短い打撃的で減衰する音程のある音（約0.7秒）。回復音・アイテム入手音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/status_shou_kaifuku_5.wav",
-        "mp3": "https://utmgs.com/se/mp3/status_shou_kaifuku_5.mp3",
-        "ogg": "https://utmgs.com/se/ogg/status_shou_kaifuku_5.ogg"
+        "wav": "https://utmgs.com/se/wav/status_6.wav",
+        "mp3": "https://utmgs.com/se/mp3/status_6.mp3",
+        "ogg": "https://utmgs.com/se/ogg/status_6.ogg"
       },
       "original_file": "ステータス小回復５.wav"
     },
     {
-      "file": "status_chou_kaifuku.wav",
-      "name": "status_chou_kaifuku",
+      "file": "status_1.wav",
+      "name": "status_1",
       "category": "決定音",
       "description": "ステータス超回復。決定・選択のUI音。",
       "onomatopoeia": "キラキラ",
@@ -13951,9 +13635,9 @@
       "ai_description": "やや短い単発の音程のある音（約1.0秒）。回復音・アイテム入手音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/status_chou_kaifuku.wav",
-        "mp3": "https://utmgs.com/se/mp3/status_chou_kaifuku.mp3",
-        "ogg": "https://utmgs.com/se/ogg/status_chou_kaifuku.ogg"
+        "wav": "https://utmgs.com/se/wav/status_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/status_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/status_1.ogg"
       },
       "original_file": "ステータス超回復.wav"
     },
@@ -13996,48 +13680,11 @@
       "original_file": "デデン.wav"
     },
     {
-      "file": "ban_1.wav",
-      "name": "ban_1",
-      "category": "楽器",
-      "description": "タム風の低めの打撃音。",
-      "onomatopoeia": "バン9",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.10秒",
-        "単発",
-        "鋭い立ち上がり",
-        "低い音",
-        "ステレオ"
-      ],
-      "duration_sec": 0.102,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い単発の音（約0.1秒）。楽器音向き。",
-      "metadata_confidence": "medium",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/ban_1.wav",
-        "mp3": "https://utmgs.com/se/mp3/ban_1.mp3",
-        "ogg": "https://utmgs.com/se/ogg/ban_1.ogg"
-      },
-      "original_file": "バン１.wav"
-    },
-    {
       "file": "ban_2.wav",
       "name": "ban_2",
       "category": "楽器",
       "description": "タム風の低めの打撃音。",
-      "onomatopoeia": "バン10",
+      "onomatopoeia": "バン9",
       "tags": [
         "楽器",
         "ショート"
@@ -14075,7 +13722,7 @@
       "name": "ban_3",
       "category": "楽器",
       "description": "タム風の低めの打撃音。",
-      "onomatopoeia": "バン11",
+      "onomatopoeia": "バン10",
       "tags": [
         "楽器",
         "ショート"
@@ -14107,46 +13754,6 @@
         "ogg": "https://utmgs.com/se/ogg/ban_3.ogg"
       },
       "original_file": "バン３.wav"
-    },
-    {
-      "file": "pan_ja.wav",
-      "name": "pan_ja",
-      "category": "楽器",
-      "description": "ハンドクラップ風の明るい打撃音。",
-      "onomatopoeia": "パン4",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.07秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "明るい・高域多め",
-        "高い音",
-        "ステレオ感あり"
-      ],
-      "duration_sec": 0.073,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発のノイズ的な明るい音（約0.1秒）。楽器音向き。",
-      "metadata_confidence": "medium",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/pan_ja.wav",
-        "mp3": "https://utmgs.com/se/mp3/pan_ja.mp3",
-        "ogg": "https://utmgs.com/se/ogg/pan_ja.ogg"
-      },
-      "original_file": "パン.wav"
     },
     {
       "file": "pikopiko_ja.wav",
@@ -14268,8 +13875,8 @@
       "original_file": "ピピッ.wav"
     },
     {
-      "file": "buu.wav",
-      "name": "buu",
+      "file": "buu_4.wav",
+      "name": "buu_4",
       "category": "機械音・発射音",
       "description": "不正解・失敗演出。",
       "onomatopoeia": "ブー4",
@@ -14305,9 +13912,9 @@
       "ai_description": "非常に短い単発の音程のある音（約0.2秒）。不正解音・エラー音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/buu.wav",
-        "mp3": "https://utmgs.com/se/mp3/buu.mp3",
-        "ogg": "https://utmgs.com/se/ogg/buu.ogg"
+        "wav": "https://utmgs.com/se/wav/buu_4.wav",
+        "mp3": "https://utmgs.com/se/mp3/buu_4.mp3",
+        "ogg": "https://utmgs.com/se/ogg/buu_4.ogg"
       },
       "original_file": "ブー.wav"
     },
@@ -14433,8 +14040,8 @@
       "original_file": "ホラー.wav"
     },
     {
-      "file": "game_jump.wav",
-      "name": "game_jump",
+      "file": "game_jump_1.wav",
+      "name": "game_jump_1",
       "category": "決定音",
       "description": "跳ねるようなゲームのジャンプ音。決定・選択のUI音。",
       "onomatopoeia": "ピョーン",
@@ -14468,9 +14075,9 @@
       "ai_description": "やや短い打撃的で減衰する単発の音程のある音（約1.0秒）。UI決定音・選択音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/game_jump.wav",
-        "mp3": "https://utmgs.com/se/mp3/game_jump.mp3",
-        "ogg": "https://utmgs.com/se/ogg/game_jump.ogg"
+        "wav": "https://utmgs.com/se/wav/game_jump_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/game_jump_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/game_jump_1.ogg"
       },
       "original_file": "マリオ系.wav"
     },
@@ -14542,7 +14149,7 @@
       "duration_sec": 0.43,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -14560,7 +14167,7 @@
       "name": "radar_shougai",
       "category": "機械音・発射音",
       "description": "レーダーの電子音。機械演出。",
-      "onomatopoeia": "ピッ18",
+      "onomatopoeia": "ピッ16",
       "tags": [
         "機械",
         "電子音"
@@ -14600,7 +14207,7 @@
       "name": "radar_tansaku",
       "category": "機械音・発射音",
       "description": "レーダー探索風の電子音。機械演出。",
-      "onomatopoeia": "ピッ19",
+      "onomatopoeia": "ピッ17",
       "tags": [
         "機械",
         "風",
@@ -14702,7 +14309,7 @@
       "duration_sec": 0.906,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -14716,8 +14323,8 @@
       "original_file": "ワイーウ.wav"
     },
     {
-      "file": "hikui_rara.wav",
-      "name": "hikui_rara",
+      "file": "hikui_rara_1.wav",
+      "name": "hikui_rara_1",
       "category": "楽器",
       "description": "シンセリード風の低めの短い音。",
       "onomatopoeia": "ララ",
@@ -14737,16 +14344,16 @@
       "duration_sec": 0.329,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "短い音（約0.3秒）。楽器音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/hikui_rara.wav",
-        "mp3": "https://utmgs.com/se/mp3/hikui_rara.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hikui_rara.ogg"
+        "wav": "https://utmgs.com/se/wav/hikui_rara_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/hikui_rara_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/hikui_rara_1.ogg"
       },
       "original_file": "低いララ.wav"
     },
@@ -14774,7 +14381,7 @@
       "duration_sec": 0.329,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -14792,7 +14399,7 @@
       "name": "taihou_ja",
       "category": "機械音・発射音",
       "description": "大砲音、低め。発射・機械演出。",
-      "onomatopoeia": "ドン7",
+      "onomatopoeia": "ドン6",
       "tags": [
         "機械",
         "ショート"
@@ -14831,7 +14438,7 @@
       "name": "taihou_ja_2",
       "category": "機械音・発射音",
       "description": "大砲、低め。発射・機械演出。",
-      "onomatopoeia": "ドン8",
+      "onomatopoeia": "ドン7",
       "tags": [
         "機械",
         "ショート"
@@ -14866,8 +14473,8 @@
       "original_file": "大砲２.wav"
     },
     {
-      "file": "uchuuteki.wav",
-      "name": "uchuuteki",
+      "file": "uchuu_2.wav",
+      "name": "uchuu_2",
       "category": "その他",
       "description": "宇宙を思わせる持続音。魔法・神秘演出。",
       "onomatopoeia": "ヒューン3",
@@ -14901,9 +14508,9 @@
       "ai_description": "長い持続する連続する音（約7.2秒）。魔法・神秘音・演出音向き。ループ候補。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/uchuuteki.wav",
-        "mp3": "https://utmgs.com/se/mp3/uchuuteki.mp3",
-        "ogg": "https://utmgs.com/se/ogg/uchuuteki.ogg"
+        "wav": "https://utmgs.com/se/wav/uchuu_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/uchuu_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/uchuu_2.ogg"
       },
       "original_file": "宇宙的.wav"
     },
@@ -14936,7 +14543,7 @@
       "duration_sec": 0.61,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -14978,7 +14585,7 @@
       "duration_sec": 0.61,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -15061,7 +14668,7 @@
       "duration_sec": 0.821,
       "sample_rate_hz": 48000,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -15241,51 +14848,6 @@
       "original_file": "火打石系.wav"
     },
     {
-      "file": "hiuchishikei_2.wav",
-      "name": "hiuchishikei_2",
-      "category": "楽器",
-      "description": "火打石のような高めの打撃音。炎演出。",
-      "onomatopoeia": "メラメラ2",
-      "tags": [
-        "楽器",
-        "炎",
-        "金属",
-        "電子音",
-        "ショート"
-      ],
-      "use_cases": [
-        "炎音",
-        "環境音ループ",
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.04秒",
-        "単発",
-        "鋭い立ち上がり",
-        "音程のある音",
-        "電子音的",
-        "明るい・高域多め",
-        "高い音",
-        "ステレオ感あり"
-      ],
-      "duration_sec": 0.036,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い単発の音程のある明るい音（約0.0秒）。炎音・環境音ループ向き。",
-      "metadata_confidence": "high",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/hiuchishikei_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/hiuchishikei_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hiuchishikei_2.ogg"
-      },
-      "original_file": "火打石系__v2.wav"
-    },
-    {
       "file": "kaen_houshaki.wav",
       "name": "kaen_houshaki",
       "category": "攻撃音・破壊音",
@@ -15315,7 +14877,7 @@
       "duration_sec": 7.756,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": true,
       "loop_confidence": "high",
@@ -15494,8 +15056,8 @@
       "original_file": "発射？.wav"
     },
     {
-      "file": "piroriro_hikui.wav",
-      "name": "piroriro_hikui",
+      "file": "piroriro_1.wav",
+      "name": "piroriro_1",
       "category": "楽器",
       "description": "シンセリード風の低めの短い音。",
       "onomatopoeia": "ピロリロ",
@@ -15518,22 +15080,22 @@
       "duration_sec": 0.329,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
       "ai_description": "短い音程のある音（約0.3秒）。楽器音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/piroriro_hikui.wav",
-        "mp3": "https://utmgs.com/se/mp3/piroriro_hikui.mp3",
-        "ogg": "https://utmgs.com/se/ogg/piroriro_hikui.ogg"
+        "wav": "https://utmgs.com/se/wav/piroriro_1.wav",
+        "mp3": "https://utmgs.com/se/mp3/piroriro_1.mp3",
+        "ogg": "https://utmgs.com/se/ogg/piroriro_1.ogg"
       },
       "original_file": "相違ピロリロ低いよ.wav"
     },
     {
-      "file": "piroriro_takai.wav",
-      "name": "piroriro_takai",
+      "file": "piroriro_2.wav",
+      "name": "piroriro_2",
       "category": "楽器",
       "description": "シンセリード風の高めの短い音。",
       "onomatopoeia": "ピロリロ2",
@@ -15564,9 +15126,9 @@
       "ai_description": "短い音程のある音（約0.3秒）。楽器音向き。",
       "metadata_confidence": "medium",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/piroriro_takai.wav",
-        "mp3": "https://utmgs.com/se/mp3/piroriro_takai.mp3",
-        "ogg": "https://utmgs.com/se/ogg/piroriro_takai.ogg"
+        "wav": "https://utmgs.com/se/wav/piroriro_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/piroriro_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/piroriro_2.ogg"
       },
       "original_file": "相違ピロリロ高いよ.wav"
     },
@@ -15597,7 +15159,7 @@
       "duration_sec": 0.61,
       "sample_rate_hz": 44100,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -15993,7 +15555,7 @@
       "duration_sec": 0.237,
       "sample_rate_hz": 48000,
       "channels": 2,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -16075,7 +15637,7 @@
       "duration_sec": 0.778,
       "sample_rate_hz": 44100,
       "channels": 1,
-      "bit_depth": 16,
+      "bit_depth": "8",
       "is_8bit": false,
       "loopable": false,
       "loop_confidence": "low",
@@ -16214,8 +15776,8 @@
       "original_file": "鈴の音.wav"
     },
     {
-      "file": "kaminari_ja.wav",
-      "name": "kaminari_ja",
+      "file": "kaminari_2.wav",
+      "name": "kaminari_2",
       "category": "自然音",
       "description": "雷。雷演出。",
       "onomatopoeia": "ゴロゴロ2",
@@ -16245,9 +15807,9 @@
       "ai_description": "中程度の長さの音（約3.2秒）。雷音・自然音向き。",
       "metadata_confidence": "high",
       "downloads": {
-        "wav": "https://utmgs.com/se/wav/kaminari_ja.wav",
-        "mp3": "https://utmgs.com/se/mp3/kaminari_ja.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kaminari_ja.ogg"
+        "wav": "https://utmgs.com/se/wav/kaminari_2.wav",
+        "mp3": "https://utmgs.com/se/mp3/kaminari_2.mp3",
+        "ogg": "https://utmgs.com/se/ogg/kaminari_2.ogg"
       },
       "original_file": "雷.wav"
     },

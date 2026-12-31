@@ -1,8 +1,9 @@
 ---
  // フリー効果音配布ページ (/se/)
  // 一覧は src/data/catalog.json からビルド時に静的生成する。
- // 検索エンジンやJSを実行しないAIフェッチャーにも全402音が見える。
+ // 検索エンジンやJSを実行しないAIフェッチャーにも全391音が見える。
  // public/se/catalog.json はAI向け機械可読カタログとして別途公開。
+ import '@fontsource/press-start-2p/400.css';
  import SiteLayout from '../layouts/SiteLayout.astro';
  import catalogData from '../data/catalog.json';
 
@@ -40,6 +41,18 @@
    { name: '楽器', text: 'ドラム、ベル、シンセなどの楽器音・ジングル素材。' },
    { name: 'その他', text: '分類しきれない個性的な音。思わぬ演出のきっかけに。' },
  ].filter((c) => catCounts[c.name]);
+ const categoryIcons: Record<string, string> = {
+   'すべて': '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>',
+   '決定音': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/><circle cx="12" cy="12" r="9"/></svg>',
+   '機械音・発射音': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14h12l4-4h-6l-3-3H8l-2 3H4z"/><path d="M7 14v4h10v-4M10 18v3M14 18v3"/></svg>',
+   '攻撃音・破壊音': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 2-8 11h6l-1 9 9-12h-6z"/></svg>',
+   '鳴き声・人の声': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a7 7 0 0 0-7 7v3a7 7 0 0 0 14 0v-3a7 7 0 0 0-7-7z"/><path d="M8 11h8M12 3v16M9 21h6"/></svg>',
+   '自然音': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4 5-6 8-6 12a6 6 0 0 0 12 0c0-4-2-7-6-12z"/><path d="M9 16c1 2 2 3 5 3"/></svg>',
+   '環境音': '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>',
+   '足音': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v8l-3 7h8l-2-7V3zM14 3v8l-3 7h8l-2-7V3z"/></svg>',
+   '楽器': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/><path d="M9 9l10-2"/></svg>',
+   'その他': '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>',
+ };
 
  const faqs = [
    { q: '商用利用できますか？', a: 'はい。商用・非商用を問わず無料で利用でき、ゲーム、動画、アプリなどの作品に組み込んで販売することもできます。' },
@@ -51,13 +64,13 @@
    { q: '禁止されていることはありますか？', a: '音声ファイルそのものを素材集として再配布・販売することと、自作と偽ることです。それ以外は自由に使えます。' },
  ];
 
- const pageDescription = '2004年頃に手作りしたフリー効果音402音を無料配布。決定音・足音・機械音・8bitレトロ音など、ゲーム・動画・配信に商用OK、クレジット・報告不要。WAV/MP3/OGGでその場で再生・ダウンロードできます。';
+ const pageDescription = '2004年頃に手作りしたフリー効果音391音を無料配布。決定音・足音・機械音・8bit（風）レトロ音など、ゲーム・動画・配信に商用OK、クレジット・報告不要。WAV/MP3/OGGでその場で再生・ダウンロードできます。';
  const representatives = cats.map((c) => sounds.find((s) => s.category === c)).filter(Boolean);
  const jsonLd = [
    {
      '@context': 'https://schema.org',
      '@type': 'Dataset',
-     name: 'UTMGS フリー効果音402音',
+     name: 'UTMGS フリー効果音391音',
      description: pageDescription,
      url: 'https://utmgs.com/se/',
      license: 'https://utmgs.com/se/#se-terms-heading',
@@ -89,7 +102,7 @@
  ];
  ---
  <SiteLayout
- 	title="フリー効果音402音｜商用OK・クレジット不要【WAV/MP3/OGG】| UTMGS"
+ 	title="フリー効果音391音｜商用OK・クレジット不要【WAV/MP3/OGG】| UTMGS"
  	description={pageDescription}
 	ogImage="/se/og-se.png"
  	showNav
@@ -104,7 +117,7 @@
 <ul class="se__features" aria-label="このページの特徴">
 <li>
 	<svg class="se__feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6M8 5v14M12 7v10M16 3v18M20 9v6" /></svg>
-	<span class="se__feature-value">402</span><span class="se__feature-label">効果音を収録</span>
+	<span class="se__feature-value">391</span><span class="se__feature-label">効果音を収録</span>
 </li>
 <li>
 	<svg class="se__feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 11l4 4 4-4M5 21h14" /></svg>
@@ -148,10 +161,10 @@
 
  			<section class="se__guide" aria-labelledby="se-guide-heading">
 				<h2 id="se-guide-heading">カテゴリと用途</h2>
-				<p class="se__guide-lead">全{sounds.length}音（うち8bitレトロ音{count8bit}音）をカテゴリ別に収録しています。ゲーム制作のUI・演出、動画編集のアクセント、配信の効果音として、そのまま使えます。</p>
+				<p class="se__guide-lead">全{sounds.length}音（うち8bit（風）レトロ音{count8bit}音）をカテゴリ別に収録しています。ゲーム制作のUI・演出、動画編集のアクセント、配信の効果音として、そのまま使えます。</p>
 				<ul class="se__guide-list">
 					{categoryIntro.map((c) => (
-						<li><a href={`/se/?cat=${encodeURIComponent(c.name)}`} data-guide-cat={c.name}>{c.name}<span class="se__count">{catCounts[c.name]}</span></a><span>{c.text}</span></li>
+						<li><a href={`/se/?cat=${encodeURIComponent(c.name)}`} data-guide-cat={c.name}><span class="se__category-icon" set:html={categoryIcons[c.name]} /><span>{c.name}</span><span class="se__count">{catCounts[c.name]}</span></a><span>{c.text}</span></li>
 					))}
 				</ul>
 			</section>
@@ -178,9 +191,9 @@
  					</div>
  				</div>
  				<div class="se__filter-row"><span class="se__filter-label">カテゴリ</span><div class="se__cats" id="se-cats" role="group" aria-label="カテゴリ">
-						<button type="button" class="se__cat" data-cat="すべて" aria-pressed="true">すべて<span class="se__count">{sounds.length}</span></button>
+						<button type="button" class="se__cat" data-cat="すべて" aria-pressed="true"><span class="se__category-icon" set:html={categoryIcons['すべて']} /><span>すべて</span><span class="se__count">{sounds.length}</span></button>
 						{cats.map((cat) => (
-							<button type="button" class="se__cat" data-cat={cat} aria-pressed="false">{cat}<span class="se__count">{catCounts[cat]}</span></button>
+							<button type="button" class="se__cat" data-cat={cat} aria-pressed="false"><span class="se__category-icon" set:html={categoryIcons[cat] || categoryIcons['その他']} /><span>{cat}</span><span class="se__count">{catCounts[cat]}</span></button>
 						))}
 					</div></div>
 				<div class="se__tags-row">
@@ -209,7 +222,7 @@
 					const dur = fmtDur(s.duration_sec);
 					return (
 						<li class="se__card" data-cat={s.category} data-bit={is8 ? '8' : 'other'} data-tags={tagsOf(s).join(' ')} data-search={hayOf(s)}>
-							<div class="se__top"><button type="button" class="se__play" data-src={s.mp3_path || s.ogg_path} data-stem={stem} aria-pressed="false" aria-label={`${stem} を再生`}>▶</button><h3 class="se__name" title={s.onomatopoeia}>{s.onomatopoeia || stem}</h3>{is8 && <span class="se__badge">8bit</span>}{s.category && <span class="se__catchip">{s.category}</span>}</div>
+							<div class="se__top"><button type="button" class="se__play" data-src={s.mp3_path || s.ogg_path} data-stem={stem} aria-pressed="false" aria-label={`${stem} を再生`}>▶</button><h3 class="se__name" title={s.onomatopoeia}>{s.onomatopoeia || stem}</h3>{is8 && <span class="se__badge">8bit</span>}{s.category && <span class="se__catchip"><span class="se__category-icon" set:html={categoryIcons[s.category] || categoryIcons['その他']} /><span>{s.category}</span></span>}</div>
 							<div class="se__body">
 								{/* カード上段は再生ボタン＋擬音＋カテゴリ／8bit、ファイル名は説明下のメタ行に表示 */}
 								<p class="se__desc" title={s.description}>{s.description}</p>
@@ -272,6 +285,14 @@
 .se__lead { max-width:38rem; margin:0; color:var(--muted-color); font-size:1rem; line-height:1.9; text-wrap:balance; }
 .se__features { display:grid; grid-template-columns:repeat(4,1fr); gap:.75rem; width:100%; margin:.35rem 0 0; padding:0; list-style:none; }
 .se__features li { display:grid; gap:.3rem; align-content:center; padding:1.05rem .6rem .95rem; border:1px solid var(--border-color); border-top:3px solid var(--hover-color); border-radius:.75rem; background:var(--surface-color); text-align:center; }
+.se__features li:nth-child(1) { border-top-color:#70aee7; background:linear-gradient(145deg, rgba(112,174,231,.12), var(--surface-color) 72%); }
+.se__features li:nth-child(2) { border-top-color:#91c78b; background:linear-gradient(145deg, rgba(145,199,139,.12), var(--surface-color) 72%); }
+.se__features li:nth-child(3) { border-top-color:#d0ad72; background:linear-gradient(145deg, rgba(208,173,114,.12), var(--surface-color) 72%); }
+.se__features li:nth-child(4) { border-top-color:#b99ad8; background:linear-gradient(145deg, rgba(185,154,216,.12), var(--surface-color) 72%); }
+.se__features li:nth-child(1) .se__feature-icon { stroke:#70aee7; }
+.se__features li:nth-child(2) .se__feature-icon { stroke:#91c78b; }
+.se__features li:nth-child(3) .se__feature-icon { stroke:#d0ad72; }
+.se__features li:nth-child(4) .se__feature-icon { stroke:#b99ad8; }
 .se__feature-icon { width:1.55rem; height:1.55rem; margin:0 auto .15rem; fill:none; stroke:var(--hover-color); stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
 .se__feature-value { color:var(--text-color); font-size:1.55rem; font-weight:700; line-height:1.15; letter-spacing:.01em; }
 .se__feature-label { color:var(--muted-color); font-size:.8rem; line-height:1.45; }
@@ -546,7 +567,7 @@
 	.se__cardtags{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.5rem}
 	.se__cardtag{padding:.1rem .5rem;font:inherit;font-size:.72rem;color:var(--muted-color);background:transparent;border:1px solid var(--border-color);border-radius:999px;cursor:pointer}
 	.se__cardtag:hover{border-color:var(--hover-color);color:var(--hover-color)}
-	.se__catchip{flex:0 0 auto;padding:.08rem .5rem;font-size:.72rem;font-weight:600;line-height:1.5;color:var(--muted-color);background:var(--page-background);border:1px solid var(--border-color);border-radius:999px}
+	.se__catchip{display:inline-flex;align-items:center;gap:.25rem;flex:0 0 auto;padding:.08rem .5rem;font-size:.72rem;font-weight:600;line-height:1.5;color:var(--muted-color);background:var(--page-background);border:1px solid var(--border-color);border-radius:999px}
 	
 	.se__filter-row{display:flex;align-items:flex-start;gap:.6rem;margin-top:.7rem}
 	.se__filter-label{flex:0 0 4.2em;padding-top:.32rem;font-size:.8rem;font-weight:700;letter-spacing:.08em;color:var(--text-color)}
@@ -628,6 +649,9 @@
 	}
  	.se__cat {
 		flex: 0 0 auto;
+ 		display: inline-flex;
+ 		align-items: center;
+ 		gap: 0.3rem;
 		padding: 0.08rem 0.5rem;
 		font-size: 0.72rem;
 		font-weight: 600;
@@ -639,13 +663,17 @@
 	}
 	.se__badge {
  		flex: 0 0 auto;
- 		padding: 0.08rem 0.5rem;
- 		font-size: 0.72rem;
- 		font-weight: 600;
- 		line-height: 1.5;
+ 		display: inline-flex;
+ 		align-items: center;
+ 		min-height: 1.38rem;
+ 		padding: 0.04rem 0.5rem 0;
+ 		font-family: 'Press Start 2P', monospace;
+ 		font-size: 0.64rem;
+ 		font-weight: 400;
+ 		line-height: 1;
  		color: var(--hover-color);
  		border: 1px solid var(--hover-color);
- 		border-radius: 999px;
+ 		border-radius: 0.45rem;
  	}
  	.se__desc {
  		display: -webkit-box;
@@ -744,8 +772,10 @@
 	.se__guide-lead { margin: 0 0 0.9rem; color: var(--muted-color); font-size: 0.92rem; line-height: 1.8; }
 	.se__guide-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0.55rem 2rem; margin: 0; padding: 0; list-style: none; }
 	.se__guide-list li { display: grid; gap: 0.15rem; color: var(--muted-color); font-size: 0.88rem; line-height: 1.65; }
-	.se__guide-list a { color: var(--text-color); font-weight: 600; text-decoration: none; }
+	.se__guide-list a { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--text-color); font-weight: 600; text-decoration: none; }
 	.se__guide-list a:hover { color: var(--hover-color); }
+	.se__category-icon { display: inline-grid; flex: 0 0 auto; width: 1rem; height: 1rem; place-items: center; }
+	.se__category-icon svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 	.se__faq { margin: 2rem 0 0; padding: 1.25rem; border: 1px solid var(--border-color); background: var(--surface-color); }
 	.se__faq-item { border-top: 1px solid var(--border-color); padding: 0.65rem 0; }
 	.se__faq-item:first-of-type { border-top: 0; }
@@ -774,7 +804,7 @@
 		var audio = new Audio();
 		var currentSrc = '';
 		var waveformData = {};
-		var mediaCacheKey = Date.now().toString(36);
+		var mediaCacheKey = '391-' + Date.now().toString(36);
 
 		function cacheBust(url) {
 			if (!url) return url;
@@ -820,7 +850,7 @@
 			});
 		}
 
-		fetch(cacheBust('/se/waveforms.json'))
+		fetch(cacheBust('/se/waveforms.json'), { cache: 'no-store' })
 			.then(function (response) { return response.ok ? response.json() : {}; })
 			.then(function (data) {
 				waveformData = data;

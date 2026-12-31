@@ -1,7 +1,7 @@
 ---
  // フリー効果音配布ページ (/se/)
  // 一覧は src/data/catalog.json からビルド時に静的生成する。
- // 検索エンジンやJSを実行しないAIフェッチャーにも全434音が見える。
+ // 検索エンジンやJSを実行しないAIフェッチャーにも全402音が見える。
  // public/se/catalog.json はAI向け機械可読カタログとして別途公開。
  import SiteLayout from '../layouts/SiteLayout.astro';
  import catalogData from '../data/catalog.json';
@@ -51,13 +51,13 @@
    { q: '禁止されていることはありますか？', a: '音声ファイルそのものを素材集として再配布・販売することと、自作と偽ることです。それ以外は自由に使えます。' },
  ];
 
- const pageDescription = '2004年頃に手作りしたフリー効果音434音を無料配布。決定音・足音・機械音・8bitレトロ音など、ゲーム・動画・配信に商用OK、クレジット・報告不要。WAV/MP3/OGGでその場で再生・ダウンロードできます。';
+ const pageDescription = '2004年頃に手作りしたフリー効果音402音を無料配布。決定音・足音・機械音・8bitレトロ音など、ゲーム・動画・配信に商用OK、クレジット・報告不要。WAV/MP3/OGGでその場で再生・ダウンロードできます。';
  const representatives = cats.map((c) => sounds.find((s) => s.category === c)).filter(Boolean);
  const jsonLd = [
    {
      '@context': 'https://schema.org',
      '@type': 'Dataset',
-     name: 'UTMGS フリー効果音434音',
+     name: 'UTMGS フリー効果音402音',
      description: pageDescription,
      url: 'https://utmgs.com/se/',
      license: 'https://utmgs.com/se/#se-terms-heading',
@@ -89,7 +89,7 @@
  ];
  ---
  <SiteLayout
- 	title="フリー効果音434音｜商用OK・クレジット不要【WAV/MP3/OGG】| UTMGS"
+ 	title="フリー効果音402音｜商用OK・クレジット不要【WAV/MP3/OGG】| UTMGS"
  	description={pageDescription}
 	ogImage="/se/og-se.png"
  	showNav
@@ -104,7 +104,7 @@
 <ul class="se__features" aria-label="このページの特徴">
 <li>
 	<svg class="se__feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6M8 5v14M12 7v10M16 3v18M20 9v6" /></svg>
-	<span class="se__feature-value">434</span><span class="se__feature-label">効果音を収録</span>
+	<span class="se__feature-value">402</span><span class="se__feature-label">効果音を収録</span>
 </li>
 <li>
 	<svg class="se__feature-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 11l4 4 4-4M5 21h14" /></svg>
@@ -169,6 +169,14 @@
  					</label>
  					<p class="se__status" id="se-status" role="status">{sounds.length} 件</p>
  				</div>
+ 				<div class="se__bits-row">
+ 					<span class="se__filter-label" id="se-bits-label">音質</span>
+ 					<div class="se__bits" id="se-bits" role="group" aria-labelledby="se-bits-label">
+ 						<button type="button" class="se__bit" data-bit="all" aria-pressed="true">すべて</button>
+ 						<button type="button" class="se__bit" data-bit="8" aria-pressed="false">8bit</button>
+ 						<button type="button" class="se__bit" data-bit="other" aria-pressed="false">それ以外</button>
+ 					</div>
+ 				</div>
  				<div class="se__filter-row"><span class="se__filter-label">カテゴリ</span><div class="se__cats" id="se-cats" role="group" aria-label="カテゴリ">
 						<button type="button" class="se__cat" data-cat="すべて" aria-pressed="true">すべて<span class="se__count">{sounds.length}</span></button>
 						{cats.map((cat) => (
@@ -192,14 +200,6 @@
 						))}
 					</div>
 				</details>
- 				<div class="se__bits-row">
- 					<span class="se__filter-label" id="se-bits-label">音質</span>
- 					<div class="se__bits" id="se-bits" role="group" aria-labelledby="se-bits-label">
- 						<button type="button" class="se__bit" data-bit="all" aria-pressed="true">すべて</button>
- 						<button type="button" class="se__bit" data-bit="8" aria-pressed="false">8bit</button>
- 						<button type="button" class="se__bit" data-bit="other" aria-pressed="false">それ以外</button>
- 					</div>
- 				</div>
  			</div>
 
  			<ul class="se__list" id="se-list">
@@ -209,7 +209,7 @@
 					const dur = fmtDur(s.duration_sec);
 					return (
 						<li class="se__card" data-cat={s.category} data-bit={is8 ? '8' : 'other'} data-tags={tagsOf(s).join(' ')} data-search={hayOf(s)}>
-							<div class="se__top"><button type="button" class="se__play" data-src={s.mp3_path || s.ogg_path} data-stem={stem} aria-pressed="false" aria-label={`${stem} を再生`}>▶</button><h3 class="se__name" title={s.onomatopoeia}>{s.onomatopoeia || stem}</h3>{s.category && <span class="se__catchip">{s.category}</span>}{is8 && <span class="se__badge">8bit</span>}</div>
+							<div class="se__top"><button type="button" class="se__play" data-src={s.mp3_path || s.ogg_path} data-stem={stem} aria-pressed="false" aria-label={`${stem} を再生`}>▶</button><h3 class="se__name" title={s.onomatopoeia}>{s.onomatopoeia || stem}</h3>{is8 && <span class="se__badge">8bit</span>}{s.category && <span class="se__catchip">{s.category}</span>}</div>
 							<div class="se__body">
 								{/* カード上段は再生ボタン＋擬音＋カテゴリ／8bit、ファイル名は説明下のメタ行に表示 */}
 								<p class="se__desc" title={s.description}>{s.description}</p>

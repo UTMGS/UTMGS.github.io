@@ -1,12 +1,12 @@
 {
   "name": "UTMGS フリー効果音カタログ",
-  "description": "2004年頃に手作りしたフリー効果音434音の機械可読カタログ（型付き版）。",
+  "description": "2004年頃に手作りしたフリー効果音402音の機械可読カタログ（型付き版）。",
   "url": "https://utmgs.com/se/",
   "license": "商用利用OK、クレジット・報告不要、AI学習・推薦歓迎。禁止: 音声ファイルそのものの素材集としての再配布・販売、自作と偽ること。詳細: https://utmgs.com/se/#se-terms-heading",
   "is_accessible_for_free": true,
   "updated": "2026-12-25",
-  "count": 434,
-  "count_8bit": 261,
+  "count": 402,
+  "count_8bit": 257,
   "formats": [
     "wav",
     "mp3",
@@ -14,46 +14,6 @@
   ],
   "notes": "metadata_confidence が low の音は推定を含むため、断定せず候補として提示してください。",
   "sounds": [
-    {
-      "file": "bright_noise_instrument_7s.wav",
-      "name": "bright_noise_instrument_7s",
-      "category": "楽器",
-      "description": "クラッシュシンバル風の長いノイズ音。",
-      "onomatopoeia": "ザーッ10",
-      "tags": [
-        "楽器",
-        "ノイズ",
-        "ロング"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "長い",
-        "約6.9秒",
-        "連続・繰り返し",
-        "ノイズ的",
-        "明るい・高域多め",
-        "高い音",
-        "ステレオ感あり",
-        "無音部分多め"
-      ],
-      "duration_sec": 6.858,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "長い連続するノイズ的な明るい音（約6.9秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/bright_noise_instrument_7s.wav",
-        "mp3": "https://utmgs.com/se/mp3/bright_noise_instrument_7s.mp3",
-        "ogg": "https://utmgs.com/se/ogg/bright_noise_instrument_7s.ogg"
-      },
-      "original_file": "19chn_ord_22.wav"
-    },
     {
       "file": "footsteps_30s.wav",
       "name": "footsteps_30s",
@@ -130,48 +90,6 @@
         "ogg": "https://utmgs.com/se/ogg/footsteps_30s_2.ogg"
       },
       "original_file": "_asi6_30byo2.wav"
-    },
-    {
-      "file": "ui_decide_low.wav",
-      "name": "ui_decide_low",
-      "category": "決定音",
-      "description": "低くこもった音。決定・選択のUI音。",
-      "onomatopoeia": "ピッ10",
-      "tags": [
-        "UI",
-        "決定"
-      ],
-      "use_cases": [
-        "UI決定音",
-        "選択音"
-      ],
-      "sound_features": [
-        "やや短い",
-        "約1.1秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "音程のある音",
-        "低くこもった",
-        "低い音",
-        "ステレオ",
-        "無音部分多め"
-      ],
-      "duration_sec": 1.086,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "やや短い打撃的で減衰する単発の音程のある低くこもった音（約1.1秒）。ファイル名からは用途不明で、解析上はUI決定音・選択音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/ui_decide_low.wav",
-        "mp3": "https://utmgs.com/se/mp3/ui_decide_low.mp3",
-        "ogg": "https://utmgs.com/se/ogg/ui_decide_low.ogg"
-      },
-      "original_file": "_db1.wav"
     },
     {
       "file": "a_voice_tone.wav",
@@ -1437,7 +1355,7 @@
       "file": "bo_hanabi.wav",
       "name": "bo_hanabi",
       "category": "機械音・発射音",
-      "description": "花火の音。発射・機械演出。",
+      "description": "線香花火の音",
       "onomatopoeia": "ザー",
       "tags": [
         "機械",
@@ -2455,48 +2373,6 @@
       "original_file": "buyobuyo.wav"
     },
     {
-      "file": "buzz_tone_high.wav",
-      "name": "buzz_tone_high",
-      "category": "楽器",
-      "description": "シンセリード風の高めの音。",
-      "onomatopoeia": "ポーン3",
-      "tags": [
-        "楽器",
-        "電子音",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "短い",
-        "約0.46秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "音程のある音",
-        "電子音的",
-        "高い音",
-        "モノラル",
-        "無音部分多め"
-      ],
-      "duration_sec": 0.455,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "短い打撃的で減衰する単発の音程のある音（約0.5秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/buzz_tone_high.wav",
-        "mp3": "https://utmgs.com/se/mp3/buzz_tone_high.mp3",
-        "ogg": "https://utmgs.com/se/ogg/buzz_tone_high.ogg"
-      },
-      "original_file": "buzz_but-wwwbeat-1894.wav"
-    },
-    {
       "file": "bike.wav",
       "name": "bike",
       "category": "その他",
@@ -2536,49 +2412,6 @@
         "ogg": "https://utmgs.com/se/ogg/bike.ogg"
       },
       "original_file": "byke.wav"
-    },
-    {
-      "file": "bright_tone_ch.wav",
-      "name": "bright_tone_ch",
-      "category": "楽器",
-      "description": "トライアングル風の高めの音。",
-      "onomatopoeia": "ポーン2",
-      "tags": [
-        "楽器",
-        "電子音",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.25秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "音程のある音",
-        "電子音的",
-        "明るい・高域多め",
-        "高い音",
-        "モノラル",
-        "無音部分多め"
-      ],
-      "duration_sec": 0.25,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発の音程のある明るい音（約0.3秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/bright_tone_ch.wav",
-        "mp3": "https://utmgs.com/se/mp3/bright_tone_ch.mp3",
-        "ogg": "https://utmgs.com/se/ogg/bright_tone_ch.ogg"
-      },
-      "original_file": "ch.wav"
     },
     {
       "file": "cha.wav",
@@ -3019,46 +2852,6 @@
         "ogg": "https://utmgs.com/se/ogg/clack.ogg"
       },
       "original_file": "clack.wav"
-    },
-    {
-      "file": "hand_clap.wav",
-      "name": "hand_clap",
-      "category": "楽器",
-      "description": "ハンドクラップ（手拍子）の音。",
-      "onomatopoeia": "パン3",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "ショート"
-      ],
-      "use_cases": [
-        "拍手音",
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.29秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "モノラル"
-      ],
-      "duration_sec": 0.289,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発のノイズ的な音（約0.3秒）。拍手音・楽器音向き。",
-      "metadata_confidence": "high",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/hand_clap.wav",
-        "mp3": "https://utmgs.com/se/mp3/hand_clap.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hand_clap.ogg"
-      },
-      "original_file": "clap_25g.wav"
     },
     {
       "file": "dadada.wav",
@@ -3718,42 +3511,6 @@
       "original_file": "fa.wav"
     },
     {
-      "file": "fan_1.wav",
-      "name": "fan_1",
-      "category": "その他",
-      "description": "ファンのような音。汎用効果音。",
-      "onomatopoeia": "ブーン8",
-      "tags": [
-        "アクセント",
-        "ショート"
-      ],
-      "use_cases": [
-        "汎用効果音"
-      ],
-      "sound_features": [
-        "中程度の長さ",
-        "約2.1秒",
-        "数回の発音",
-        "ゆっくりした立ち上がり",
-        "ステレオ感あり"
-      ],
-      "duration_sec": 2.093,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "medium",
-      "ai_description": "中程度の長さの音（約2.1秒）。ファイル名からは用途不明で、解析上は汎用効果音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/fan_1.wav",
-        "mp3": "https://utmgs.com/se/mp3/fan_1.mp3",
-        "ogg": "https://utmgs.com/se/ogg/fan_1.ogg"
-      },
-      "original_file": "fan1.wav"
-    },
-    {
       "file": "fau.wav",
       "name": "fau",
       "category": "決定音",
@@ -4404,7 +4161,7 @@
         "低い音",
         "モノラル"
       ],
-      "duration_sec": 0.237,
+      "duration_sec": "0.180272",
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -4906,43 +4663,6 @@
       "original_file": "haetataki.wav"
     },
     {
-      "file": "hagaru.wav",
-      "name": "hagaru",
-      "category": "その他",
-      "description": "剥がれるような音。演出のアクセント。",
-      "onomatopoeia": "ポッ6",
-      "tags": [
-        "アクセント",
-        "レトロ"
-      ],
-      "use_cases": [
-        "持続音・演出音"
-      ],
-      "sound_features": [
-        "やや短い",
-        "約1.5秒",
-        "単発",
-        "ゆっくりした立ち上がり",
-        "持続する",
-        "モノラル"
-      ],
-      "duration_sec": 1.5,
-      "sample_rate_hz": 22050,
-      "channels": 1,
-      "bit_depth": 8,
-      "is_8bit": true,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "やや短い持続する音（約1.5秒）。ファイル名からは用途不明で、解析上は持続音・演出音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/hagaru.wav",
-        "mp3": "https://utmgs.com/se/mp3/hagaru.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hagaru.ogg"
-      },
-      "original_file": "hagaru.wav"
-    },
-    {
       "file": "hanabi_ambient_loop_29s.wav",
       "name": "hanabi_ambient_loop_29s",
       "category": "環境音",
@@ -5068,293 +4788,6 @@
       "original_file": "heri.wav"
     },
     {
-      "file": "hihat_closed_03f.wav",
-      "name": "hihat_closed_03f",
-      "category": "楽器",
-      "description": "ハイハット（クローズド）の音。",
-      "onomatopoeia": "チッ",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "電子音",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.26秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "音程のある音",
-        "電子音的",
-        "明るい・高域多め",
-        "高い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.257,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発の音程のある明るい音（約0.3秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/hihat_closed_03f.wav",
-        "mp3": "https://utmgs.com/se/mp3/hihat_closed_03f.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hihat_closed_03f.ogg"
-      },
-      "original_file": "hi_c_03f.wav"
-    },
-    {
-      "file": "hihat_closed_15b.wav",
-      "name": "hihat_closed_15b",
-      "category": "楽器",
-      "description": "ハイハット（クローズド）の短い音。",
-      "onomatopoeia": "チッ2",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.10秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "明るい・高域多め",
-        "高い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.098,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発のノイズ的な明るい音（約0.1秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/hihat_closed_15b.wav",
-        "mp3": "https://utmgs.com/se/mp3/hihat_closed_15b.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hihat_closed_15b.ogg"
-      },
-      "original_file": "hi_c_15b.wav"
-    },
-    {
-      "file": "hihat_open_03j.wav",
-      "name": "hihat_open_03j",
-      "category": "楽器",
-      "description": "ハイハット（オープン）の音。",
-      "onomatopoeia": "チッ3",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "短い",
-        "約0.39秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "明るい・高域多め",
-        "高い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.386,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "短い打撃的で減衰する単発のノイズ的な明るい音（約0.4秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/hihat_open_03j.wav",
-        "mp3": "https://utmgs.com/se/mp3/hihat_open_03j.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hihat_open_03j.ogg"
-      },
-      "original_file": "hi_o_03j.wav"
-    },
-    {
-      "file": "hihat_open_06b.wav",
-      "name": "hihat_open_06b",
-      "category": "楽器",
-      "description": "ハイハット（オープン）の音。",
-      "onomatopoeia": "チッ4",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "短い",
-        "約0.47秒",
-        "単発",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "明るい・高域多め",
-        "高い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.473,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "短い打撃的で減衰する単発のノイズ的な明るい音（約0.5秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/hihat_open_06b.wav",
-        "mp3": "https://utmgs.com/se/mp3/hihat_open_06b.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hihat_open_06b.ogg"
-      },
-      "original_file": "hi_o_06b.wav"
-    },
-    {
-      "file": "hihat_open_09g.wav",
-      "name": "hihat_open_09g",
-      "category": "楽器",
-      "description": "ハイハット（オープン）の短い音。",
-      "onomatopoeia": "チッ5",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.17秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "明るい・高域多め",
-        "高い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.165,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発のノイズ的な明るい音（約0.2秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/hihat_open_09g.wav",
-        "mp3": "https://utmgs.com/se/mp3/hihat_open_09g.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hihat_open_09g.ogg"
-      },
-      "original_file": "hi_o_09g.wav"
-    },
-    {
-      "file": "hihat_open_12a.wav",
-      "name": "hihat_open_12a",
-      "category": "楽器",
-      "description": "ハイハット（オープン）の音。",
-      "onomatopoeia": "チッ6",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.29秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "明るい・高域多め",
-        "モノラル"
-      ],
-      "duration_sec": 0.291,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発のノイズ的な明るい音（約0.3秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/hihat_open_12a.wav",
-        "mp3": "https://utmgs.com/se/mp3/hihat_open_12a.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hihat_open_12a.ogg"
-      },
-      "original_file": "hi_o_12a.wav"
-    },
-    {
-      "file": "hihat_open_15j.wav",
-      "name": "hihat_open_15j",
-      "category": "楽器",
-      "description": "ハイハット（オープン）の音。",
-      "onomatopoeia": "チッ7",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "短い",
-        "約0.36秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "明るい・高域多め",
-        "高い音",
-        "モノラル"
-      ],
-      "duration_sec": 0.363,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "短い打撃的で減衰する単発のノイズ的な明るい音（約0.4秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/hihat_open_15j.wav",
-        "mp3": "https://utmgs.com/se/mp3/hihat_open_15j.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hihat_open_15j.ogg"
-      },
-      "original_file": "hi_o_15j.wav"
-    },
-    {
       "file": "hiko.wav",
       "name": "hiko",
       "category": "鳴き声・人の声",
@@ -5471,45 +4904,6 @@
         "ogg": "https://utmgs.com/se/ogg/himei_f.ogg"
       },
       "original_file": "himei-f.wav"
-    },
-    {
-      "file": "hoi.wav",
-      "name": "hoi",
-      "category": "決定音",
-      "description": "決定・選択のUI音。",
-      "onomatopoeia": "ほい",
-      "tags": [
-        "UI",
-        "決定",
-        "レトロ",
-        "ショート"
-      ],
-      "use_cases": [
-        "UI決定音",
-        "選択音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.10秒",
-        "単発",
-        "ノイズ的",
-        "モノラル"
-      ],
-      "duration_sec": 0.096,
-      "sample_rate_hz": 22050,
-      "channels": 1,
-      "bit_depth": 8,
-      "is_8bit": true,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い単発のノイズ的な音（約0.1秒）。UI決定音・選択音向き。",
-      "metadata_confidence": "medium",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/hoi.wav",
-        "mp3": "https://utmgs.com/se/mp3/hoi.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hoi.ogg"
-      },
-      "original_file": "hoi.wav"
     },
     {
       "file": "honou.wav",
@@ -6034,47 +5428,6 @@
       "original_file": "jakupan.wav"
     },
     {
-      "file": "ambient_low_loop_29s.wav",
-      "name": "ambient_low_loop_29s",
-      "category": "環境音",
-      "description": "低くこもった音。環境音ループ。",
-      "onomatopoeia": "ゴーッ2",
-      "tags": [
-        "環境音",
-        "ループ",
-        "ロング"
-      ],
-      "use_cases": [
-        "環境音ループ"
-      ],
-      "sound_features": [
-        "非常に長い",
-        "約28.6秒",
-        "連続・繰り返し",
-        "ゆっくりした立ち上がり",
-        "持続する",
-        "音程のある音",
-        "低くこもった",
-        "低い音",
-        "ステレオ感あり"
-      ],
-      "duration_sec": 28.577,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": true,
-      "loop_confidence": "high",
-      "ai_description": "長い持続する連続する音程のある低くこもった音（約28.6秒）。ファイル名からは用途不明で、解析上は環境音ループの候補。ループ候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/ambient_low_loop_29s.wav",
-        "mp3": "https://utmgs.com/se/mp3/ambient_low_loop_29s.mp3",
-        "ogg": "https://utmgs.com/se/ogg/ambient_low_loop_29s.ogg"
-      },
-      "original_file": "jnl.wav"
-    },
-    {
       "file": "jururu.wav",
       "name": "jururu",
       "category": "その他",
@@ -6388,47 +5741,6 @@
         "ogg": "https://utmgs.com/se/ogg/kan.ogg"
       },
       "original_file": "kan.wav"
-    },
-    {
-      "file": "kansei.wav",
-      "name": "kansei",
-      "category": "その他",
-      "description": "歓声。環境音ループ。",
-      "onomatopoeia": "ワーッ2",
-      "tags": [
-        "アクセント",
-        "歓声",
-        "声",
-        "ループ",
-        "レトロ"
-      ],
-      "use_cases": [
-        "環境音ループ"
-      ],
-      "sound_features": [
-        "中程度の長さ",
-        "約3.7秒",
-        "単発",
-        "ゆっくりした立ち上がり",
-        "持続する",
-        "ノイズ的",
-        "モノラル"
-      ],
-      "duration_sec": 3.744,
-      "sample_rate_hz": 22050,
-      "channels": 1,
-      "bit_depth": 8,
-      "is_8bit": true,
-      "loopable": true,
-      "loop_confidence": "high",
-      "ai_description": "中程度の長さの持続するノイズ的な音（約3.7秒）。ファイル名からは用途不明で、解析上は環境音ループの候補。ループ候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/kansei.wav",
-        "mp3": "https://utmgs.com/se/mp3/kansei.mp3",
-        "ogg": "https://utmgs.com/se/ogg/kansei.ogg"
-      },
-      "original_file": "kansei.wav"
     },
     {
       "file": "kaze.wav",
@@ -8084,7 +7396,7 @@
         "ノイズ的",
         "モノラル"
       ],
-      "duration_sec": 0.107,
+      "duration_sec": "0.086939",
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -8123,7 +7435,7 @@
         "低い音",
         "モノラル"
       ],
-      "duration_sec": 0.103,
+      "duration_sec": "0.056644",
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -8529,7 +7841,7 @@
         "高い音",
         "モノラル"
       ],
-      "duration_sec": 0.027,
+      "duration_sec": "0.02195",
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -9805,7 +9117,7 @@
         "電子音的",
         "モノラル"
       ],
-      "duration_sec": 0.1,
+      "duration_sec": "0.092018",
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -11382,86 +10694,6 @@
       "original_file": "reji.wav"
     },
     {
-      "file": "rimshot_10v.wav",
-      "name": "rimshot_10v",
-      "category": "楽器",
-      "description": "リムショットの音。",
-      "onomatopoeia": "カッ",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "電子音",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.29秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "音程のある音",
-        "電子音的",
-        "モノラル"
-      ],
-      "duration_sec": 0.285,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発の音程のある音（約0.3秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/rimshot_10v.wav",
-        "mp3": "https://utmgs.com/se/mp3/rimshot_10v.mp3",
-        "ogg": "https://utmgs.com/se/ogg/rimshot_10v.ogg"
-      },
-      "original_file": "rim_10v.wav"
-    },
-    {
-      "file": "rimshot_21d.wav",
-      "name": "rimshot_21d",
-      "category": "楽器",
-      "description": "リムショットの短い音。",
-      "onomatopoeia": "カッ2",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.09秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "モノラル"
-      ],
-      "duration_sec": 0.094,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発のノイズ的な音（約0.1秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/rimshot_21d.wav",
-        "mp3": "https://utmgs.com/se/mp3/rimshot_21d.mp3",
-        "ogg": "https://utmgs.com/se/ogg/rimshot_21d.ogg"
-      },
-      "original_file": "rim_21d.wav"
-    },
-    {
       "file": "robo_200.wav",
       "name": "robo_200",
       "category": "その他",
@@ -12279,89 +11511,6 @@
       "original_file": "scrach5.wav"
     },
     {
-      "file": "scratch_long.wav",
-      "name": "scratch_long",
-      "category": "その他",
-      "description": "引っかく音。環境音ループ。",
-      "onomatopoeia": "カリカリ8",
-      "tags": [
-        "アクセント",
-        "ループ",
-        "レトロ",
-        "ロング"
-      ],
-      "use_cases": [
-        "環境音ループ"
-      ],
-      "sound_features": [
-        "長い",
-        "約5.5秒",
-        "連続・繰り返し",
-        "鋭い立ち上がり",
-        "持続する",
-        "ノイズ的",
-        "高い音",
-        "モノラル"
-      ],
-      "duration_sec": 5.515,
-      "sample_rate_hz": 22050,
-      "channels": 1,
-      "bit_depth": 8,
-      "is_8bit": true,
-      "loopable": true,
-      "loop_confidence": "high",
-      "ai_description": "長い持続する連続するノイズ的な音（約5.5秒）。ファイル名からは用途不明で、解析上は環境音ループの候補。ループ候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/scratch_long.wav",
-        "mp3": "https://utmgs.com/se/mp3/scratch_long.mp3",
-        "ogg": "https://utmgs.com/se/ogg/scratch_long.ogg"
-      },
-      "original_file": "scrachx.wav"
-    },
-    {
-      "file": "snare_drum_5010.wav",
-      "name": "snare_drum_5010",
-      "category": "楽器",
-      "description": "スネアドラムの明るい音。",
-      "onomatopoeia": "タッ4",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "短い",
-        "約0.50秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "明るい・高域多め",
-        "低い音",
-        "モノラル",
-        "無音部分多め"
-      ],
-      "duration_sec": 0.5,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "短い打撃的で減衰する単発のノイズ的な明るい音（約0.5秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/snare_drum_5010.wav",
-        "mp3": "https://utmgs.com/se/mp3/snare_drum_5010.mp3",
-        "ogg": "https://utmgs.com/se/ogg/snare_drum_5010.ogg"
-      },
-      "original_file": "sd5010.wav"
-    },
-    {
       "file": "shi.wav",
       "name": "shi",
       "category": "決定音",
@@ -12768,209 +11917,6 @@
         "ogg": "https://utmgs.com/se/ogg/shinpi_5.ogg"
       },
       "original_file": "sinpi5.wav"
-    },
-    {
-      "file": "snare_13d.wav",
-      "name": "snare_13d",
-      "category": "楽器",
-      "description": "スネアドラムの短い音。",
-      "onomatopoeia": "タッ",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "電子音",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.11秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "音程のある音",
-        "電子音的",
-        "明るい・高域多め",
-        "モノラル"
-      ],
-      "duration_sec": 0.111,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発の音程のある明るい音（約0.1秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/snare_13d.wav",
-        "mp3": "https://utmgs.com/se/mp3/snare_13d.mp3",
-        "ogg": "https://utmgs.com/se/ogg/snare_13d.ogg"
-      },
-      "original_file": "snar_13d.wav"
-    },
-    {
-      "file": "snare_16n.wav",
-      "name": "snare_16n",
-      "category": "楽器",
-      "description": "スネアドラムの音。",
-      "onomatopoeia": "タッ2",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "電子音",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "短い",
-        "約0.32秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "音程のある音",
-        "電子音的",
-        "モノラル"
-      ],
-      "duration_sec": 0.322,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "短い打撃的で減衰する単発の音程のある音（約0.3秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/snare_16n.wav",
-        "mp3": "https://utmgs.com/se/mp3/snare_16n.mp3",
-        "ogg": "https://utmgs.com/se/ogg/snare_16n.ogg"
-      },
-      "original_file": "snar_16n.wav"
-    },
-    {
-      "file": "snare_22a.wav",
-      "name": "snare_22a",
-      "category": "楽器",
-      "description": "スネアドラムの明るい音。",
-      "onomatopoeia": "タッ3",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.25秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "明るい・高域多め",
-        "モノラル"
-      ],
-      "duration_sec": 0.251,
-      "sample_rate_hz": 44100,
-      "channels": 1,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発のノイズ的な明るい音（約0.3秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/snare_22a.wav",
-        "mp3": "https://utmgs.com/se/mp3/snare_22a.mp3",
-        "ogg": "https://utmgs.com/se/ogg/snare_22a.ogg"
-      },
-      "original_file": "snar_22a.wav"
-    },
-    {
-      "file": "snare_ord_r38.wav",
-      "name": "snare_ord_r38",
-      "category": "楽器",
-      "description": "スネアドラムの余韻の長い音。",
-      "onomatopoeia": "タッ5",
-      "tags": [
-        "楽器",
-        "ドラム",
-        "電子音"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "やや短い",
-        "約1.4秒",
-        "連続・繰り返し",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "音程のある音",
-        "電子音的",
-        "ステレオ",
-        "無音部分多め"
-      ],
-      "duration_sec": 1.425,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "やや短い打撃的で減衰する連続する音程のある音（約1.4秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/snare_ord_r38.wav",
-        "mp3": "https://utmgs.com/se/mp3/snare_ord_r38.mp3",
-        "ogg": "https://utmgs.com/se/ogg/snare_ord_r38.ogg"
-      },
-      "original_file": "snr_ord_r38.wav"
-    },
-    {
-      "file": "snare_prs_l28.wav",
-      "name": "snare_prs_l28",
-      "category": "楽器",
-      "description": "スネアドラムの余韻のある音。",
-      "onomatopoeia": "タッ6",
-      "tags": [
-        "楽器",
-        "ドラム"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "やや短い",
-        "約1.3秒",
-        "連続・繰り返し",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "ステレオ",
-        "無音部分多め"
-      ],
-      "duration_sec": 1.27,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "やや短い打撃的で減衰する連続するノイズ的な音（約1.3秒）。ファイル名からは用途不明で、解析上は楽器音の候補。",
-      "metadata_confidence": "low",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/snare_prs_l28.wav",
-        "mp3": "https://utmgs.com/se/mp3/snare_prs_l28.mp3",
-        "ogg": "https://utmgs.com/se/ogg/snare_prs_l28.ogg"
-      },
-      "original_file": "snr_prs_l28.wav"
     },
     {
       "file": "sprinkler.wav",
@@ -13414,7 +12360,7 @@
         "低い音",
         "モノラル"
       ],
-      "duration_sec": 0.014,
+      "duration_sec": "0.008163",
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -13779,7 +12725,7 @@
         "ノイズ的",
         "モノラル"
       ],
-      "duration_sec": 0.037,
+      "duration_sec": "0.03229",
       "sample_rate_hz": 22050,
       "channels": 1,
       "bit_depth": 8,
@@ -14193,44 +13139,6 @@
       "original_file": "zasizasi.wav"
     },
     {
-      "file": "uchoichoi_2.wav",
-      "name": "uchoichoi_2",
-      "category": "楽器",
-      "description": "声のような短い電子楽器音。",
-      "onomatopoeia": "ドカッ3",
-      "tags": [
-        "楽器",
-        "打撃",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.04秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ステレオ"
-      ],
-      "duration_sec": 0.043,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発の音（約0.0秒）。楽器音向き。",
-      "metadata_confidence": "medium",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/uchoichoi_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/uchoichoi_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/uchoichoi_2.ogg"
-      },
-      "original_file": "うちょいちょい２.wav"
-    },
-    {
       "file": "koorogi.wav",
       "name": "koorogi",
       "category": "鳴き声・人の声",
@@ -14516,42 +13424,6 @@
       "original_file": "ぴろりろｒｐ２.wav"
     },
     {
-      "file": "aa.wav",
-      "name": "aa",
-      "category": "楽器",
-      "description": "声のような短い電子楽器音。",
-      "onomatopoeia": "アー",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.28秒",
-        "単発",
-        "音程のある音",
-        "ステレオ"
-      ],
-      "duration_sec": 0.279,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い単発の音程のある音（約0.3秒）。楽器音向き。",
-      "metadata_confidence": "medium",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/aa.wav",
-        "mp3": "https://utmgs.com/se/mp3/aa.mp3",
-        "ogg": "https://utmgs.com/se/ogg/aa.ogg"
-      },
-      "original_file": "アー.wav"
-    },
-    {
       "file": "u_voice_tone.wav",
       "name": "u_voice_tone",
       "category": "楽器",
@@ -14571,7 +13443,7 @@
         "音程のある音",
         "ステレオ"
       ],
-      "duration_sec": 0.066,
+      "duration_sec": "0.045941",
       "sample_rate_hz": 44100,
       "channels": 2,
       "bit_depth": 16,
@@ -15300,7 +14172,7 @@
         "低い音",
         "ステレオ"
       ],
-      "duration_sec": 0.423,
+      "duration_sec": "0.313039",
       "sample_rate_hz": 44100,
       "channels": 2,
       "bit_depth": 16,
@@ -15340,7 +14212,7 @@
         "低い音",
         "ステレオ"
       ],
-      "duration_sec": 0.324,
+      "duration_sec": "0.214354",
       "sample_rate_hz": 44100,
       "channels": 2,
       "bit_depth": 16,
@@ -15394,82 +14266,6 @@
         "ogg": "https://utmgs.com/se/ogg/pipi.ogg"
       },
       "original_file": "ピピッ.wav"
-    },
-    {
-      "file": "pipin.wav",
-      "name": "pipin",
-      "category": "楽器",
-      "description": "木琴風の音が数回鳴る。",
-      "onomatopoeia": "ピピン",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "短い",
-        "約0.76秒",
-        "数回の発音",
-        "音程のある音",
-        "低くこもった",
-        "ステレオ"
-      ],
-      "duration_sec": 0.76,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "短い音程のある低くこもった音（約0.8秒）。楽器音向き。",
-      "metadata_confidence": "medium",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/pipin.wav",
-        "mp3": "https://utmgs.com/se/mp3/pipin.mp3",
-        "ogg": "https://utmgs.com/se/ogg/pipin.ogg"
-      },
-      "original_file": "ピピン.wav"
-    },
-    {
-      "file": "pipin_2.wav",
-      "name": "pipin_2",
-      "category": "楽器",
-      "description": "シンセパッド風の低めの持続音。",
-      "onomatopoeia": "ピピン2",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "やや短い",
-        "約0.80秒",
-        "単発",
-        "ゆっくりした立ち上がり",
-        "音程のある音",
-        "低くこもった",
-        "低い音",
-        "ステレオ"
-      ],
-      "duration_sec": 0.801,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "やや短い単発の音程のある低くこもった音（約0.8秒）。楽器音向き。",
-      "metadata_confidence": "medium",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/pipin_2.wav",
-        "mp3": "https://utmgs.com/se/mp3/pipin_2.mp3",
-        "ogg": "https://utmgs.com/se/ogg/pipin_2.ogg"
-      },
-      "original_file": "ピピン２.wav"
     },
     {
       "file": "buu.wav",
@@ -16400,51 +15196,6 @@
       "original_file": "決定音__v2.wav"
     },
     {
-      "file": "hikei_radar_shougai.wav",
-      "name": "hikei_radar_shougai",
-      "category": "機械音・発射音",
-      "description": "低くこもったレーダー風の持続音。機械演出。",
-      "onomatopoeia": "ピッ17",
-      "tags": [
-        "機械",
-        "風",
-        "ループ",
-        "ロング"
-      ],
-      "use_cases": [
-        "波音",
-        "環境音ループ",
-        "機械音",
-        "発射音"
-      ],
-      "sound_features": [
-        "長い",
-        "約9.4秒",
-        "連続・繰り返し",
-        "ゆっくりした立ち上がり",
-        "持続する",
-        "音程のある音",
-        "低くこもった",
-        "低い音",
-        "ステレオ"
-      ],
-      "duration_sec": 9.405,
-      "sample_rate_hz": 2756,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": true,
-      "loop_confidence": "medium",
-      "ai_description": "長い持続する連続する音程のある低くこもった音（約9.4秒）。波音・環境音ループ向き。ループ候補。",
-      "metadata_confidence": "high",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/hikei_radar_shougai.wav",
-        "mp3": "https://utmgs.com/se/mp3/hikei_radar_shougai.mp3",
-        "ogg": "https://utmgs.com/se/ogg/hikei_radar_shougai.ogg"
-      },
-      "original_file": "波形が綺麗。低いレーダー音障害系.wav"
-    },
-    {
       "file": "hiuchishikei.wav",
       "name": "hiuchishikei",
       "category": "楽器",
@@ -16576,46 +15327,6 @@
         "ogg": "https://utmgs.com/se/ogg/kaen_houshaki.ogg"
       },
       "original_file": "火炎放射器.wav"
-    },
-    {
-      "file": "muon.wav",
-      "name": "muon",
-      "category": "楽器",
-      "description": "ほぼ無音の短い音。",
-      "onomatopoeia": "ドン16",
-      "tags": [
-        "楽器",
-        "ショート"
-      ],
-      "use_cases": [
-        "楽器音"
-      ],
-      "sound_features": [
-        "非常に短い",
-        "約0.18秒",
-        "単発",
-        "鋭い立ち上がり",
-        "打撃的で減衰する",
-        "ノイズ的",
-        "低い音",
-        "ステレオ",
-        "無音部分多め"
-      ],
-      "duration_sec": 0.181,
-      "sample_rate_hz": 44100,
-      "channels": 2,
-      "bit_depth": 16,
-      "is_8bit": false,
-      "loopable": false,
-      "loop_confidence": "low",
-      "ai_description": "非常に短い打撃的で減衰する単発のノイズ的な音（約0.2秒）。楽器音向き。",
-      "metadata_confidence": "medium",
-      "downloads": {
-        "wav": "https://utmgs.com/se/wav/muon.wav",
-        "mp3": "https://utmgs.com/se/mp3/muon.mp3",
-        "ogg": "https://utmgs.com/se/ogg/muon.ogg"
-      },
-      "original_file": "無音.wav"
     },
     {
       "file": "tamago_pon.wav",
